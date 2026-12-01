@@ -20,12 +20,14 @@ pd.read_csv("https://raw.githubusercontent.com/Chonitoo/observatorio-turismo/mai
 
 ## Dashboard (sistema de planeación)
 
-Sistema para hoteleros y la Secretaría de Turismo:
-- **Primera vista:** encabezado animado con los indicadores clave.
-- **🔮 Pronóstico** a 12 meses: SARIMAX o método ingenuo, elegido por validación.
-- **🏨 Mi hotel:** comparación por categoría, ingreso esperado y personal necesario.
-- **Simulador** "¿qué pasa si…?" de tarifas y promociones.
-- **Temporadas**, **Competencia**, **Mapa** y **Confiabilidad**.
+Tablero ejecutivo para hoteleros y la Secretaría de Turismo:
+- **Primera vista:** cinco indicadores clave: últimos 12 meses, último mes, próximo mes, próximos 12 meses y
+  posición en el año.
+- **Resumen y decisión:** pronóstico a 12 meses (SARIMAX, ingenuo estacional o ensamble, elegido por validación),
+  conclusión ejecutiva, decisión recomendada, escenarios y perspectiva trimestral (`src/decision.py`).
+- **Plan de acción:** medidas por área con fecha y dato que las respalda, plan mensual, riesgos e indicadores, más
+  un informe descargable.
+- **Mi hotel** con simulador, **Explorador** para comparar destinos, **Competencia**, **Mapa** y **Confiabilidad**.
 
 Guía: [docs/GUIA_TABLERO.md](docs/GUIA_TABLERO.md).
 

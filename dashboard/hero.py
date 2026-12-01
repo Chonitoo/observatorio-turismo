@@ -137,3 +137,49 @@ document.querySelectorAll('.contador').forEach((el, i) => {{
   requestAnimationFrame(paso);
 }});
 </script></body></html>"""
+
+
+def banner(destino: str, subtitulo: str, chips: list[str]) -> str:
+    """Encabezado compacto y sobrio para la vista ejecutiva (≈200 px): foto con zoom lento, logo que se
+    dibuja, título que sube y etiquetas de estado. Sin tarjetas: los indicadores van debajo, en la página."""
+    fotos = FOTOS_DESTINO.get(destino, [])
+    capas = "".join(f'<div class="foto" style="background-image:url({_data_uri(f)});animation-delay:{i * 8}s"></div>'
+                    for i, f in enumerate(fotos)) or '<div class="foto sin-foto"></div>'
+    n = max(len(fotos), 1)
+    credito = credito_fotos(destino)
+    etiquetas = "".join(f'<span class="chip">{c}</span>' for c in chips)
+    return f"""<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{{box-sizing:border-box;margin:0;padding:0}} body{{font-family:Inter,sans-serif;background:transparent;overflow:hidden}}
+.b{{position:relative;height:196px;border-radius:18px;overflow:hidden;color:#fff;background:#0C161B}}
+.foto{{position:absolute;inset:0;background-size:cover;background-position:center 60%;opacity:0;
+       animation:kb {8 * n}s ease-in-out infinite}}
+.foto:only-child{{opacity:1;animation:zoom 24s ease-in-out infinite alternate}}
+.sin-foto{{opacity:1;background:radial-gradient(900px 300px at 80% 0%,#3E6F88 0%,#15344C 50%,#0C161B 100%)}}
+@keyframes kb{{0%{{opacity:0;transform:scale(1.03)}}8%{{opacity:1}}{100 / n:.0f}%{{opacity:1;transform:scale(1.12)}}
+  {100 / n + 8:.0f}%{{opacity:0}}100%{{opacity:0}}}}
+@keyframes zoom{{from{{transform:scale(1.02)}}to{{transform:scale(1.12)}}}}
+.velo{{position:absolute;inset:0;background:linear-gradient(90deg,rgba(9,20,26,.92) 0%,rgba(9,20,26,.72) 45%,rgba(9,20,26,.25) 100%)}}
+.c{{position:absolute;left:30px;top:24px;right:30px;z-index:3}}
+.marca{{display:flex;align-items:center;gap:9px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;
+        color:#A9C3CF;font-weight:600;opacity:0;animation:ap .6s ease .1s forwards}}
+.marca path,.marca circle{{fill:none;stroke-width:4;stroke-linecap:round;stroke-dasharray:160;stroke-dashoffset:160;
+        animation:tr 1s ease forwards}} .marca circle{{stroke:#F2B33D}} .marca path{{stroke:#EAF2F5;animation-delay:.2s}}
+@keyframes tr{{to{{stroke-dashoffset:0}}}}
+h1{{font-size:34px;font-weight:800;letter-spacing:-.03em;margin-top:10px;overflow:hidden}}
+h1 span{{display:inline-block;transform:translateY(105%);animation:sube .8s cubic-bezier(.2,.8,.2,1) .25s forwards}}
+@keyframes sube{{to{{transform:none}}}}
+p{{font-size:14px;color:#C9DCE3;margin-top:6px;max-width:640px;opacity:0;animation:ap .7s ease .5s forwards}}
+.chips{{margin-top:14px;display:flex;gap:8px;flex-wrap:wrap;opacity:0;animation:ap .7s ease .7s forwards}}
+.chip{{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);backdrop-filter:blur(8px);border-radius:999px;
+       padding:5px 12px;font-size:12px;color:#EAF2F5}}
+@keyframes ap{{from{{opacity:0;transform:translateY(8px)}}to{{opacity:1;transform:none}}}}
+.cr{{position:absolute;right:12px;bottom:6px;font-size:9.5px;color:rgba(255,255,255,.55);z-index:3}}
+@media (max-width:900px){{h1{{font-size:26px}} p{{display:none}}}}
+@media (prefers-reduced-motion:reduce){{*{{animation-duration:.01s!important;animation-iteration-count:1!important}}}}
+</style></head><body><div class="b">{capas}<div class="velo"></div>
+<div class="c"><div class="marca"><svg width="22" height="22" viewBox="0 0 60 60"><circle cx="30" cy="22" r="10"/>
+<path d="M6 40 Q15 33 24 40 T42 40 T56 40"/><path d="M10 49 Q19 42 28 49 T46 49"/></svg>Observatorio Hotelero</div>
+<h1><span>{destino}</span></h1><p>{subtitulo}</p><div class="chips">{etiquetas}</div></div>
+<div class="cr">{('Foto: ' + credito) if credito else ''}</div></div></body></html>"""

@@ -31,7 +31,12 @@ def test_pronostico_empieza_despues_del_ultimo_dato(p):
 def test_metodo_elegido_por_validacion():
     m = json.loads(pronostico.METRICAS.read_text(encoding="utf-8"))
     for centro, r in m["por_destino"].items():
-        mod, ing = r["modelo"]["mae"], r["ingenuo"]["mae"]
-        esperado = "SARIMAX" if float(mod) < float(ing) else "Ingenuo"
-        assert r["metodo_publicado"].startswith(esperado), centro
+        candidatos = {k: float(r[k]["mae"]) for k in ("modelo", "ingenuo", "ensamble")}
+        assert r["elegido"] == min(candidatos, key=candidatos.get), centro
+        assert r["metodo_publicado"] == pronostico.METODOS[r["elegido"]]
     assert m["mae_mediano_publicado_pts"] <= m["mae_mediano_ingenuo_pts"]
+
+
+def test_pronostico_cubre_meses_futuros_recientes(p):
+    # con el Monitoreo Hotelero la serie llega a 2026: el pronóstico ya no puede quedarse en 2025
+    assert p.periodo.min() >= "2026-01"

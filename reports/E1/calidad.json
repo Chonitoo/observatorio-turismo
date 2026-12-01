@@ -1,6 +1,6 @@
 {
-  "fecha_utc": "2026-12-01T04:36:39Z",
-  "duracion_s": 2.1,
+  "fecha_utc": "2026-12-01T21:56:01Z",
+  "duracion_s": 19.0,
   "fuentes": {
     "datatur": "data/bronze/datatur/Base70centros_2026-11-10_manual.csv",
     "banxico_tipo_cambio": "data/bronze/banxico_tipo_cambio_fix/SF43718_tipo_cambio_fix_2026-12-01T043634Z.json",
@@ -75,9 +75,21 @@
       "registros_validos": 295,
       "registros_cuarentena": 0,
       "registros_por_regla": {}
+    },
+    {
+      "fuente": "datatur_monitoreo",
+      "etapa": "M_entrada",
+      "esquema": "datatur_monitoreo",
+      "registros_entrada": 4032,
+      "registros_validos": 3902,
+      "registros_cuarentena": 130,
+      "registros_por_regla": {
+        "not_nullable": 127,
+        "sin cuartos disponibles": 3
+      }
     }
   ],
-  "cuarentena_total": 8,
+  "cuarentena_total": 138,
   "salidas": {
     "plata_datatur": 31265,
     "oro_destino_mes": 6900,
@@ -86,6 +98,6 @@
     "plata_denue_hospedaje": 295,
     "oro_establecimientos_hospedaje": 295,
     "oro_municipio_hospedaje": 10,
-    "linaje_registros": 34471
+    "linaje_registros": 35767
   }
 }

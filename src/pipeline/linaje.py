@@ -80,8 +80,22 @@ def construir(plata_datatur: pd.DataFrame, oro_destino: pd.DataFrame, tc: pd.Dat
 
 
 @lru_cache(maxsize=16)
+def _es_monitoreo(archivo: str) -> bool:
+    return "datatur_monitoreo_" in archivo
+
+
+def _excel_monitoreo(archivo: str) -> pd.DataFrame:
+    with zipfile.ZipFile(C.RAIZ / archivo) as z:
+        nombre = next(n for n in z.namelist() if n.lower().endswith(".xlsx"))
+        libro = pd.ExcelFile(io.BytesIO(z.read(nombre)))
+        hoja = "ExcelMes" if "ExcelMes" in libro.sheet_names else libro.sheet_names[0]
+        return libro.parse(hoja, header=None, dtype=str)
+
+
 def _crudo(archivo: str):
     ruta = C.RAIZ / archivo
+    if _es_monitoreo(archivo):
+        return _excel_monitoreo(archivo)
     if archivo.endswith(".zip"):
         with zipfile.ZipFile(ruta) as z:
             n = next(x for x in z.namelist() if x.startswith("conjunto_de_datos/") and x.endswith(".csv"))
@@ -100,7 +114,7 @@ def _crudo(archivo: str):
 def _n_filas(archivo: str) -> int:
     """Número de registros del crudo sin parsearlo completo (E3): cuenta saltos de línea en CSV/ZIP."""
     ruta = C.RAIZ / archivo
-    if not archivo.endswith((".zip", ".csv")):
+    if _es_monitoreo(archivo) or not archivo.endswith((".zip", ".csv")):
         return len(_crudo(archivo))
 
     def contar(flujo) -> int:            # por bloques de 1 MB: memoria constante
@@ -130,7 +144,10 @@ def _sha256(ruta) -> str:
 def fila_cruda(archivo: str, fila: int) -> dict:
     """Devuelve la fila original del archivo crudo (CSV: fila 2 = primer dato; JSON: posición)."""
     df = _crudo(archivo)
-    pos = int(fila) - 2 if archivo.endswith((".csv", ".zip")) else int(fila)
+    if _es_monitoreo(archivo):
+        pos = int(fila) - 1                  # fila del Excel, 1 = primera
+    else:
+        pos = int(fila) - 2 if archivo.endswith((".csv", ".zip")) else int(fila)
     return df.iloc[pos].to_dict()
 
 

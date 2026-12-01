@@ -10,9 +10,9 @@ ni el nivel pronosticado. Los meses faltantes se interpolan sólo para ajustar e
 
 Validación
 ----------
-Para cada destino se reserva el último año (12 meses), se ajusta con lo anterior y se compara contra el
-método ingenuo estacional ("el mismo mes del año pasado"). Se reportan MAE y MAPE de ambos; el modelo
-se usa si mejora al ingenuo, y si no, se publica el pronóstico ingenuo (con su banda empírica).
+Para cada destino se reserva el último año (12 meses), se ajusta con lo anterior y se comparan tres
+candidatos: SARIMAX, ingenuo estacional ("el mismo mes del año pasado") y su promedio (ensamble). Se
+publica el de menor error (MAE); las bandas de ingenuo y ensamble se construyen con ese error real.
 
 Salidas
 -------
@@ -32,6 +32,9 @@ from src.pipeline import config as C
 from src.pipeline.io_rapido import escribir_csv
 
 HORIZONTE = 12
+METODOS = {"modelo": "SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",
+           "ingenuo": "Ingenuo estacional (mismo mes del año anterior)",
+           "ensamble": "Ensamble: promedio de SARIMAX e ingenuo estacional"}
 MIN_MESES = 60
 SALIDA = C.ORO / "pronostico_destino_mes.csv"
 METRICAS = C.RAIZ / "reports" / "E4" / "pronostico_metricas.json"
@@ -70,52 +73,60 @@ def _errores(real: np.ndarray, pred: np.ndarray) -> dict:
 
 
 def pronosticar() -> dict:
-    o = pd.read_csv(C.ORO / "destino_mes.csv", usecols=["centro", "periodo", "ocupacion_pct"])
+    # serie continua: Base70centros (2016-2024) + Monitoreo Hotelero (2025 → mes más reciente)
+    o = pd.read_csv(C.ORO / "serie_ocupacion_destino.csv", usecols=["centro", "periodo", "ocupacion_pct"])
     filas, metricas = [], {}
     for centro in sorted(o.centro.unique()):
         y, covid = _serie(o, centro)
         if len(y) < MIN_MESES:
             continue
-        # --- validación: último año fuera de muestra
+        # --- validación: último año fuera de muestra, tres candidatos
         ent, prueba = y.iloc[:-HORIZONTE], y.iloc[-HORIZONTE:]
+        real = prueba.to_numpy()
+        p_ing_v = _ingenuo(ent, HORIZONTE)
+        errores = {"ingenuo": _errores(real, p_ing_v)}
         try:
-            p_mod, _, _ = _ajustar(ent, covid.iloc[:-HORIZONTE], HORIZONTE)
-            err_mod = _errores(prueba.to_numpy(), np.clip(p_mod, 0, 100))
+            p_mod_v, _, _ = _ajustar(ent, covid.iloc[:-HORIZONTE], HORIZONTE)
+            p_mod_v = np.clip(p_mod_v, 0, 100)
+            errores["modelo"] = _errores(real, p_mod_v)
+            errores["ensamble"] = _errores(real, (p_mod_v + p_ing_v) / 2)
         except Exception as e:  # noqa: BLE001 - un destino problemático no detiene a los demás
-            err_mod = {"mae": np.inf, "mape": np.inf, "error": type(e).__name__}
-        err_ing = _errores(prueba.to_numpy(), _ingenuo(ent, HORIZONTE))
-        usar_modelo = err_mod["mae"] < err_ing["mae"]
+            errores["modelo"] = errores["ensamble"] = {"mae": np.inf, "mape": np.inf, "error": type(e).__name__}
+        elegido = min(errores, key=lambda k: errores[k]["mae"])
 
         # --- pronóstico final con toda la serie
         futuro = pd.period_range(y.index.max() + 1, periods=HORIZONTE, freq="M")
-        if usar_modelo:
+        p_ing = _ingenuo(y, HORIZONTE)
+        s_emp = errores[elegido]["mae"]   # banda empírica a partir del error real de validación
+        if elegido == "modelo":
             p, i80, i95 = _ajustar(y, covid, HORIZONTE)
-            metodo = "SARIMAX(1,0,1)(0,1,1)12 + intervención COVID"
         else:
-            p = _ingenuo(y, HORIZONTE)
-            s = err_ing["mae"]   # banda empírica a partir del error de validación
-            i80 = np.column_stack([p - 1.28 * s, p + 1.28 * s])
-            i95 = np.column_stack([p - 1.96 * s, p + 1.96 * s])
-            metodo = "Ingenuo estacional (mismo mes del año anterior)"
+            if elegido == "ensamble":
+                p_mod, _, _ = _ajustar(y, covid, HORIZONTE)
+                p = (np.clip(p_mod, 0, 100) + p_ing) / 2
+            else:
+                p = p_ing
+            i80 = np.column_stack([p - 1.28 * s_emp, p + 1.28 * s_emp])
+            i95 = np.column_stack([p - 1.96 * s_emp, p + 1.96 * s_emp])
+        metodo = METODOS[elegido]
         for k, per in enumerate(futuro):
             filas.append({"centro": centro, "periodo": str(per), "anio": per.year, "mes": per.month,
                           "pronostico_pct": round(float(np.clip(p[k], 0, 100)), 2),
-                          "li80": round(float(np.clip(i80[k, 0], 0, 100)), 2),
-                          "ls80": round(float(np.clip(i80[k, 1], 0, 100)), 2),
-                          "li95": round(float(np.clip(i95[k, 0], 0, 100)), 2),
-                          "ls95": round(float(np.clip(i95[k, 1], 0, 100)), 2),
+                          "li80": round(float(np.clip(min(i80[k, 0], p[k]), 0, 100)), 2),
+                          "ls80": round(float(np.clip(max(i80[k, 1], p[k]), 0, 100)), 2),
+                          "li95": round(float(np.clip(min(i95[k, 0], i80[k, 0], p[k]), 0, 100)), 2),
+                          "ls95": round(float(np.clip(max(i95[k, 1], i80[k, 1], p[k]), 0, 100)), 2),
                           "metodo": metodo, "ultimo_dato": str(y.index.max())})
-        metricas[centro] = {"modelo": err_mod, "ingenuo": err_ing, "metodo_publicado": metodo,
-                            "meses_entrenamiento": int(len(y))}
+        metricas[centro] = {**errores, "elegido": elegido, "metodo_publicado": metodo,
+                            "mae_publicado": errores[elegido]["mae"], "meses_entrenamiento": int(len(y))}
 
     escribir_csv(pd.DataFrame(filas), SALIDA)
-    usados = [m for m in metricas.values() if m["metodo_publicado"].startswith("SARIMAX")]
-    mae_pub = [m["modelo"]["mae"] if m["metodo_publicado"].startswith("SARIMAX") else m["ingenuo"]["mae"]
-               for m in metricas.values()]
+    conteo = pd.Series([m["elegido"] for m in metricas.values()]).value_counts().to_dict()
+    mae_pub = [m["mae_publicado"] for m in metricas.values()]
     resumen = {
         "fecha_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "destinos": len(metricas), "horizonte_meses": HORIZONTE,
-        "destinos_con_sarimax": len(usados),
+        "metodo_elegido_por_destinos": conteo,
         "mae_mediano_publicado_pts": round(float(np.median(mae_pub)), 2),
         "mae_mediano_ingenuo_pts": round(float(np.median([m["ingenuo"]["mae"] for m in metricas.values()])), 2),
         "por_destino": metricas,

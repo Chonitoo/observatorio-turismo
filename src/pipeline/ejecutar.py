@@ -24,7 +24,7 @@ from datetime import datetime, timezone
 import numpy as np
 import pandas as pd
 
-from . import atipicos, bronce, calidad, faltantes, geo, integracion, linaje, transformacion
+from . import atipicos, bronce, calidad, faltantes, geo, integracion, linaje, reciente, transformacion
 from .io_rapido import escribir_csv
 from . import config as C
 
@@ -149,11 +149,24 @@ def main() -> int:
     escribir_csv(g["municipal"], C.ORO / "municipio_hospedaje.csv")
     _guardar_json(g["resumen"], "geoespacial.json", carpeta="E2")
 
+    # ---------------- 9b. Serie reciente (E4): Monitoreo Hotelero mensual 2025 → mes más reciente ----------------
+    rc = reciente.ejecutar(oro)
+    resumen_puertas.append(rc["puerta"]); cuarentenas.append(rc["cuarentena"])
+    escribir_csv(rc["plata"], C.PLATA / "datatur_monitoreo_mensual.csv")
+    escribir_csv(rc["serie"], C.ORO / "serie_ocupacion_destino.csv")
+    _guardar_json(rc["resumen"], "validacion_monitoreo.json", carpeta="E4")
+    lin_rec = rc["recientes"].assign(id_oro="serie|" + rc["recientes"].centro + "|" + rc["recientes"].periodo,
+                                     tabla_oro="serie_ocupacion_destino", fuente="datatur_monitoreo",
+                                     rol="% de ocupación mensual (Excel de Monitoreo Hotelero)")
+
     # ---------------- 10. Linaje Oro → Bronce (E2) ----------------
-    lin = linaje.construir(plata, oro, tc_ok, in_ok, extra=[g["linaje"]])
+    cols_lin = ["id_oro", "tabla_oro", "fuente", "id_bronce", "archivo_origen", "fila_origen",
+                "sha256_bronce", "fecha_ingesta", "rol"]
+    lin = linaje.construir(plata, oro, tc_ok, in_ok, extra=[g["linaje"], lin_rec[cols_lin]])
     escribir_csv(lin, linaje.ARCHIVO_LINAJE)
     ver = linaje.verificar(lin)
-    ids_oro = set(oro["id_oro"]) | set(g["establecimientos"]["id_oro"]) | set(g["municipal"]["id_oro"])
+    ids_oro = (set(oro["id_oro"]) | set(g["establecimientos"]["id_oro"]) | set(g["municipal"]["id_oro"])
+               | set(lin_rec["id_oro"]))
     sin_linaje = sorted(ids_oro - set(lin["id_oro"]))
     ver["registros_oro_sin_linaje"] = len(sin_linaje)
     ver["ejemplos_sin_linaje"] = sin_linaje[:10]

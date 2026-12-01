@@ -1,0 +1,84 @@
+{
+  "archivos": 21,
+  "registros_leidos": 4032,
+  "puerta": {
+    "fuente": "datatur_monitoreo",
+    "etapa": "M_entrada",
+    "esquema": "datatur_monitoreo",
+    "registros_entrada": 4032,
+    "registros_validos": 3902,
+    "registros_cuarentena": 130,
+    "registros_por_regla": {
+      "not_nullable": 127,
+      "sin cuartos disponibles": 3
+    }
+  },
+  "centros": 64,
+  "ultimo_periodo": "2026-09",
+  "meses_recientes": 21,
+  "validacion_2024": {
+    "pares_comparados_2024": 753,
+    "diferencia_media_pts": 0.27,
+    "diferencia_absoluta_mediana_pts": 0.0,
+    "pct_pares_dentro_de_2pts": 94.7,
+    "correlacion": 0.9936,
+    "mayores_diferencias": [
+      {
+        "centro": "Loreto",
+        "periodo": "2024-09",
+        "ocupacion_pct_monitoreo": 60.75,
+        "ocupacion_pct_base70": 41.35,
+        "dif": 19.4
+      },
+      {
+        "centro": "Loreto",
+        "periodo": "2024-03",
+        "ocupacion_pct_monitoreo": 73.49,
+        "ocupacion_pct_base70": 56.68,
+        "dif": 16.81
+      },
+      {
+        "centro": "Toluca",
+        "periodo": "2024-06",
+        "ocupacion_pct_monitoreo": 51.88,
+        "ocupacion_pct_base70": 38.94,
+        "dif": 12.94
+      },
+      {
+        "centro": "Toluca",
+        "periodo": "2024-05",
+        "ocupacion_pct_monitoreo": 53.63,
+        "ocupacion_pct_base70": 41.42,
+        "dif": 12.21
+      },
+      {
+        "centro": "Toluca",
+        "periodo": "2024-10",
+        "ocupacion_pct_monitoreo": 58.47,
+        "ocupacion_pct_base70": 46.32,
+        "dif": 12.15
+      },
+      {
+        "centro": "Toluca",
+        "periodo": "2024-07",
+        "ocupacion_pct_monitoreo": 52.52,
+        "ocupacion_pct_base70": 40.66,
+        "dif": 11.87
+      },
+      {
+        "centro": "Toluca",
+        "periodo": "2024-11",
+        "ocupacion_pct_monitoreo": 58.83,
+        "ocupacion_pct_base70": 47.72,
+        "dif": 11.11
+      },
+      {
+        "centro": "Loreto",
+        "periodo": "2024-04",
+        "ocupacion_pct_monitoreo": 49.79,
+        "ocupacion_pct_base70": 39.06,
+        "dif": 10.73
+      }
+    ]
+  }
+}

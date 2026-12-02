@@ -1,0 +1,483 @@
+{
+  "destino": "Manzanillo",
+  "ventana_modelado_desde": "2022-01",
+  "caracterizacion": {
+    "periodos": 129,
+    "inicio": "2016-01",
+    "fin": "2026-09",
+    "meses_sin_dato": [
+      "2025-12"
+    ],
+    "promedio_anual": {
+      "2016": 47.2,
+      "2017": 50.6,
+      "2018": 45.45,
+      "2019": 46.33,
+      "2020": 23.33,
+      "2021": 38.8,
+      "2022": 48.38,
+      "2023": 55.35,
+      "2024": 54.73,
+      "2025": 57.29,
+      "2026": 58.89
+    },
+    "promedio_prepandemia": 47.4,
+    "promedio_pandemia": 20.27,
+    "promedio_pospandemia": 54.67,
+    "mes_mas_alto": 4,
+    "mes_mas_bajo": 9,
+    "amplitud_estacional_pts": 16.74
+  },
+  "descomposicion": {
+    "modelo_elegido": "aditivo",
+    "corr_nivel_amplitud": -0.455,
+    "var_residual_relativa_aditivo": 0.1435,
+    "var_residual_relativa_multiplicativo": 0.1403,
+    "componente_estacional": {
+      "1": -3.18,
+      "2": -0.57,
+      "3": 2.08,
+      "4": 6.59,
+      "5": 3.93,
+      "6": 4.24,
+      "7": 2.84,
+      "8": 0.28,
+      "9": -10.8,
+      "10": -7.25,
+      "11": -0.94,
+      "12": 2.78
+    }
+  },
+  "estacionariedad": {
+    "nivel_completa": {
+      "n": 129,
+      "adf_estadistico": -1.595,
+      "adf_p": 0.4861,
+      "kpss_p": 0.0194,
+      "estacionaria_adf_5pct": false
+    },
+    "nivel_2022": {
+      "n": 57,
+      "adf_estadistico": -2.764,
+      "adf_p": 0.0636,
+      "kpss_p": 0.0342,
+      "estacionaria_adf_5pct": false
+    },
+    "diferencia_estacional_2022": {
+      "n": 57,
+      "adf_estadistico": -3.923,
+      "adf_p": 0.0019,
+      "kpss_p": 0.0144,
+      "estacionaria_adf_5pct": true
+    },
+    "diferencia_1_y_12_2022": {
+      "n": 57,
+      "adf_estadistico": -7.718,
+      "adf_p": 0.0,
+      "kpss_p": 0.0988,
+      "estacionaria_adf_5pct": true
+    }
+  },
+  "autocorrelacion": {
+    "acf": [
+      1.0,
+      0.539,
+      0.204,
+      0.098,
+      0.12,
+      -0.128,
+      -0.174,
+      -0.084,
+      0.035,
+      -0.114,
+      -0.082,
+      0.155,
+      0.355,
+      0.174,
+      0.062,
+      0.004,
+      0.04,
+      -0.064,
+      -0.089,
+      -0.039,
+      0.051,
+      -0.054,
+      -0.045,
+      0.121,
+      0.288
+    ],
+    "pacf": [
+      1.0,
+      0.539,
+      -0.122,
+      0.057,
+      0.089,
+      -0.34,
+      0.085,
+      0.032,
+      0.046,
+      -0.173,
+      0.086,
+      0.258,
+      0.163,
+      -0.13,
+      -0.046,
+      -0.139,
+      0.123,
+      0.071,
+      -0.069,
+      -0.017,
+      0.04
+    ],
+    "banda_95": 0.26,
+    "acf_rezagos_significativos": [
+      1,
+      12,
+      24
+    ],
+    "pacf_rezagos_significativos": [
+      1,
+      5
+    ],
+    "ccf_tipo_cambio": {
+      "0": -0.065,
+      "1": -0.023,
+      "2": -0.032,
+      "3": 0.058,
+      "4": 0.036,
+      "5": 0.041,
+      "6": 0.044,
+      "7": 0.043,
+      "8": 0.044,
+      "9": 0.064,
+      "10": 0.034,
+      "11": 0.033,
+      "12": 0.04
+    },
+    "ccf_banda_95": 0.191,
+    "ccf_rezago_max": 0,
+    "ccf_valor_max": -0.065,
+    "ccf_significativa": false,
+    "ccf_n": 105
+  },
+  "comparacion": {
+    "entrenamiento": [
+      "2022-01",
+      "2025-09"
+    ],
+    "prueba": [
+      "2025-10",
+      "2026-09"
+    ],
+    "sarima_orden": [
+      2,
+      1,
+      2
+    ],
+    "sarima_estacional": [
+      0,
+      1,
+      1,
+      12
+    ],
+    "sarima_top_aic": [
+      {
+        "orden": [
+          2,
+          1,
+          2
+        ],
+        "estacional": [
+          0,
+          1,
+          1,
+          12
+        ],
+        "aic": 99.77
+      },
+      {
+        "orden": [
+          2,
+          1,
+          2
+        ],
+        "estacional": [
+          1,
+          1,
+          1,
+          12
+        ],
+        "aic": 102.98
+      },
+      {
+        "orden": [
+          0,
+          1,
+          2
+        ],
+        "estacional": [
+          0,
+          1,
+          1,
+          12
+        ],
+        "aic": 104.26
+      },
+      {
+        "orden": [
+          0,
+          1,
+          2
+        ],
+        "estacional": [
+          1,
+          1,
+          1,
+          12
+        ],
+        "aic": 104.89
+      },
+      {
+        "orden": [
+          1,
+          1,
+          2
+        ],
+        "estacional": [
+          0,
+          1,
+          1,
+          12
+        ],
+        "aic": 105.32
+      },
+      {
+        "orden": [
+          1,
+          1,
+          2
+        ],
+        "estacional": [
+          1,
+          1,
+          1,
+          12
+        ],
+        "aic": 106.75
+      },
+      {
+        "orden": [
+          2,
+          1,
+          2
+        ],
+        "estacional": [
+          1,
+          1,
+          0,
+          12
+        ],
+        "aic": 106.94
+      },
+      {
+        "orden": [
+          0,
+          0,
+          2
+        ],
+        "estacional": [
+          1,
+          1,
+          1,
+          12
+        ],
+        "aic": 110.64
+      }
+    ],
+    "modelos": {
+      "ses": {
+        "modelo": "Suavizamiento exponencial simple",
+        "mae": 9.569,
+        "rmse": 11.526,
+        "mape": 15.693,
+        "aic": 164.77,
+        "parametros": {
+          "smoothing_level": 0.7456,
+          "smoothing_trend": NaN,
+          "smoothing_seasonal": NaN,
+          "damping_trend": NaN,
+          "initial_level": 38.7346,
+          "initial_trend": NaN,
+          "use_boxcox": 0.0,
+          "remove_bias": 0.0
+        }
+      },
+      "holt": {
+        "modelo": "Holt (tendencia amortiguada)",
+        "mae": 8.582,
+        "rmse": 10.4,
+        "mape": 14.114,
+        "aic": 168.65,
+        "parametros": {
+          "smoothing_level": 0.6239,
+          "smoothing_trend": 0.0,
+          "smoothing_seasonal": NaN,
+          "damping_trend": 0.8,
+          "initial_level": 32.5914,
+          "initial_trend": 6.0504,
+          "use_boxcox": 0.0,
+          "remove_bias": 0.0
+        }
+      },
+      "holt_winters": {
+        "modelo": "Holt-Winters aditivo",
+        "mae": 3.927,
+        "rmse": 4.896,
+        "mape": 6.763,
+        "aic": 129.27,
+        "parametros": {
+          "smoothing_level": 0.5986,
+          "smoothing_trend": NaN,
+          "smoothing_seasonal": 0.0,
+          "damping_trend": NaN,
+          "initial_level": 42.1318,
+          "initial_trend": NaN,
+          "use_boxcox": 0.0,
+          "remove_bias": 0.0
+        }
+      },
+      "sarima": {
+        "modelo": "SARIMA",
+        "mae": 6.017,
+        "rmse": 6.994,
+        "mape": 10.66,
+        "aic": 99.77,
+        "parametros": {
+          "orden": [
+            2,
+            1,
+            2
+          ],
+          "estacional": [
+            0,
+            1,
+            1,
+            12
+          ]
+        }
+      }
+    },
+    "ganador": "holt_winters",
+    "referencia_ingenua": {
+      "mae": 5.306,
+      "rmse": 6.645,
+      "mape": 9.34
+    }
+  },
+  "residuos": {
+    "n_residuos": 57,
+    "media": 0.596,
+    "desv_est": 3.293,
+    "ljung_box": {
+      "6": {
+        "estadistico": 8.693,
+        "p": 0.1916
+      },
+      "12": {
+        "estadistico": 16.352,
+        "p": 0.1756
+      }
+    },
+    "sin_autocorrelacion": true,
+    "arch_p": 0.4368,
+    "levene_mitades_p": 0.2275,
+    "varianza_estable": true,
+    "shapiro_p": 0.2552
+  },
+  "pronostico": {
+    "tabla": [
+      {
+        "periodo": "2026-10",
+        "pronostico": 52.86,
+        "li95": 46.41,
+        "ls95": 59.31
+      },
+      {
+        "periodo": "2026-11",
+        "pronostico": 59.04,
+        "li95": 52.58,
+        "ls95": 65.49
+      },
+      {
+        "periodo": "2026-12",
+        "pronostico": 62.6,
+        "li95": 56.15,
+        "ls95": 69.06
+      },
+      {
+        "periodo": "2027-01",
+        "pronostico": 56.46,
+        "li95": 50.01,
+        "ls95": 62.92
+      },
+      {
+        "periodo": "2027-02",
+        "pronostico": 58.31,
+        "li95": 51.85,
+        "ls95": 64.76
+      },
+      {
+        "periodo": "2027-03",
+        "pronostico": 61.77,
+        "li95": 55.32,
+        "ls95": 68.23
+      },
+      {
+        "periodo": "2027-04",
+        "pronostico": 67.3,
+        "li95": 60.84,
+        "ls95": 73.75
+      },
+      {
+        "periodo": "2027-05",
+        "pronostico": 64.77,
+        "li95": 58.32,
+        "ls95": 71.22
+      },
+      {
+        "periodo": "2027-06",
+        "pronostico": 63.1,
+        "li95": 56.65,
+        "ls95": 69.56
+      },
+      {
+        "periodo": "2027-07",
+        "pronostico": 64.07,
+        "li95": 57.61,
+        "ls95": 70.52
+      },
+      {
+        "periodo": "2027-08",
+        "pronostico": 61.38,
+        "li95": 54.92,
+        "ls95": 67.83
+      },
+      {
+        "periodo": "2027-09",
+        "pronostico": 49.05,
+        "li95": 42.59,
+        "ls95": 55.5
+      }
+    ],
+    "promedio": 60.06,
+    "frase_cliente": "Para Oct 2026 a Sep 2027 se espera una ocupación promedio de 60 %. En 95 de cada 100 escenarios, cada mes caerá dentro de la banda sombreada; fuera de ella sería una señal de cambio que conviene revisar."
+  },
+  "figuras": [
+    "docs/laboratorio/img/serie_manzanillo.png",
+    "docs/laboratorio/img/descomposicion_manzanillo.png",
+    "docs/laboratorio/img/acf_pacf_manzanillo.png",
+    "docs/laboratorio/img/comparacion_manzanillo.png",
+    "docs/laboratorio/img/residuos_manzanillo.png",
+    "docs/laboratorio/img/pronostico_lab_manzanillo.png"
+  ]
+}

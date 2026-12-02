@@ -1,0 +1,533 @@
+{
+  "semilla": 2026,
+  "corridas_totales": 106,
+  "factorial_2_3": {
+    "corridas": 24,
+    "replicas": 3,
+    "bloques": "réplica",
+    "anova_log_tiempo": {
+      "C(bloque)": {
+        "sum_sq": 0.00406,
+        "df": 2.0,
+        "F": 0.5095,
+        "PR(>F)": 0.61152,
+        "eta2_parcial": 0.06785
+      },
+      "C(formato)": {
+        "sum_sq": 18.25636,
+        "df": 1.0,
+        "F": 4580.27046,
+        "PR(>F)": 0.0,
+        "eta2_parcial": 0.99695
+      },
+      "C(compresion)": {
+        "sum_sq": 0.73106,
+        "df": 1.0,
+        "F": 183.4126,
+        "PR(>F)": 0.0,
+        "eta2_parcial": 0.92908
+      },
+      "C(tipos)": {
+        "sum_sq": 0.20569,
+        "df": 1.0,
+        "F": 51.60449,
+        "PR(>F)": 0.0,
+        "eta2_parcial": 0.7866
+      },
+      "C(formato):C(compresion)": {
+        "sum_sq": 0.48812,
+        "df": 1.0,
+        "F": 122.4637,
+        "PR(>F)": 0.0,
+        "eta2_parcial": 0.89741
+      },
+      "C(formato):C(tipos)": {
+        "sum_sq": 0.17806,
+        "df": 1.0,
+        "F": 44.67231,
+        "PR(>F)": 1e-05,
+        "eta2_parcial": 0.76139
+      },
+      "C(compresion):C(tipos)": {
+        "sum_sq": 0.0,
+        "df": 1.0,
+        "F": 0.00048,
+        "PR(>F)": 0.98287,
+        "eta2_parcial": 3e-05
+      },
+      "C(formato):C(compresion):C(tipos)": {
+        "sum_sq": 0.00044,
+        "df": 1.0,
+        "F": 0.11159,
+        "PR(>F)": 0.7433,
+        "eta2_parcial": 0.00791
+      },
+      "Residual": {
+        "sum_sq": 0.0558,
+        "df": 14.0,
+        "F": null,
+        "PR(>F)": null,
+        "eta2_parcial": 0.5
+      }
+    },
+    "anova_tamano": {
+      "C(bloque)": {
+        "sum_sq": 0.0,
+        "df": 2.0,
+        "F": 4.67437,
+        "PR(>F)": 0.02786,
+        "eta2_parcial": 0.4004
+      },
+      "C(formato)": {
+        "sum_sq": 117.64252,
+        "df": 1.0,
+        "F": 1.379005644963927e+30,
+        "PR(>F)": 0.0,
+        "eta2_parcial": 1.0
+      },
+      "C(compresion)": {
+        "sum_sq": 455.67378,
+        "df": 1.0,
+        "F": 5.34140817564816e+30,
+        "PR(>F)": 0.0,
+        "eta2_parcial": 1.0
+      },
+      "C(tipos)": {
+        "sum_sq": 4e-05,
+        "df": 1.0,
+        "F": 4.922304872064922e+23,
+        "PR(>F)": 0.0,
+        "eta2_parcial": 1.0
+      },
+      "C(formato):C(compresion)": {
+        "sum_sq": 117.90755,
+        "df": 1.0,
+        "F": 1.3821123431443402e+30,
+        "PR(>F)": 0.0,
+        "eta2_parcial": 1.0
+      },
+      "C(formato):C(tipos)": {
+        "sum_sq": 4e-05,
+        "df": 1.0,
+        "F": 4.922304872068647e+23,
+        "PR(>F)": 0.0,
+        "eta2_parcial": 1.0
+      },
+      "C(compresion):C(tipos)": {
+        "sum_sq": 0.0,
+        "df": 1.0,
+        "F": 1.7583000716719126e+16,
+        "PR(>F)": 0.0,
+        "eta2_parcial": 1.0
+      },
+      "C(formato):C(compresion):C(tipos)": {
+        "sum_sq": 0.0,
+        "df": 1.0,
+        "F": 1.7583000466849634e+16,
+        "PR(>F)": 0.0,
+        "eta2_parcial": 1.0
+      },
+      "Residual": {
+        "sum_sq": 0.0,
+        "df": 14.0,
+        "F": null,
+        "PR(>F)": null,
+        "eta2_parcial": 0.5
+      }
+    },
+    "efectos_log_tiempo": {
+      "A": -1.7443,
+      "B": 0.3491,
+      "C": -0.1852,
+      "AB": -0.2852,
+      "AC": -0.1723,
+      "BC": 0.0006,
+      "ABC": -0.0086
+    },
+    "efectos_tamano_mb": {
+      "A": -4.428,
+      "B": -8.7147,
+      "C": 0.0026,
+      "AB": 4.433,
+      "AC": 0.0026,
+      "BC": -0.0,
+      "ABC": -0.0
+    },
+    "supuestos": {
+      "shapiro_p": 0.0451,
+      "levene_p": 0.7023
+    },
+    "permutacion_p": {
+      "formato": 0.0005,
+      "compresion": 0.38631,
+      "tipos": 0.62619
+    },
+    "medias": [
+      {
+        "formato": "csv",
+        "compresion": "con",
+        "tipos": "categoricos",
+        "tiempo_s": 3.1441,
+        "tamano_mb": 2.0376,
+        "fidelidad_tipos_pct": 62.8571
+      },
+      {
+        "formato": "csv",
+        "compresion": "con",
+        "tipos": "texto",
+        "tiempo_s": 3.156,
+        "tamano_mb": 2.0376,
+        "fidelidad_tipos_pct": 100.0
+      },
+      {
+        "formato": "csv",
+        "compresion": "sin",
+        "tipos": "categoricos",
+        "tiempo_s": 1.6518,
+        "tamano_mb": 15.1853,
+        "fidelidad_tipos_pct": 62.8571
+      },
+      {
+        "formato": "csv",
+        "compresion": "sin",
+        "tipos": "texto",
+        "tiempo_s": 1.6889,
+        "tamano_mb": 15.1853,
+        "fidelidad_tipos_pct": 100.0
+      },
+      {
+        "formato": "parquet",
+        "compresion": "con",
+        "tipos": "categoricos",
+        "tiempo_s": 0.3451,
+        "tamano_mb": 2.0453,
+        "fidelidad_tipos_pct": 100.0
+      },
+      {
+        "formato": "parquet",
+        "compresion": "con",
+        "tipos": "texto",
+        "tiempo_s": 0.4969,
+        "tamano_mb": 2.04,
+        "fidelidad_tipos_pct": 100.0
+      },
+      {
+        "formato": "parquet",
+        "compresion": "sin",
+        "tipos": "categoricos",
+        "tiempo_s": 0.3286,
+        "tamano_mb": 6.327,
+        "fidelidad_tipos_pct": 100.0
+      },
+      {
+        "formato": "parquet",
+        "compresion": "sin",
+        "tipos": "texto",
+        "tiempo_s": 0.4624,
+        "tamano_mb": 6.3217,
+        "fidelidad_tipos_pct": 100.0
+      }
+    ]
+  },
+  "dos_factores": {
+    "corridas": 18,
+    "anova_log_tiempo": {
+      "C(formato)": {
+        "sum_sq": 11.99303,
+        "df": 2.0,
+        "F": 3181.69069,
+        "PR(>F)": 0.0,
+        "eta2_parcial": 0.99812
+      },
+      "C(compresion)": {
+        "sum_sq": 0.95656,
+        "df": 1.0,
+        "F": 507.54193,
+        "PR(>F)": 0.0,
+        "eta2_parcial": 0.9769
+      },
+      "C(formato):C(compresion)": {
+        "sum_sq": 0.20656,
+        "df": 2.0,
+        "F": 54.80013,
+        "PR(>F)": 0.0,
+        "eta2_parcial": 0.90132
+      },
+      "Residual": {
+        "sum_sq": 0.02262,
+        "df": 12.0,
+        "F": null,
+        "PR(>F)": null,
+        "eta2_parcial": 0.5
+      }
+    },
+    "supuestos": {
+      "shapiro_p": 0.7585,
+      "levene_p": 0.7976
+    },
+    "medias": [
+      {
+        "formato": "csv",
+        "compresion": "con",
+        "tiempo_s": 3.1461,
+        "tamano_mb": 2.0376
+      },
+      {
+        "formato": "csv",
+        "compresion": "sin",
+        "tiempo_s": 1.7307,
+        "tamano_mb": 15.1853
+      },
+      {
+        "formato": "json",
+        "compresion": "con",
+        "tiempo_s": 4.459,
+        "tamano_mb": 2.4881
+      },
+      {
+        "formato": "json",
+        "compresion": "sin",
+        "tiempo_s": 2.3864,
+        "tamano_mb": 35.4961
+      },
+      {
+        "formato": "parquet",
+        "compresion": "con",
+        "tiempo_s": 0.5422,
+        "tamano_mb": 2.04
+      },
+      {
+        "formato": "parquet",
+        "compresion": "sin",
+        "tiempo_s": 0.4622,
+        "tamano_mb": 6.3217
+      }
+    ]
+  },
+  "completo_vs_fraccionado": {
+    "matriz_2_4": [
+      [
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        1,
+        1
+      ],
+      [
+        -1,
+        1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        1,
+        -1,
+        1
+      ],
+      [
+        -1,
+        1,
+        1,
+        -1
+      ],
+      [
+        -1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        1,
+        -1,
+        -1,
+        1
+      ],
+      [
+        1,
+        -1,
+        1,
+        -1
+      ],
+      [
+        1,
+        -1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        -1,
+        -1
+      ],
+      [
+        1,
+        1,
+        -1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        -1
+      ],
+      [
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "matriz_2_4_1": [
+      [
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        1,
+        1
+      ],
+      [
+        -1,
+        1,
+        -1,
+        1
+      ],
+      [
+        -1,
+        1,
+        1,
+        -1
+      ],
+      [
+        1,
+        -1,
+        -1,
+        1
+      ],
+      [
+        1,
+        -1,
+        1,
+        -1
+      ],
+      [
+        1,
+        1,
+        -1,
+        -1
+      ],
+      [
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "relacion_definitoria": "I = ABCD",
+    "resolucion": "IV",
+    "alias": {
+      "A": "BCD",
+      "B": "ACD",
+      "C": "ABD",
+      "D": "ABC",
+      "AB": "CD",
+      "AC": "BD",
+      "AD": "BC",
+      "BC": "AD",
+      "BD": "AC",
+      "CD": "AB"
+    },
+    "tratamientos_completo": 16,
+    "tratamientos_fraccionado": 8,
+    "ahorro_pct": 50.0,
+    "efectos_completo": {
+      "A": -1.6495,
+      "B": 0.3782,
+      "C": -0.182,
+      "D": -1.2881,
+      "AB": -0.3665,
+      "AC": -0.2043,
+      "AD": 0.0723,
+      "BC": -0.0289,
+      "BD": 0.0521,
+      "CD": -0.0184,
+      "ABC": -0.0255,
+      "ABD": -0.0618,
+      "ACD": -0.0329,
+      "BCD": -0.0224
+    },
+    "efectos_fraccionado": {
+      "A": -1.6799,
+      "B": 0.4219,
+      "C": -0.296,
+      "D": -1.2634,
+      "AB": -0.341,
+      "AC": -0.1413,
+      "AD": 0.0806,
+      "BC": 0.0806,
+      "BD": -0.1413,
+      "CD": -0.341,
+      "ABC": -1.2634,
+      "ABD": -0.296,
+      "ACD": 0.4219,
+      "BCD": -1.6799
+    }
+  },
+  "confirmacion": {
+    "optimo": {
+      "formato": "parquet",
+      "compresion": "con",
+      "tipos": "categoricos"
+    },
+    "actual": {
+      "formato": "csv",
+      "compresion": "sin",
+      "tipos": "texto"
+    },
+    "prediccion_tiempo_s": 0.3451,
+    "observado_optimo_s": 0.3407,
+    "observado_actual_s": 1.702,
+    "mejora_pct": 80.0,
+    "welch_p": 3.614600859110974e-18,
+    "tamano_optimo_mb": 2.045,
+    "tamano_actual_mb": 15.185,
+    "fidelidad_optimo_pct": 100.0,
+    "fidelidad_actual_pct": 100.0
+  },
+  "figuras": [
+    "docs/laboratorio/img/exp_efectos_principales.png",
+    "docs/laboratorio/img/exp_interaccion.png",
+    "docs/laboratorio/img/exp_residuos.png",
+    "docs/laboratorio/img/exp_completo_vs_fraccionado.png"
+  ]
+}

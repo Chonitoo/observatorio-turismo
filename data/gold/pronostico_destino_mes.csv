@@ -73,7 +73,7 @@ Celaya,2027-08,2027,8,35.83,32.58,39.08,30.85,40.81,Ensamble: promedio de SARIMA
 Celaya,2027-09,2027,9,35.37,32.11,38.62,30.39,40.34,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
 Chihuahua,2026-10,2026,10,68.55,65.41,71.68,63.74,73.35,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
 Chihuahua,2026-11,2026,11,63.45,60.31,66.58,58.64,68.25,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-Chihuahua,2026-12,2026,12,56.24,53.11,59.38,51.44,61.05,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
+Chihuahua,2026-12,2026,12,56.25,53.11,59.38,51.44,61.05,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
 Chihuahua,2027-01,2027,1,48.57,45.44,51.71,43.77,53.38,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
 Chihuahua,2027-02,2027,2,56.45,53.31,59.58,51.64,61.25,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
 Chihuahua,2027-03,2027,3,59.77,56.63,62.9,54.97,64.57,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
@@ -144,11 +144,11 @@ Comitán de Domínguez,2027-07,2027,7,29.95,22.54,37.35,18.62,41.27,"SARIMAX(1,0
 Comitán de Domínguez,2027-08,2027,8,27.26,19.82,34.71,15.88,38.65,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-09
 Comitán de Domínguez,2027-09,2027,9,21.25,13.77,28.73,9.81,32.69,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-09
 Cozumel,2026-10,2026,10,41.59,34.18,49.0,30.26,52.92,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-09
-Cozumel,2026-11,2026,11,55.84,46.11,65.57,40.95,70.72,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-09
+Cozumel,2026-11,2026,11,55.84,46.1,65.57,40.95,70.72,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-09
 Cozumel,2026-12,2026,12,58.74,47.97,69.52,42.27,75.22,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-09
 Cozumel,2027-01,2027,1,59.94,48.65,71.23,42.68,77.21,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-09
 Cozumel,2027-02,2027,2,66.66,55.11,78.22,48.99,84.34,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-09
-Cozumel,2027-03,2027,3,64.33,52.64,76.02,46.45,82.2,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-09
+Cozumel,2027-03,2027,3,64.33,52.64,76.02,46.45,82.21,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-09
 Cozumel,2027-04,2027,4,51.39,39.63,63.15,33.4,69.37,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-09
 Cozumel,2027-05,2027,5,46.15,34.35,57.94,28.11,64.19,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-09
 Cozumel,2027-06,2027,6,46.59,34.77,58.4,28.52,64.66,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-09

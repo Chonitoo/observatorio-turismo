@@ -71,7 +71,11 @@ publicación y validación Frictionless del dataset → commit automático de da
 <tr><td>(b) Tabla antes/después</td><td>Sólo medía el rendimiento de E3; faltaban la confiabilidad de Actions y la calidad del pronóstico</td><td>Tabla ampliada con métricas reales de Actions, linaje, vigencia y error del pronóstico</td></tr>
 <tr><td>(c) Pipeline / Actions</td><td>Faltaba <code>openpyxl</code> en <code>requirements.txt</code> (la lectura del Excel de SECTUR habría fallado en Actions); aviso de Node.js 20 obsoleto en las acciones</td><td><code>openpyxl</code> declarado antes de la corrida #10; acciones actualizadas a <code>checkout@v5</code> y <code>setup-python@v6</code></td></tr>
 <tr><td>(d) Relatoría E3 con commits</td><td><code>docs/relatoria-E3.md</code> no tenía enlaces a commits</td><td>Sección 9 «Evidencia en commits» con 10 commits enlazados</td></tr>
-<tr><td>Revisión cruzada en clase</td><td colspan="2">Observaciones del equipo revisor: ______________________________________________</td></tr>
+<tr><td>Revisión cruzada en clase</td><td colspan="2">Proyecto individual: no hubo intercambio de repositorio con otro equipo. En su lugar se hizo una
+autoauditoría de los 4 puntos críticos con apoyo de un asistente de IA (Claude) como revisor. Las observaciones (a)–(d)
+de esta tabla son las que surgieron de esa revisión, y todas se corrigieron en los commits
+<a href="https://github.com/Chonitoo/observatorio-turismo/commit/25ea9b1188d627de10e55eec4ce077d84845f608">25ea9b1</a> y
+<a href="https://github.com/Chonitoo/observatorio-turismo/commit/76f089c">76f089c</a>.</td></tr>
 </table>
 
 <div class="pie">Fuentes: SECTUR-DataTur, Banco de México e INEGI. Elaboración propia.</div>

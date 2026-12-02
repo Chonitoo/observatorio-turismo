@@ -1,0 +1,378 @@
+{
+  "unidades": 64,
+  "variables": [
+    "ocupacion",
+    "estadia",
+    "extranjeros",
+    "densidad",
+    "estacionalidad",
+    "tamano",
+    "recuperacion"
+  ],
+  "grupos": {
+    "Ciudades": 45,
+    "Playa Pacífico": 14,
+    "Playa Golfo-Caribe": 5
+  },
+  "vector_medias": {
+    "ocupacion": 48.5743,
+    "estadia": 1.806,
+    "extranjeros": 17.0166,
+    "densidad": 2.0411,
+    "estacionalidad": 19.1937,
+    "tamano": 3.5483,
+    "recuperacion": 1.0176
+  },
+  "covarianzas": {
+    "ocupacion": {
+      "ocupacion": 197.6755,
+      "estadia": 9.0441,
+      "extranjeros": 137.2346,
+      "densidad": -0.6348,
+      "estacionalidad": 29.6022,
+      "tamano": 4.0675,
+      "recuperacion": 0.4843
+    },
+    "estadia": {
+      "ocupacion": 9.0441,
+      "estadia": 0.9687,
+      "extranjeros": 13.9658,
+      "densidad": 0.0799,
+      "estacionalidad": 1.9923,
+      "tamano": 0.2876,
+      "recuperacion": -0.0143
+    },
+    "extranjeros": {
+      "ocupacion": 137.2346,
+      "estadia": 13.9658,
+      "extranjeros": 405.1095,
+      "densidad": 2.059,
+      "estacionalidad": 40.3834,
+      "tamano": 3.8717,
+      "recuperacion": 0.1977
+    },
+    "densidad": {
+      "ocupacion": -0.6348,
+      "estadia": 0.0799,
+      "extranjeros": 2.059,
+      "densidad": 0.1875,
+      "estacionalidad": 0.3887,
+      "tamano": 0.0188,
+      "recuperacion": 0.0288
+    },
+    "estacionalidad": {
+      "ocupacion": 29.6022,
+      "estadia": 1.9923,
+      "extranjeros": 40.3834,
+      "densidad": 0.3887,
+      "estacionalidad": 32.648,
+      "tamano": 0.6909,
+      "recuperacion": 0.0034
+    },
+    "tamano": {
+      "ocupacion": 4.0675,
+      "estadia": 0.2876,
+      "extranjeros": 3.8717,
+      "densidad": 0.0188,
+      "estacionalidad": 0.6909,
+      "tamano": 0.2306,
+      "recuperacion": -0.0217
+    },
+    "recuperacion": {
+      "ocupacion": 0.4843,
+      "estadia": -0.0143,
+      "extranjeros": 0.1977,
+      "densidad": 0.0288,
+      "estacionalidad": 0.0034,
+      "tamano": -0.0217,
+      "recuperacion": 0.0378
+    }
+  },
+  "correlaciones": {
+    "ocupacion": {
+      "ocupacion": 1.0,
+      "estadia": 0.654,
+      "extranjeros": 0.485,
+      "densidad": -0.104,
+      "estacionalidad": 0.368,
+      "tamano": 0.603,
+      "recuperacion": 0.177
+    },
+    "estadia": {
+      "ocupacion": 0.654,
+      "estadia": 1.0,
+      "extranjeros": 0.705,
+      "densidad": 0.187,
+      "estacionalidad": 0.354,
+      "tamano": 0.609,
+      "recuperacion": -0.075
+    },
+    "extranjeros": {
+      "ocupacion": 0.485,
+      "estadia": 0.705,
+      "extranjeros": 1.0,
+      "densidad": 0.236,
+      "estacionalidad": 0.351,
+      "tamano": 0.401,
+      "recuperacion": 0.051
+    },
+    "densidad": {
+      "ocupacion": -0.104,
+      "estadia": 0.187,
+      "extranjeros": 0.236,
+      "densidad": 1.0,
+      "estacionalidad": 0.157,
+      "tamano": 0.091,
+      "recuperacion": 0.342
+    },
+    "estacionalidad": {
+      "ocupacion": 0.368,
+      "estadia": 0.354,
+      "extranjeros": 0.351,
+      "densidad": 0.157,
+      "estacionalidad": 1.0,
+      "tamano": 0.252,
+      "recuperacion": 0.003
+    },
+    "tamano": {
+      "ocupacion": 0.603,
+      "estadia": 0.609,
+      "extranjeros": 0.401,
+      "densidad": 0.091,
+      "estacionalidad": 0.252,
+      "tamano": 1.0,
+      "recuperacion": -0.232
+    },
+    "recuperacion": {
+      "ocupacion": 0.177,
+      "estadia": -0.075,
+      "extranjeros": 0.051,
+      "densidad": 0.342,
+      "estacionalidad": 0.003,
+      "tamano": -0.232,
+      "recuperacion": 1.0
+    }
+  },
+  "mardia": {
+    "asimetria_b1p": 29.989,
+    "asimetria_p": 3.192701541625734e-29,
+    "curtosis_b2p": 83.136,
+    "curtosis_esperada": 63,
+    "curtosis_p": 7.204127495493113e-13,
+    "normal_multivariada": false
+  },
+  "mahalanobis_atipicos": [
+    "Nuevo Nayarit",
+    "Playas de Rosarito",
+    "Riviera Maya",
+    "San Juan de los Lagos"
+  ],
+  "pca": {
+    "varianza_explicada": [
+      0.4275,
+      0.1999,
+      0.1258,
+      0.1105,
+      0.0819,
+      0.0353,
+      0.0192
+    ],
+    "acumulada": [
+      0.4275,
+      0.6274,
+      0.7531,
+      0.8637,
+      0.9455,
+      0.9808,
+      1.0
+    ],
+    "valores_propios": [
+      2.9923,
+      1.3992,
+      0.8803,
+      0.7738,
+      0.573,
+      0.2469,
+      0.1345
+    ],
+    "componentes_kaiser": 2,
+    "cargas": {
+      "CP1": {
+        "ocupacion": 0.466,
+        "estadia": 0.516,
+        "extranjeros": 0.455,
+        "densidad": 0.124,
+        "estacionalidad": 0.323,
+        "tamano": 0.436,
+        "recuperacion": 0.005
+      },
+      "CP2": {
+        "ocupacion": -0.08,
+        "estadia": -0.043,
+        "extranjeros": 0.125,
+        "densidad": 0.648,
+        "estacionalidad": 0.096,
+        "tamano": -0.257,
+        "recuperacion": 0.694
+      },
+      "CP3": {
+        "ocupacion": 0.546,
+        "estadia": -0.082,
+        "extranjeros": -0.121,
+        "densidad": -0.561,
+        "estacionalidad": -0.127,
+        "tamano": -0.112,
+        "recuperacion": 0.58
+      },
+      "CP4": {
+        "ocupacion": -0.016,
+        "estadia": -0.189,
+        "extranjeros": -0.1,
+        "densidad": -0.179,
+        "estacionalidad": 0.916,
+        "tamano": -0.282,
+        "recuperacion": -0.06
+      },
+      "CP5": {
+        "ocupacion": -0.174,
+        "estadia": 0.21,
+        "extranjeros": 0.683,
+        "densidad": -0.277,
+        "estacionalidad": -0.129,
+        "tamano": -0.6,
+        "recuperacion": -0.076
+      },
+      "CP6": {
+        "ocupacion": 0.13,
+        "estadia": 0.702,
+        "extranjeros": -0.529,
+        "densidad": 0.116,
+        "estacionalidad": -0.028,
+        "tamano": -0.428,
+        "recuperacion": -0.11
+      },
+      "CP7": {
+        "ocupacion": 0.656,
+        "estadia": -0.391,
+        "extranjeros": 0.076,
+        "densidad": 0.357,
+        "estacionalidad": -0.118,
+        "tamano": -0.328,
+        "recuperacion": -0.401
+      }
+    },
+    "nombres": {
+      "CP1": "Índice de consolidación turística",
+      "CP2": "Índice de recuperación con turismo familiar"
+    }
+  },
+  "manova": {
+    "Wilks' lambda": {
+      "valor": 0.2756,
+      "F": 7.109,
+      "p": 2.924376919357336e-10
+    },
+    "Pillai's trace": {
+      "valor": 0.8807,
+      "F": 6.295,
+      "p": 3.932533215249469e-09
+    }
+  },
+  "pillai_permutacion_p": 0.001,
+  "anovas": {
+    "ocupacion": {
+      "F": 4.377,
+      "p": 0.01673723551779685,
+      "p_bonferroni": 0.11716064862457795
+    },
+    "estadia": {
+      "F": 14.764,
+      "p": 5.896779374244244e-06,
+      "p_bonferroni": 4.1277455619709703e-05
+    },
+    "extranjeros": {
+      "F": 25.541,
+      "p": 8.742223419213088e-09,
+      "p_bonferroni": 6.119556393449162e-08
+    },
+    "densidad": {
+      "F": 16.417,
+      "p": 1.975274153205544e-06,
+      "p_bonferroni": 1.3826919072438808e-05
+    },
+    "estacionalidad": {
+      "F": 8.077,
+      "p": 0.0007729404696999687,
+      "p_bonferroni": 0.0054105832878997805
+    },
+    "tamano": {
+      "F": 3.794,
+      "p": 0.027979445007277653,
+      "p_bonferroni": 0.19585611505094358
+    },
+    "recuperacion": {
+      "F": 2.77,
+      "p": 0.0705238359142196,
+      "p_bonferroni": 0.49366685139953714
+    }
+  },
+  "medias_por_grupo": {
+    "Ciudades": {
+      "ocupacion": 45.574,
+      "estadia": 1.461,
+      "extranjeros": 9.669,
+      "densidad": 1.879,
+      "estacionalidad": 17.513,
+      "tamano": 3.467,
+      "recuperacion": 0.991
+    },
+    "Playa Golfo-Caribe": {
+      "ocupacion": 61.09,
+      "estadia": 3.149,
+      "extranjeros": 56.961,
+      "densidad": 2.288,
+      "estacionalidad": 22.564,
+      "tamano": 4.04,
+      "recuperacion": 0.962
+    },
+    "Playa Pacífico": {
+      "ocupacion": 53.748,
+      "estadia": 2.435,
+      "extranjeros": 26.369,
+      "densidad": 2.475,
+      "estacionalidad": 23.392,
+      "tamano": 3.633,
+      "recuperacion": 1.122
+    }
+  },
+  "gemelos_manzanillo": [
+    {
+      "centro": "Xalapa",
+      "distancia": 0.703
+    },
+    {
+      "centro": "Veracruz-Boca del Río",
+      "distancia": 0.796
+    },
+    {
+      "centro": "Puerto Escondido",
+      "distancia": 0.819
+    }
+  ],
+  "posicion": {
+    "Manzanillo": {
+      "CP1": -0.034,
+      "CP2": 0.91
+    },
+    "Colima": {
+      "CP1": -1.438,
+      "CP2": -0.441
+    }
+  },
+  "figuras": [
+    "docs/laboratorio/img/mv_correlaciones.png",
+    "docs/laboratorio/img/mv_normalidad_sedimentacion.png",
+    "docs/laboratorio/img/mv_biplot.png",
+    "docs/laboratorio/img/mv_grupos.png"
+  ]
+}

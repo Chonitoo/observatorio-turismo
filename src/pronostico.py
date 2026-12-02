@@ -10,9 +10,10 @@ ni el nivel pronosticado. Los meses faltantes se interpolan sólo para ajustar e
 
 Validación
 ----------
-Para cada destino se reserva el último año (12 meses), se ajusta con lo anterior y se comparan tres
-candidatos: SARIMAX, ingenuo estacional ("el mismo mes del año pasado") y su promedio (ensamble). Se
-publica el de menor error (MAE); las bandas de ingenuo y ensamble se construyen con ese error real.
+Para cada destino se reserva el último año (12 meses), se ajusta con lo anterior y se comparan cuatro
+candidatos: SARIMAX, ingenuo estacional ("el mismo mes del año pasado"), su promedio (ensamble) y
+Holt-Winters aditivo con el régimen pospandemia (ver laboratorio/01_series_tiempo.ipynb). Se publica el de
+menor error (MAE); las bandas de los candidatos sin intervalo propio se construyen con ese error real.
 
 Salidas
 -------
@@ -34,7 +35,9 @@ from src.pipeline.io_rapido import escribir_csv
 HORIZONTE = 12
 METODOS = {"modelo": "SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",
            "ingenuo": "Ingenuo estacional (mismo mes del año anterior)",
-           "ensamble": "Ensamble: promedio de SARIMAX e ingenuo estacional"}
+           "ensamble": "Ensamble: promedio de SARIMAX e ingenuo estacional",
+           "holt_winters": "Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)"}
+INICIO_HW = "2022-01"   # Holt-Winters no puede "apagar" la pandemia: se ajusta con el régimen actual
 MIN_MESES = 60
 SALIDA = C.ORO / "pronostico_destino_mes.csv"
 METRICAS = C.RAIZ / "reports" / "E4" / "pronostico_metricas.json"
@@ -67,6 +70,16 @@ def _ingenuo(y: pd.Series, pasos: int) -> np.ndarray:
     return np.resize(ultimo, pasos)
 
 
+def _holt_winters(y: pd.Series, pasos: int) -> np.ndarray:
+    from statsmodels.tsa.holtwinters import ExponentialSmoothing
+    z = y[y.index >= pd.Period(INICIO_HW, freq="M")]
+    with warnings.catch_warnings():
+        warnings.simplefilter("ignore")
+        r = ExponentialSmoothing(z.to_timestamp(), trend=None, seasonal="add", seasonal_periods=12,
+                                 initialization_method="estimated").fit()
+    return r.forecast(pasos).to_numpy()
+
+
 def _errores(real: np.ndarray, pred: np.ndarray) -> dict:
     e = np.abs(real - pred)
     return {"mae": round(float(e.mean()), 2), "mape": round(float(100 * (e / np.maximum(real, 1)).mean()), 2)}
@@ -92,6 +105,10 @@ def pronosticar() -> dict:
             errores["ensamble"] = _errores(real, (p_mod_v + p_ing_v) / 2)
         except Exception as e:  # noqa: BLE001 - un destino problemático no detiene a los demás
             errores["modelo"] = errores["ensamble"] = {"mae": np.inf, "mape": np.inf, "error": type(e).__name__}
+        try:
+            errores["holt_winters"] = _errores(real, np.clip(_holt_winters(ent, HORIZONTE), 0, 100))
+        except Exception as e:  # noqa: BLE001
+            errores["holt_winters"] = {"mae": np.inf, "mape": np.inf, "error": type(e).__name__}
         elegido = min(errores, key=lambda k: errores[k]["mae"])
 
         # --- pronóstico final con toda la serie
@@ -101,7 +118,9 @@ def pronosticar() -> dict:
         if elegido == "modelo":
             p, i80, i95 = _ajustar(y, covid, HORIZONTE)
         else:
-            if elegido == "ensamble":
+            if elegido == "holt_winters":
+                p = np.clip(_holt_winters(y, HORIZONTE), 0, 100)
+            elif elegido == "ensamble":
                 p_mod, _, _ = _ajustar(y, covid, HORIZONTE)
                 p = (np.clip(p_mod, 0, 100) + p_ing) / 2
             else:

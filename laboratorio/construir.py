@@ -168,7 +168,68 @@ def experimento():
     ]
 
 
+def multivariado():
+    return [
+        md("# Laboratorio 3 · Mapa multivariado de destinos\n\n"
+           "**Pregunta analítica (E3):** ¿los destinos de playa del Pacífico, de playa del Golfo y Caribe y las ciudades se "
+           "comportan distinto cuando se miran varias variables a la vez? ¿Dónde queda Manzanillo y a quién se parece?\n\n"
+           "Unidad de análisis: los 64 destinos, con su comportamiento de 2022 en adelante. Lógica: "
+           "`src/laboratorio/multivariado.py`; las coordenadas del mapa se publican en `data/gold/perfiles_destino.csv` y "
+           "se muestran en el tablero (pestaña Perfiles)."),
+        py(ARRANQUE + "\nfrom src.laboratorio import multivariado as M\nR = M.ejecutar()\nP = R['pca']"),
+        md("## 1. Matriz multivariada: siete variables por destino"),
+        py("display(pd.DataFrame({'Variable': [M.ETIQUETAS[v] for v in M.VARIABLES], 'Media': list(R['vector_medias'].values())}))\n"
+           "display(Markdown('**Matriz de covarianzas:**'))\ndisplay(pd.DataFrame(R['covarianzas']))\n"
+           "display(Image(str(RAIZ / R['figuras'][0])))"),
+        py("display(Markdown(f\"\"\"Grupos: {R['grupos']}. Las correlaciones más fuertes son entre ocupación, estadía, % de "
+           "extranjeros y tamaño: los destinos grandes e internacionales retienen más noches y se llenan más. La recuperación "
+           "pos/pre casi no se relaciona con ellas: es otra dimensión del comportamiento.\"\"\"))"),
+        md("## 2. Normalidad multivariada"),
+        py("N = R['mardia']\ndisplay(Image(str(RAIZ / R['figuras'][1])))\n"
+           "display(Markdown(f\"\"\"**Mardia:** asimetría b₁,ₚ = {N['asimetria_b1p']} (p = {N['asimetria_p']:.1e}); curtosis b₂,ₚ = {N['curtosis_b2p']} "
+           "contra {N['curtosis_esperada']} esperada (p = {N['curtosis_p']:.1e}). "
+           "{'Se rechaza' if not N['normal_multivariada'] else 'No se rechaza'} la normalidad multivariada; el Q-Q de Mahalanobis muestra la cola: "
+           "destinos atípicos como {', '.join(R['mahalanobis_atipicos'][:5])}. Consecuencia (puerta 3): el MANOVA se lee con la "
+           "**traza de Pillai**, la más robusta a la falta de normalidad, y se confirma con una prueba de permutación.\"\"\"))"),
+        md("## 3. Componentes principales (datos estandarizados)"),
+        py("display(Markdown('Se estandariza (z-score) porque las variables tienen unidades muy distintas (%, noches, log de cuartos); sin estandarizar, la de mayor varianza dominaría.'))\n"
+           "display(pd.DataFrame({'Valor propio': P['valores_propios'], 'Varianza explicada': P['varianza_explicada'], 'Acumulada': P['acumulada']}, index=[f'CP{i+1}' for i in range(len(P['valores_propios']))]))\n"
+           "display(pd.DataFrame(P['cargas'])[['CP1','CP2','CP3']].rename(index=M.ETIQUETAS))"),
+        py("display(Markdown(f\"\"\"Por el criterio de Kaiser (valor propio > 1) se retienen **{P['componentes_kaiser']} componentes**, que explican "
+           "{100*P['acumulada'][1]:.0f} % de la varianza.\n\n"
+           "- **CP1 · {P['nombres']['CP1']}** ({100*P['varianza_explicada'][0]:.0f} %): cargas positivas de estadía, ocupación, % de extranjeros y tamaño. "
+           "Un valor alto describe un destino grande, internacional, lleno y de estancias largas.\n"
+           "- **CP2 · {P['nombres']['CP2']}** ({100*P['varianza_explicada'][1]:.0f} %): recuperación pos/pre y turistas por cuarto, con tamaño en contra. "
+           "Un valor alto describe destinos más chicos que se recuperaron con fuerza después de la pandemia, con más personas por cuarto (familias).\"\"\"))"),
+        md("## 4. El mapa: biplot de los 64 destinos"),
+        py("display(Image(str(RAIZ / R['figuras'][2])))\nG = R['gemelos_manzanillo']; pos = R['posicion']\n"
+           "display(Markdown(f\"\"\"**Lectura para el cliente.** Manzanillo (CP1 = {pos['Manzanillo']['CP1']}, CP2 = {pos['Manzanillo']['CP2']}) está en el centro del "
+           "índice de consolidación: todavía no es un destino internacional de estancia larga como Los Cabos, Nuevo Nayarit o Cancún "
+           "(extremo derecho), pero sí está arriba en recuperación con turismo familiar. Su camino de crecimiento es moverse hacia la "
+           "derecha: más turismo internacional y más noches por visita. Colima capital (CP1 = {pos['Colima']['CP1']}) se comporta como "
+           "una ciudad de negocios chica.\n\n"
+           "**Destinos gemelos de Manzanillo** (los más cercanos en los tres primeros componentes): "
+           "{', '.join(g['centro'] for g in G)}. Son los mejores puntos de comparación para medir su desempeño.\"\"\"))"),
+        md("## 5. MANOVA: ¿los tres grupos son distintos?"),
+        py("display(pd.DataFrame(R['manova']).T)\ndisplay(Image(str(RAIZ / R['figuras'][3])))\n"
+           "V = R['manova']\n"
+           "display(Markdown(f\"\"\"Lambda de Wilks = {V[\"Wilks' lambda\"]['valor']} (p = {V[\"Wilks' lambda\"]['p']:.1e}) y traza de Pillai = "
+           "{V[\"Pillai's trace\"]['valor']} (p = {V[\"Pillai's trace\"]['p']:.1e}). La permutación de etiquetas (999 veces) da p = "
+           "{R['pillai_permutacion_p']}: los grupos **sí** tienen perfiles multivariados distintos, aun sin suponer normalidad. "
+           "Nota: el grupo Golfo-Caribe sólo tiene 5 destinos, por eso se privilegia Pillai.\"\"\"))"),
+        md("### ¿Por qué no basta con siete ANOVA separados?"),
+        py("A = pd.DataFrame(R['anovas']).T.rename(index=M.ETIQUETAS)\ndisplay(A)\n"
+           "display(Markdown(f\"\"\"Correr un ANOVA por variable infla el error tipo I: con 7 pruebas al 5 %, la probabilidad de al menos un falso "
+           "positivo es 1 − 0.95⁷ ≈ 30 %. Además, los ANOVA ignoran que las variables están correlacionadas (sección 1) y pueden no "
+           "ver diferencias que sólo aparecen en la combinación de variables. El MANOVA prueba todo a la vez con un solo nivel de "
+           "significancia y usa la matriz de covarianzas; los ANOVA con corrección de Bonferroni sólo sirven después, para ver qué "
+           "variables explican la diferencia.\"\"\"))\n"
+           "pd.DataFrame(R['medias_por_grupo']).T.rename(columns=M.ETIQUETAS)"),
+    ]
+
+
 CUADERNOS = {"series": ("01_series_tiempo.ipynb", series),
+             "multivariado": ("03_multivariado.ipynb", multivariado),
              "experimento": ("02_experimento_factorial.ipynb", experimento)}
 
 

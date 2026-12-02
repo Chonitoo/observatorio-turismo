@@ -45,6 +45,9 @@ jobs:
       - name: Pronóstico de ocupación a 12 meses (validado contra el último año)
         run: python -m src.pronostico
 
+      - name: Perfiles multivariados de destinos (PCA y MANOVA)
+        run: python -m src.laboratorio.multivariado
+
       - name: Publicar dataset curado y validarlo (Frictionless)
         run: |
           python -m src.publicar

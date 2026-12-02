@@ -1,13 +1,14 @@
 {
-  "fecha_utc": "2026-12-02T13:47:47Z",
+  "fecha_utc": "2026-12-02T16:05:30Z",
   "destinos": 64,
   "horizonte_meses": 12,
   "metodo_elegido_por_destinos": {
-    "ensamble": 29,
-    "modelo": 21,
-    "ingenuo": 14
+    "ensamble": 20,
+    "modelo": 19,
+    "holt_winters": 15,
+    "ingenuo": 10
   },
-  "mae_mediano_publicado_pts": 3.5,
+  "mae_mediano_publicado_pts": 3.41,
   "mae_mediano_ingenuo_pts": 4.33,
   "por_destino": {
     "Acapulco": {
@@ -22,6 +23,10 @@
       "ensamble": {
         "mae": 4.41,
         "mape": 8.88
+      },
+      "holt_winters": {
+        "mae": 7.21,
+        "mape": 14.59
       },
       "elegido": "ingenuo",
       "metodo_publicado": "Ingenuo estacional (mismo mes del año anterior)",
@@ -41,6 +46,10 @@
         "mae": 4.1,
         "mape": 8.2
       },
+      "holt_winters": {
+        "mae": 4.93,
+        "mape": 9.93
+      },
       "elegido": "ensamble",
       "metodo_publicado": "Ensamble: promedio de SARIMAX e ingenuo estacional",
       "mae_publicado": 4.1,
@@ -58,6 +67,10 @@
       "ensamble": {
         "mae": 4.81,
         "mape": 7.31
+      },
+      "holt_winters": {
+        "mae": 3.46,
+        "mape": 5.0
       },
       "elegido": "ingenuo",
       "metodo_publicado": "Ingenuo estacional (mismo mes del año anterior)",
@@ -77,9 +90,13 @@
         "mae": 7.21,
         "mape": 19.4
       },
-      "elegido": "modelo",
-      "metodo_publicado": "SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",
-      "mae_publicado": 7.14,
+      "holt_winters": {
+        "mae": 6.55,
+        "mape": 16.6
+      },
+      "elegido": "holt_winters",
+      "metodo_publicado": "Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",
+      "mae_publicado": 6.55,
       "meses_entrenamiento": 129
     },
     "Cancún": {
@@ -94,6 +111,10 @@
       "ensamble": {
         "mae": 3.02,
         "mape": 4.67
+      },
+      "holt_winters": {
+        "mae": 3.28,
+        "mape": 5.0
       },
       "elegido": "ensamble",
       "metodo_publicado": "Ensamble: promedio de SARIMAX e ingenuo estacional",
@@ -113,9 +134,13 @@
         "mae": 2.54,
         "mape": 7.02
       },
-      "elegido": "ensamble",
-      "metodo_publicado": "Ensamble: promedio de SARIMAX e ingenuo estacional",
-      "mae_publicado": 2.54,
+      "holt_winters": {
+        "mae": 2.06,
+        "mape": 5.9
+      },
+      "elegido": "holt_winters",
+      "metodo_publicado": "Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",
+      "mae_publicado": 2.06,
       "meses_entrenamiento": 129
     },
     "Chihuahua": {
@@ -130,6 +155,10 @@
       "ensamble": {
         "mae": 2.45,
         "mape": 4.25
+      },
+      "holt_winters": {
+        "mae": 3.28,
+        "mape": 5.71
       },
       "elegido": "ensamble",
       "metodo_publicado": "Ensamble: promedio de SARIMAX e ingenuo estacional",
@@ -149,6 +178,10 @@
         "mae": 3.84,
         "mape": 6.56
       },
+      "holt_winters": {
+        "mae": 4.11,
+        "mape": 7.03
+      },
       "elegido": "ensamble",
       "metodo_publicado": "Ensamble: promedio de SARIMAX e ingenuo estacional",
       "mae_publicado": 3.84,
@@ -166,6 +199,10 @@
       "ensamble": {
         "mae": 3.36,
         "mape": 5.65
+      },
+      "holt_winters": {
+        "mae": 4.44,
+        "mape": 7.52
       },
       "elegido": "ingenuo",
       "metodo_publicado": "Ingenuo estacional (mismo mes del año anterior)",
@@ -185,6 +222,10 @@
         "mae": 4.68,
         "mape": 11.66
       },
+      "holt_winters": {
+        "mae": 5.88,
+        "mape": 14.74
+      },
       "elegido": "modelo",
       "metodo_publicado": "SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",
       "mae_publicado": 4.28,
@@ -202,6 +243,10 @@
       "ensamble": {
         "mae": 10.72,
         "mape": 19.35
+      },
+      "holt_winters": {
+        "mae": 10.92,
+        "mape": 19.67
       },
       "elegido": "modelo",
       "metodo_publicado": "SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",
@@ -221,6 +266,10 @@
         "mae": 3.28,
         "mape": 12.05
       },
+      "holt_winters": {
+        "mae": 2.42,
+        "mape": 8.81
+      },
       "elegido": "modelo",
       "metodo_publicado": "SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",
       "mae_publicado": 1.7,
@@ -238,6 +287,10 @@
       "ensamble": {
         "mae": 2.8,
         "mape": 4.92
+      },
+      "holt_winters": {
+        "mae": 2.73,
+        "mape": 5.04
       },
       "elegido": "modelo",
       "metodo_publicado": "SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",
@@ -257,9 +310,13 @@
         "mae": 5.41,
         "mape": 15.51
       },
-      "elegido": "ensamble",
-      "metodo_publicado": "Ensamble: promedio de SARIMAX e ingenuo estacional",
-      "mae_publicado": 5.41,
+      "holt_winters": {
+        "mae": 4.14,
+        "mape": 11.81
+      },
+      "elegido": "holt_winters",
+      "metodo_publicado": "Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",
+      "mae_publicado": 4.14,
       "meses_entrenamiento": 129
     },
     "Durango": {
@@ -274,6 +331,10 @@
       "ensamble": {
         "mae": 3.15,
         "mape": 6.14
+      },
+      "holt_winters": {
+        "mae": 3.83,
+        "mape": 7.51
       },
       "elegido": "ensamble",
       "metodo_publicado": "Ensamble: promedio de SARIMAX e ingenuo estacional",
@@ -293,6 +354,10 @@
         "mae": 6.53,
         "mape": 27.14
       },
+      "holt_winters": {
+        "mae": 7.15,
+        "mape": 29.87
+      },
       "elegido": "ensamble",
       "metodo_publicado": "Ensamble: promedio de SARIMAX e ingenuo estacional",
       "mae_publicado": 6.53,
@@ -310,6 +375,10 @@
       "ensamble": {
         "mae": 2.46,
         "mape": 5.06
+      },
+      "holt_winters": {
+        "mae": 2.7,
+        "mape": 5.72
       },
       "elegido": "ensamble",
       "metodo_publicado": "Ensamble: promedio de SARIMAX e ingenuo estacional",
@@ -329,6 +398,10 @@
         "mae": 3.43,
         "mape": 8.26
       },
+      "holt_winters": {
+        "mae": 4.05,
+        "mape": 10.17
+      },
       "elegido": "modelo",
       "metodo_publicado": "SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",
       "mae_publicado": 3.19,
@@ -346,6 +419,10 @@
       "ensamble": {
         "mae": 5.11,
         "mape": 10.02
+      },
+      "holt_winters": {
+        "mae": 5.7,
+        "mape": 11.2
       },
       "elegido": "ensamble",
       "metodo_publicado": "Ensamble: promedio de SARIMAX e ingenuo estacional",
@@ -365,6 +442,10 @@
         "mae": 1.92,
         "mape": 5.88
       },
+      "holt_winters": {
+        "mae": 1.95,
+        "mape": 5.94
+      },
       "elegido": "ensamble",
       "metodo_publicado": "Ensamble: promedio de SARIMAX e ingenuo estacional",
       "mae_publicado": 1.92,
@@ -382,6 +463,10 @@
       "ensamble": {
         "mae": 7.88,
         "mape": 24.86
+      },
+      "holt_winters": {
+        "mae": 8.87,
+        "mape": 24.36
       },
       "elegido": "ingenuo",
       "metodo_publicado": "Ingenuo estacional (mismo mes del año anterior)",
@@ -401,6 +486,10 @@
         "mae": 3.53,
         "mape": 6.49
       },
+      "holt_winters": {
+        "mae": 4.61,
+        "mape": 8.51
+      },
       "elegido": "ensamble",
       "metodo_publicado": "Ensamble: promedio de SARIMAX e ingenuo estacional",
       "mae_publicado": 3.53,
@@ -419,9 +508,13 @@
         "mae": 3.83,
         "mape": 5.9
       },
-      "elegido": "ingenuo",
-      "metodo_publicado": "Ingenuo estacional (mismo mes del año anterior)",
-      "mae_publicado": 2.97,
+      "holt_winters": {
+        "mae": 2.94,
+        "mape": 4.73
+      },
+      "elegido": "holt_winters",
+      "metodo_publicado": "Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",
+      "mae_publicado": 2.94,
       "meses_entrenamiento": 129
     },
     "León": {
@@ -437,9 +530,13 @@
         "mae": 3.88,
         "mape": 11.29
       },
-      "elegido": "ensamble",
-      "metodo_publicado": "Ensamble: promedio de SARIMAX e ingenuo estacional",
-      "mae_publicado": 3.88,
+      "holt_winters": {
+        "mae": 3.73,
+        "mape": 10.58
+      },
+      "elegido": "holt_winters",
+      "metodo_publicado": "Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",
+      "mae_publicado": 3.73,
       "meses_entrenamiento": 129
     },
     "Loreto": {
@@ -455,9 +552,13 @@
         "mae": 8.57,
         "mape": 14.76
       },
-      "elegido": "ensamble",
-      "metodo_publicado": "Ensamble: promedio de SARIMAX e ingenuo estacional",
-      "mae_publicado": 8.57,
+      "holt_winters": {
+        "mae": 6.67,
+        "mape": 11.95
+      },
+      "elegido": "holt_winters",
+      "metodo_publicado": "Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",
+      "mae_publicado": 6.67,
       "meses_entrenamiento": 122
     },
     "Los Cabos": {
@@ -472,6 +573,10 @@
       "ensamble": {
         "mae": 1.28,
         "mape": 1.89
+      },
+      "holt_winters": {
+        "mae": 3.32,
+        "mape": 4.58
       },
       "elegido": "ensamble",
       "metodo_publicado": "Ensamble: promedio de SARIMAX e ingenuo estacional",
@@ -491,6 +596,10 @@
         "mae": 5.12,
         "mape": 11.61
       },
+      "holt_winters": {
+        "mae": 6.99,
+        "mape": 15.19
+      },
       "elegido": "ingenuo",
       "metodo_publicado": "Ingenuo estacional (mismo mes del año anterior)",
       "mae_publicado": 4.45,
@@ -509,9 +618,13 @@
         "mae": 4.76,
         "mape": 8.28
       },
-      "elegido": "ensamble",
-      "metodo_publicado": "Ensamble: promedio de SARIMAX e ingenuo estacional",
-      "mae_publicado": 4.76,
+      "holt_winters": {
+        "mae": 3.93,
+        "mape": 6.76
+      },
+      "elegido": "holt_winters",
+      "metodo_publicado": "Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",
+      "mae_publicado": 3.93,
       "meses_entrenamiento": 129
     },
     "Mazatlán": {
@@ -526,6 +639,10 @@
       "ensamble": {
         "mae": 3.71,
         "mape": 6.47
+      },
+      "holt_winters": {
+        "mae": 4.86,
+        "mape": 8.5
       },
       "elegido": "modelo",
       "metodo_publicado": "SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",
@@ -545,6 +662,10 @@
         "mae": 3.85,
         "mape": 7.48
       },
+      "holt_winters": {
+        "mae": 3.48,
+        "mape": 6.56
+      },
       "elegido": "ingenuo",
       "metodo_publicado": "Ingenuo estacional (mismo mes del año anterior)",
       "mae_publicado": 2.76,
@@ -562,6 +683,10 @@
       "ensamble": {
         "mae": 2.65,
         "mape": 4.34
+      },
+      "holt_winters": {
+        "mae": 3.08,
+        "mape": 5.02
       },
       "elegido": "modelo",
       "metodo_publicado": "SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",
@@ -581,9 +706,13 @@
         "mae": 6.24,
         "mape": 10.44
       },
-      "elegido": "modelo",
-      "metodo_publicado": "SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",
-      "mae_publicado": 6.17,
+      "holt_winters": {
+        "mae": 4.0,
+        "mape": 6.74
+      },
+      "elegido": "holt_winters",
+      "metodo_publicado": "Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",
+      "mae_publicado": 4.0,
       "meses_entrenamiento": 129
     },
     "Mérida": {
@@ -598,6 +727,10 @@
       "ensamble": {
         "mae": 4.34,
         "mape": 8.44
+      },
+      "holt_winters": {
+        "mae": 6.46,
+        "mape": 12.49
       },
       "elegido": "ingenuo",
       "metodo_publicado": "Ingenuo estacional (mismo mes del año anterior)",
@@ -617,6 +750,10 @@
         "mae": 1.55,
         "mape": 2.42
       },
+      "holt_winters": {
+        "mae": 2.94,
+        "mape": 4.15
+      },
       "elegido": "ensamble",
       "metodo_publicado": "Ensamble: promedio de SARIMAX e ingenuo estacional",
       "mae_publicado": 1.55,
@@ -634,6 +771,10 @@
       "ensamble": {
         "mae": 1.84,
         "mape": 3.61
+      },
+      "holt_winters": {
+        "mae": 2.35,
+        "mape": 4.49
       },
       "elegido": "ensamble",
       "metodo_publicado": "Ensamble: promedio de SARIMAX e ingenuo estacional",
@@ -653,9 +794,13 @@
         "mae": 5.17,
         "mape": 8.03
       },
-      "elegido": "ensamble",
-      "metodo_publicado": "Ensamble: promedio de SARIMAX e ingenuo estacional",
-      "mae_publicado": 5.17,
+      "holt_winters": {
+        "mae": 5.08,
+        "mape": 8.02
+      },
+      "elegido": "holt_winters",
+      "metodo_publicado": "Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",
+      "mae_publicado": 5.08,
       "meses_entrenamiento": 129
     },
     "Palenque": {
@@ -671,9 +816,13 @@
         "mae": 4.65,
         "mape": 11.1
       },
-      "elegido": "ingenuo",
-      "metodo_publicado": "Ingenuo estacional (mismo mes del año anterior)",
-      "mae_publicado": 4.19,
+      "holt_winters": {
+        "mae": 3.71,
+        "mape": 8.78
+      },
+      "elegido": "holt_winters",
+      "metodo_publicado": "Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",
+      "mae_publicado": 3.71,
       "meses_entrenamiento": 129
     },
     "Piedras Negras": {
@@ -689,9 +838,13 @@
         "mae": 5.5,
         "mape": 12.53
       },
-      "elegido": "ensamble",
-      "metodo_publicado": "Ensamble: promedio de SARIMAX e ingenuo estacional",
-      "mae_publicado": 5.5,
+      "holt_winters": {
+        "mae": 4.76,
+        "mape": 10.18
+      },
+      "elegido": "holt_winters",
+      "metodo_publicado": "Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",
+      "mae_publicado": 4.76,
       "meses_entrenamiento": 129
     },
     "Playas de Rosarito": {
@@ -706,6 +859,10 @@
       "ensamble": {
         "mae": 2.48,
         "mape": 7.52
+      },
+      "holt_winters": {
+        "mae": 2.72,
+        "mape": 8.22
       },
       "elegido": "modelo",
       "metodo_publicado": "SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",
@@ -725,6 +882,10 @@
         "mae": 1.82,
         "mape": 2.96
       },
+      "holt_winters": {
+        "mae": 1.46,
+        "mape": 2.44
+      },
       "elegido": "ingenuo",
       "metodo_publicado": "Ingenuo estacional (mismo mes del año anterior)",
       "mae_publicado": 1.21,
@@ -743,9 +904,13 @@
         "mae": 3.54,
         "mape": 7.62
       },
-      "elegido": "ingenuo",
-      "metodo_publicado": "Ingenuo estacional (mismo mes del año anterior)",
-      "mae_publicado": 3.12,
+      "holt_winters": {
+        "mae": 2.07,
+        "mape": 4.2
+      },
+      "elegido": "holt_winters",
+      "metodo_publicado": "Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",
+      "mae_publicado": 2.07,
       "meses_entrenamiento": 129
     },
     "Puerto Vallarta": {
@@ -760,6 +925,10 @@
       "ensamble": {
         "mae": 4.42,
         "mape": 6.97
+      },
+      "holt_winters": {
+        "mae": 4.77,
+        "mape": 7.52
       },
       "elegido": "modelo",
       "metodo_publicado": "SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",
@@ -779,6 +948,10 @@
         "mae": 3.09,
         "mape": 5.46
       },
+      "holt_winters": {
+        "mae": 3.07,
+        "mape": 5.47
+      },
       "elegido": "modelo",
       "metodo_publicado": "SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",
       "mae_publicado": 2.41,
@@ -796,6 +969,10 @@
       "ensamble": {
         "mae": 4.58,
         "mape": 7.81
+      },
+      "holt_winters": {
+        "mae": 6.03,
+        "mape": 9.11
       },
       "elegido": "ensamble",
       "metodo_publicado": "Ensamble: promedio de SARIMAX e ingenuo estacional",
@@ -815,6 +992,10 @@
         "mae": 6.39,
         "mape": 24.42
       },
+      "holt_winters": {
+        "mae": 6.35,
+        "mape": 22.78
+      },
       "elegido": "ingenuo",
       "metodo_publicado": "Ingenuo estacional (mismo mes del año anterior)",
       "mae_publicado": 6.02,
@@ -832,6 +1013,10 @@
       "ensamble": {
         "mae": 2.07,
         "mape": 7.18
+      },
+      "holt_winters": {
+        "mae": 2.28,
+        "mape": 7.63
       },
       "elegido": "modelo",
       "metodo_publicado": "SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",
@@ -851,6 +1036,10 @@
         "mae": 3.64,
         "mape": 13.73
       },
+      "holt_winters": {
+        "mae": 5.67,
+        "mape": 26.45
+      },
       "elegido": "ensamble",
       "metodo_publicado": "Ensamble: promedio de SARIMAX e ingenuo estacional",
       "mae_publicado": 3.64,
@@ -868,6 +1057,10 @@
       "ensamble": {
         "mae": 3.79,
         "mape": 12.09
+      },
+      "holt_winters": {
+        "mae": 4.04,
+        "mape": 13.2
       },
       "elegido": "ensamble",
       "metodo_publicado": "Ensamble: promedio de SARIMAX e ingenuo estacional",
@@ -887,6 +1080,10 @@
         "mae": 10.14,
         "mape": 32.37
       },
+      "holt_winters": {
+        "mae": 9.23,
+        "mape": 29.65
+      },
       "elegido": "modelo",
       "metodo_publicado": "SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",
       "mae_publicado": 8.9,
@@ -904,6 +1101,10 @@
       "ensamble": {
         "mae": 3.01,
         "mape": 6.05
+      },
+      "holt_winters": {
+        "mae": 4.64,
+        "mape": 9.19
       },
       "elegido": "modelo",
       "metodo_publicado": "SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",
@@ -923,6 +1124,10 @@
         "mae": 3.96,
         "mape": 10.21
       },
+      "holt_winters": {
+        "mae": 4.46,
+        "mape": 11.9
+      },
       "elegido": "modelo",
       "metodo_publicado": "SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",
       "mae_publicado": 3.46,
@@ -941,9 +1146,13 @@
         "mae": 3.54,
         "mape": 15.53
       },
-      "elegido": "ensamble",
-      "metodo_publicado": "Ensamble: promedio de SARIMAX e ingenuo estacional",
-      "mae_publicado": 3.54,
+      "holt_winters": {
+        "mae": 3.3,
+        "mape": 14.45
+      },
+      "elegido": "holt_winters",
+      "metodo_publicado": "Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",
+      "mae_publicado": 3.3,
       "meses_entrenamiento": 129
     },
     "Tecate": {
@@ -958,6 +1167,10 @@
       "ensamble": {
         "mae": 6.0,
         "mape": 11.37
+      },
+      "holt_winters": {
+        "mae": 7.6,
+        "mape": 14.45
       },
       "elegido": "modelo",
       "metodo_publicado": "SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",
@@ -977,6 +1190,10 @@
         "mae": 9.13,
         "mape": 48.09
       },
+      "holt_winters": {
+        "mae": 9.45,
+        "mape": 50.04
+      },
       "elegido": "modelo",
       "metodo_publicado": "SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",
       "mae_publicado": 8.57,
@@ -994,6 +1211,10 @@
       "ensamble": {
         "mae": 3.64,
         "mape": 5.32
+      },
+      "holt_winters": {
+        "mae": 3.5,
+        "mape": 5.1
       },
       "elegido": "ingenuo",
       "metodo_publicado": "Ingenuo estacional (mismo mes del año anterior)",
@@ -1013,6 +1234,10 @@
         "mae": 2.82,
         "mape": 7.46
       },
+      "holt_winters": {
+        "mae": 3.72,
+        "mape": 10.29
+      },
       "elegido": "ensamble",
       "metodo_publicado": "Ensamble: promedio de SARIMAX e ingenuo estacional",
       "mae_publicado": 2.82,
@@ -1030,6 +1255,10 @@
       "ensamble": {
         "mae": 5.14,
         "mape": 12.09
+      },
+      "holt_winters": {
+        "mae": 9.15,
+        "mape": 21.28
       },
       "elegido": "ensamble",
       "metodo_publicado": "Ensamble: promedio de SARIMAX e ingenuo estacional",
@@ -1049,9 +1278,13 @@
         "mae": 4.67,
         "mape": 12.97
       },
-      "elegido": "ensamble",
-      "metodo_publicado": "Ensamble: promedio de SARIMAX e ingenuo estacional",
-      "mae_publicado": 4.67,
+      "holt_winters": {
+        "mae": 4.1,
+        "mape": 11.56
+      },
+      "elegido": "holt_winters",
+      "metodo_publicado": "Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",
+      "mae_publicado": 4.1,
       "meses_entrenamiento": 129
     },
     "Tuxtla Gutiérrez": {
@@ -1067,9 +1300,13 @@
         "mae": 3.9,
         "mape": 8.25
       },
-      "elegido": "ingenuo",
-      "metodo_publicado": "Ingenuo estacional (mismo mes del año anterior)",
-      "mae_publicado": 3.18,
+      "holt_winters": {
+        "mae": 2.63,
+        "mape": 5.56
+      },
+      "elegido": "holt_winters",
+      "metodo_publicado": "Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",
+      "mae_publicado": 2.63,
       "meses_entrenamiento": 129
     },
     "Valle de Bravo": {
@@ -1084,6 +1321,10 @@
       "ensamble": {
         "mae": 3.0,
         "mape": 18.68
+      },
+      "holt_winters": {
+        "mae": 4.28,
+        "mape": 26.52
       },
       "elegido": "ensamble",
       "metodo_publicado": "Ensamble: promedio de SARIMAX e ingenuo estacional",
@@ -1103,6 +1344,10 @@
         "mae": 4.11,
         "mape": 9.69
       },
+      "holt_winters": {
+        "mae": 4.45,
+        "mape": 10.37
+      },
       "elegido": "modelo",
       "metodo_publicado": "SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",
       "mae_publicado": 3.53,
@@ -1120,6 +1365,10 @@
       "ensamble": {
         "mae": 4.01,
         "mape": 8.44
+      },
+      "holt_winters": {
+        "mae": 5.49,
+        "mape": 11.52
       },
       "elegido": "modelo",
       "metodo_publicado": "SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",
@@ -1139,6 +1388,10 @@
         "mae": 6.5,
         "mape": 15.83
       },
+      "holt_winters": {
+        "mae": 8.69,
+        "mape": 21.02
+      },
       "elegido": "modelo",
       "metodo_publicado": "SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",
       "mae_publicado": 4.82,
@@ -1156,6 +1409,10 @@
       "ensamble": {
         "mae": 1.45,
         "mape": 3.94
+      },
+      "holt_winters": {
+        "mae": 3.32,
+        "mape": 9.27
       },
       "elegido": "ensamble",
       "metodo_publicado": "Ensamble: promedio de SARIMAX e ingenuo estacional",

@@ -31,7 +31,7 @@ def test_pronostico_empieza_despues_del_ultimo_dato(p):
 def test_metodo_elegido_por_validacion():
     m = json.loads(pronostico.METRICAS.read_text(encoding="utf-8"))
     for centro, r in m["por_destino"].items():
-        candidatos = {k: float(r[k]["mae"]) for k in ("modelo", "ingenuo", "ensamble")}
+        candidatos = {k: float(r[k]["mae"]) for k in pronostico.METODOS if k in r}
         assert r["elegido"] == min(candidatos, key=candidatos.get), centro
         assert r["metodo_publicado"] == pronostico.METODOS[r["elegido"]]
     assert m["mae_mediano_publicado_pts"] <= m["mae_mediano_ingenuo_pts"]

@@ -15,6 +15,7 @@ import sys
 from pathlib import Path
 
 import geopandas as gpd
+import numpy as np
 import pandas as pd
 import plotly.express as px
 import plotly.graph_objects as go
@@ -108,6 +109,8 @@ def cargar():
         "val": leer(REP / "E4" / "validacion_monitoreo.json"),
         "mun": pd.read_csv(ORO / "municipio_hospedaje.csv", dtype={"cvegeo": str}),
         "est": pd.read_csv(ORO / "establecimientos_hospedaje.csv"),
+        "perfiles": pd.read_csv(ORO / "perfiles_destino.csv"),
+        "mv": leer(REP / "estadistica" / "multivariado.json"),
         "calidad": leer(REP / "E1" / "calidad.json"), "faltantes": leer(REP / "E1" / "faltantes.json"),
         "linaje": leer(REP / "E2" / "linaje.json"), "geo": leer(REP / "E2" / "geoespacial.json"),
     }
@@ -284,7 +287,8 @@ kpi(k[4], f"Posición {U_ANIO} (ene–{MESES[U_MES - 1].lower()})", f"{pos}.º d
 
 tabs = st.tabs([":material/insights: Resumen y decisión", ":material/checklist: Plan de acción",
                 ":material/hotel: Mi hotel", ":material/query_stats: Explorador",
-                ":material/leaderboard: Competencia", ":material/map: Mapa", ":material/verified: Confiabilidad"])
+                ":material/leaderboard: Competencia", ":material/scatter_plot: Perfiles", ":material/map: Mapa",
+                ":material/verified: Confiabilidad"])
 
 # ============================================================================= RESUMEN Y DECISIÓN
 with tabs[0]:
@@ -575,8 +579,51 @@ with tabs[4]:
                 f"y {res.estadia.get(destino, float('nan')):.1f}. Turismo internacional y estancias largas son la "
                 f"palanca principal para cerrar la brecha.</div>", unsafe_allow_html=True)
 
-# ============================================================================= MAPA
+# ============================================================================= PERFILES (PCA)
 with tabs[5]:
+    mv = D["mv"]
+    perf = D["perfiles"]
+    nombres, var = mv["pca"]["nombres"], mv["pca"]["varianza_explicada"]
+    titulo("Perfiles", "¿A qué destinos se parece cada uno?",
+           "Mapa de los 64 destinos con siete variables a la vez (2022 en adelante), resumidas en dos índices con "
+           "componentes principales. Destinos cercanos en el mapa se comportan parecido.")
+    sel_p = perf[perf.centro == destino]
+    a_ = perf.set_index("centro")[["CP1", "CP2", "CP3"]]
+    gem = (np.sqrt(((a_ - a_.loc[destino]) ** 2).sum(1)).drop(destino).sort_values().head(3)
+           if destino in a_.index else pd.Series(dtype=float))
+    c = st.columns(3)
+    if len(sel_p):
+        kpi(c[0], nombres["CP1"], f"{sel_p.CP1.iloc[0]:+.2f}", nota="0 = promedio de los 64 destinos", principal=True)
+        kpi(c[1], nombres["CP2"], f"{sel_p.CP2.iloc[0]:+.2f}", nota="0 = promedio de los 64 destinos")
+        kpi(c[2], "Destinos gemelos", ", ".join(gem.index[:2]), nota=f"y {gem.index[2]}" if len(gem) > 2 else "")
+    st.write("")
+    colg = {"Playa Pacífico": TEAL, "Playa Golfo-Caribe": SOL, "Ciudades": GRIS}
+    fig = go.Figure()
+    for g, d in perf.groupby("grupo"):
+        fig.add_trace(go.Scatter(x=d.CP1, y=d.CP2, mode="markers", name=g, text=d.centro,
+                                 marker=dict(size=10, color=colg.get(g, GRIS), line=dict(width=1, color="white")),
+                                 hovertemplate="%{text}<br>CP1 %{x:.2f} · CP2 %{y:.2f}<extra></extra>"))
+    if len(sel_p):
+        fig.add_trace(go.Scatter(x=sel_p.CP1, y=sel_p.CP2, mode="markers+text", text=[destino], name=destino,
+                                 textposition="top center", marker=dict(size=18, color=CORAL, symbol="star",
+                                                                        line=dict(width=1, color="white"))))
+    fig.add_hline(y=0, line_color="#D8DFE3")
+    fig.add_vline(x=0, line_color="#D8DFE3")
+    fig.update_layout(hovermode="closest", xaxis_title=f"{nombres['CP1']} ({100 * var[0]:.0f} %)",
+                      yaxis_title=f"{nombres['CP2']} ({100 * var[1]:.0f} %)")
+    st.plotly_chart(estilo(fig, 520), width="stretch", config=CFG)
+    m_ = mv["manova"]["Pillai's trace"]
+    st.markdown(f"<div class='decision'><b>Cómo leerlo:</b> a la derecha están los destinos grandes, internacionales y "
+                f"de estancias largas (Los Cabos, Nuevo Nayarit, Cancún); arriba, los que se recuperaron con más fuerza "
+                f"después de la pandemia con turismo familiar. Para crecer, un destino se mueve hacia la derecha: más "
+                f"turistas extranjeros y más noches por visita. Los tres grupos (playas del Pacífico, del Golfo y Caribe, "
+                f"y ciudades) tienen perfiles distintos con significancia estadística (MANOVA, traza de Pillai "
+                f"{m_['valor']:.2f}, p < 0.001).</div>", unsafe_allow_html=True)
+    st.caption("Análisis completo: laboratorio/03_multivariado.ipynb. Variables: ocupación, noches por turista, "
+               "% de extranjeros, turistas por cuarto, amplitud estacional, tamaño y recuperación pos/pre.")
+
+# ============================================================================= MAPA
+with tabs[6]:
     mun, est = D["mun"], D["est"]
     top = mun.sort_values("establecimientos").iloc[-1]
     titulo("Mapa", "Oferta de hospedaje en el estado de Colima",
@@ -607,7 +654,7 @@ with tabs[5]:
     st.caption("Tamaño del punto = personas que trabajan ahí. Fuente: INEGI, DENUE; elaboración propia.")
 
 # ============================================================================= CONFIABILIDAD
-with tabs[6]:
+with tabs[7]:
     cal, lin, fal, val = D["calidad"], D["linaje"], D["faltantes"], D["val"]
     v24 = val["validacion_2024"]
     total = sum(x["registros_entrada"] for x in cal["puertas"] if "entrada" in x["etapa"])

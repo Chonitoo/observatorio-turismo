@@ -610,7 +610,7 @@ with tabs[5]:
 with tabs[6]:
     cal, lin, fal, val = D["calidad"], D["linaje"], D["faltantes"], D["val"]
     v24 = val["validacion_2024"]
-    total = sum(x["registros_entrada"] for x in cal["puertas"] if "entrada" in x["etapa"]) + val["registros_leidos"]
+    total = sum(x["registros_entrada"] for x in cal["puertas"] if "entrada" in x["etapa"])
     titulo("Confiabilidad", "¿Puedo confiar en estos números?",
            "Datos oficiales, revisados automáticamente y rastreables hasta su archivo original.")
     c = st.columns(4)

@@ -1,0 +1,92 @@
+[
+  {
+    "numero": 1,
+    "evento": "workflow_dispatch",
+    "estado": "completed",
+    "conclusion": "success",
+    "inicio": "2026-11-10T22:07:58Z",
+    "fin": "2026-11-10T22:08:30Z",
+    "commit": "7e32f6a"
+  },
+  {
+    "numero": 2,
+    "evento": "workflow_dispatch",
+    "estado": "completed",
+    "conclusion": "success",
+    "inicio": "2026-11-14T17:03:05Z",
+    "fin": "2026-11-14T17:03:55Z",
+    "commit": "fde23fe"
+  },
+  {
+    "numero": 3,
+    "evento": "schedule",
+    "estado": "completed",
+    "conclusion": "success",
+    "inicio": "2026-11-16T23:17:17Z",
+    "fin": "2026-11-16T23:18:06Z",
+    "commit": "7c4502e"
+  },
+  {
+    "numero": 4,
+    "evento": "workflow_dispatch",
+    "estado": "completed",
+    "conclusion": "success",
+    "inicio": "2026-11-23T02:51:39Z",
+    "fin": "2026-11-23T02:52:48Z",
+    "commit": "40fd9b4"
+  },
+  {
+    "numero": 5,
+    "evento": "schedule",
+    "estado": "completed",
+    "conclusion": "success",
+    "inicio": "2026-11-24T01:34:28Z",
+    "fin": "2026-11-24T01:35:32Z",
+    "commit": "18034e5"
+  },
+  {
+    "numero": 6,
+    "evento": "workflow_dispatch",
+    "estado": "completed",
+    "conclusion": "failure",
+    "inicio": "2026-11-27T21:05:31Z",
+    "fin": "2026-11-27T21:06:09Z",
+    "commit": "df324e2"
+  },
+  {
+    "numero": 7,
+    "evento": "workflow_dispatch",
+    "estado": "completed",
+    "conclusion": "failure",
+    "inicio": "2026-11-27T21:48:31Z",
+    "fin": "2026-11-27T21:49:35Z",
+    "commit": "2cddbb3"
+  },
+  {
+    "numero": 8,
+    "evento": "workflow_dispatch",
+    "estado": "completed",
+    "conclusion": "success",
+    "inicio": "2026-11-27T22:11:33Z",
+    "fin": "2026-11-27T22:12:44Z",
+    "commit": "cdd06c1"
+  },
+  {
+    "numero": 9,
+    "evento": "schedule",
+    "estado": "completed",
+    "conclusion": "success",
+    "inicio": "2026-12-01T04:35:50Z",
+    "fin": "2026-12-01T04:37:02Z",
+    "commit": "c484f3b"
+  },
+  {
+    "numero": 10,
+    "evento": "workflow_dispatch",
+    "estado": "completed",
+    "conclusion": "success",
+    "inicio": "2026-12-02T13:45:57Z",
+    "fin": "2026-12-02T13:48:01Z",
+    "commit": "b88c3f9"
+  }
+]

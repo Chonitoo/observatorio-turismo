@@ -47,7 +47,8 @@ def _ya_capturados() -> set[str]:
         return {r["fuente"] for r in csv.DictReader(f) if r["estado"] in ("nuevo", "sin_cambios")}
 
 
-def capturar() -> list[ResultadoCaptura]:
+def capturar(revisar: bool = True) -> list[ResultadoCaptura]:
+    """revisar=False (captura diaria): sólo meses nuevos; True: además vuelve a revisar los últimos meses."""
     try:
         meses = meses_publicados()
     except requests.RequestException:
@@ -56,7 +57,7 @@ def capturar() -> list[ResultadoCaptura]:
     hoy = date.today()
     resultados = []
     for i, (anio, mes) in enumerate(meses):
-        reciente = i >= len(meses) - REVISAR_ULTIMOS
+        reciente = revisar and i >= len(meses) - REVISAR_ULTIMOS
         if fuente(anio, mes) in hechos and not reciente:
             continue
         resultados.append(descargar_crudo(fuente(anio, mes), BASE.format(anio=anio, mes=mes),

@@ -2,11 +2,12 @@ name: Captura Bronce y pipeline
 
 on:
   schedule:
-    # Día 5 de cada mes a las 14:00 UTC (08:00 hora de Colima).
-    # DataTur y Banxico publican con rezago mensual; una corrida al mes basta y es respetuosa.
-    - cron: "0 14 5 * *"
-    # Corrida semanal ligera (lunes) para detectar revisiones retroactivas.
-    - cron: "0 14 * * 1"
+    # Diaria (14:00 UTC = 08:00 Colima): captura ligera (tipo de cambio FIX diario de Banxico y meses nuevos
+    # del Monitoreo Hotelero). No repite descargas de lo ya capturado.
+    - cron: "0 14 * * *"
+    # Completa: lunes y día 5 a las 14:30 UTC (todas las fuentes y revisión de los últimos meses publicados).
+    - cron: "30 14 * * 1"
+    - cron: "30 14 5 * *"
   workflow_dispatch: {}
 
 permissions:
@@ -37,7 +38,7 @@ jobs:
       - name: Ejecutar extractores
         env:
           BANXICO_TOKEN: ${{ secrets.BANXICO_TOKEN }}
-        run: python -m src.captura
+        run: python -m src.captura ${{ github.event.schedule == '0 14 * * *' && '--diaria' || '' }}
 
       - name: Pipeline Plata y Oro (limpieza + Puerta de Calidad)
         run: python -m src.pipeline.ejecutar

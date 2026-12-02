@@ -35,18 +35,18 @@ Bahías de Huatulco,2027-06,52.5,48.8,56.2,46.84,58.16,Ingenuo estacional (mismo
 Bahías de Huatulco,2027-07,67.9,64.2,71.6,62.24,73.56,Ingenuo estacional (mismo mes del año anterior),2026-09
 Bahías de Huatulco,2027-08,68.17,64.47,71.87,62.51,73.83,Ingenuo estacional (mismo mes del año anterior),2026-09
 Bahías de Huatulco,2027-09,46.82,43.12,50.52,41.16,52.48,Ingenuo estacional (mismo mes del año anterior),2026-09
-Campeche,2026-10,38.5,30.71,46.28,26.59,50.4,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-09
-Campeche,2026-11,48.7,40.29,57.12,35.84,61.57,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-09
-Campeche,2026-12,45.58,36.75,54.42,32.07,59.1,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-09
-Campeche,2027-01,45.32,36.19,54.45,31.35,59.29,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-09
-Campeche,2027-02,46.96,37.63,56.3,32.68,61.24,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-09
-Campeche,2027-03,48.13,38.65,57.61,33.63,62.62,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-09
-Campeche,2027-04,43.09,33.51,52.67,28.44,57.75,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-09
-Campeche,2027-05,37.8,28.15,47.45,23.04,52.56,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-09
-Campeche,2027-06,38.75,29.04,48.45,23.9,53.59,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-09
-Campeche,2027-07,48.34,38.6,58.08,33.44,63.24,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-09
-Campeche,2027-08,45.67,35.91,55.44,30.74,60.61,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-09
-Campeche,2027-09,37.4,27.62,47.19,22.43,52.37,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-09
+Campeche,2026-10,36.63,28.24,45.01,23.79,49.46,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Campeche,2026-11,45.85,37.47,54.23,33.01,58.69,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Campeche,2026-12,40.32,31.94,48.71,27.48,53.16,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Campeche,2027-01,42.42,34.03,50.8,29.58,55.25,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Campeche,2027-02,43.81,35.42,52.19,30.97,56.65,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Campeche,2027-03,43.35,34.97,51.73,30.51,56.19,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Campeche,2027-04,41.43,33.04,49.81,28.59,54.26,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Campeche,2027-05,35.47,27.09,43.86,22.64,48.31,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Campeche,2027-06,37.58,29.2,45.97,24.74,50.42,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Campeche,2027-07,44.83,36.45,53.21,31.99,57.67,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Campeche,2027-08,42.1,33.72,50.49,29.27,54.94,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Campeche,2027-09,33.89,25.5,42.27,21.05,46.73,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
 Cancún,2026-10,63.44,59.58,67.31,57.52,69.36,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
 Cancún,2026-11,73.2,69.33,77.07,67.28,79.12,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
 Cancún,2026-12,74.89,71.02,78.75,68.97,80.81,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
@@ -59,21 +59,21 @@ Cancún,2027-06,68.04,64.17,71.91,62.12,73.96,Ensamble: promedio de SARIMAX e in
 Cancún,2027-07,71.46,67.6,75.33,65.55,77.38,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
 Cancún,2027-08,63.21,59.34,67.08,57.29,69.13,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
 Cancún,2027-09,57.7,53.83,61.56,51.78,63.62,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-Celaya,2026-10,38.95,35.7,42.2,33.97,43.93,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-Celaya,2026-11,42.77,39.52,46.02,37.79,47.75,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-Celaya,2026-12,36.43,33.18,39.68,31.45,41.41,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-Celaya,2027-01,29.65,26.4,32.9,24.67,34.63,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-Celaya,2027-02,33.13,29.88,36.39,28.16,38.11,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-Celaya,2027-03,36.43,33.18,39.68,31.45,41.41,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-Celaya,2027-04,35.61,32.36,38.86,30.63,40.59,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-Celaya,2027-05,38.68,35.42,41.93,33.7,43.65,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-Celaya,2027-06,36.68,33.43,39.93,31.7,41.66,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-Celaya,2027-07,39.43,36.18,42.68,34.45,44.41,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-Celaya,2027-08,35.83,32.58,39.08,30.85,40.81,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-Celaya,2027-09,35.37,32.11,38.62,30.39,40.34,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
+Celaya,2026-10,39.69,37.05,42.33,35.65,43.73,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Celaya,2026-11,44.16,41.52,46.8,40.12,48.2,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Celaya,2026-12,36.23,33.6,38.87,32.2,40.27,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Celaya,2027-01,31.57,28.93,34.21,27.53,35.61,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Celaya,2027-02,33.6,30.97,36.24,29.56,37.64,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Celaya,2027-03,36.82,34.19,39.46,32.79,40.86,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Celaya,2027-04,39.05,36.41,41.68,35.01,43.08,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Celaya,2027-05,41.68,39.05,44.32,37.65,45.72,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Celaya,2027-06,36.87,34.24,39.51,32.84,40.91,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Celaya,2027-07,40.48,37.84,43.12,36.44,44.52,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Celaya,2027-08,37.29,34.65,39.92,33.25,41.33,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Celaya,2027-09,35.88,33.25,38.52,31.85,39.92,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
 Chihuahua,2026-10,68.55,65.41,71.68,63.74,73.35,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
 Chihuahua,2026-11,63.45,60.31,66.58,58.64,68.25,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-Chihuahua,2026-12,56.25,53.11,59.38,51.44,61.05,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
+Chihuahua,2026-12,56.24,53.11,59.38,51.44,61.05,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
 Chihuahua,2027-01,48.57,45.44,51.71,43.77,53.38,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
 Chihuahua,2027-02,56.45,53.31,59.58,51.64,61.25,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
 Chihuahua,2027-03,59.77,56.63,62.9,54.97,64.57,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
@@ -144,29 +144,29 @@ Comitán de Domínguez,2027-07,29.95,22.54,37.35,18.62,41.27,"SARIMAX(1,0,1)(0,1
 Comitán de Domínguez,2027-08,27.26,19.82,34.71,15.88,38.65,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-09
 Comitán de Domínguez,2027-09,21.25,13.77,28.73,9.81,32.69,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-09
 Cozumel,2026-10,41.59,34.18,49.0,30.26,52.92,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-09
-Cozumel,2026-11,55.84,46.1,65.57,40.95,70.72,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-09
+Cozumel,2026-11,55.84,46.11,65.57,40.95,70.72,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-09
 Cozumel,2026-12,58.74,47.97,69.52,42.27,75.22,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-09
 Cozumel,2027-01,59.94,48.65,71.23,42.68,77.21,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-09
 Cozumel,2027-02,66.66,55.11,78.22,48.99,84.34,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-09
-Cozumel,2027-03,64.33,52.64,76.02,46.45,82.21,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-09
+Cozumel,2027-03,64.33,52.64,76.02,46.45,82.2,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-09
 Cozumel,2027-04,51.39,39.63,63.15,33.4,69.37,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-09
 Cozumel,2027-05,46.15,34.35,57.94,28.11,64.19,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-09
 Cozumel,2027-06,46.59,34.77,58.4,28.52,64.66,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-09
 Cozumel,2027-07,53.35,41.52,65.18,35.26,71.44,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-09
 Cozumel,2027-08,46.46,34.63,58.29,28.36,64.56,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-09
 Cozumel,2027-09,38.28,26.44,50.11,20.17,56.38,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-09
-Culiacán,2026-10,37.69,30.77,44.62,27.09,48.3,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-Culiacán,2026-11,43.63,36.7,50.55,33.02,54.23,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-Culiacán,2026-12,31.91,24.98,38.83,21.31,42.51,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-Culiacán,2027-01,35.98,29.06,42.91,25.38,46.59,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-Culiacán,2027-02,42.52,35.6,49.45,31.92,53.13,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-Culiacán,2027-03,40.44,33.52,47.37,29.84,51.05,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-Culiacán,2027-04,36.53,29.61,43.46,25.93,47.14,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-Culiacán,2027-05,36.91,29.98,43.83,26.3,47.51,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-Culiacán,2027-06,41.32,34.4,48.25,30.72,51.92,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-Culiacán,2027-07,38.72,31.79,45.64,28.11,49.32,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-Culiacán,2027-08,45.48,38.55,52.4,34.88,56.08,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-Culiacán,2027-09,34.51,27.59,41.44,23.91,45.12,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
+Culiacán,2026-10,37.38,32.08,42.68,29.27,45.5,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Culiacán,2026-11,44.07,38.78,49.37,35.96,52.19,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Culiacán,2026-12,29.41,24.11,34.71,21.3,37.52,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Culiacán,2027-01,28.02,22.72,33.31,19.9,36.13,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Culiacán,2027-02,36.95,31.65,42.25,28.84,45.07,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Culiacán,2027-03,37.9,32.6,43.2,29.79,46.02,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Culiacán,2027-04,35.88,30.58,41.18,27.77,44.0,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Culiacán,2027-05,36.7,31.4,42.0,28.58,44.81,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Culiacán,2027-06,38.11,32.81,43.41,30.0,46.23,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Culiacán,2027-07,38.3,33.0,43.6,30.19,46.42,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Culiacán,2027-08,41.63,36.33,46.93,33.52,49.74,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Culiacán,2027-09,30.84,25.54,36.14,22.72,38.95,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
 Durango,2026-10,51.04,47.01,55.07,44.87,57.22,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
 Durango,2026-11,48.04,44.01,52.07,41.87,54.22,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
 Durango,2026-12,44.33,40.3,48.36,38.16,50.51,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
@@ -263,42 +263,42 @@ Ixtapa - Zihuatanejo,2027-06,50.58,46.07,55.1,43.67,57.5,Ensamble: promedio de S
 Ixtapa - Zihuatanejo,2027-07,60.05,55.53,64.56,53.13,66.97,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
 Ixtapa - Zihuatanejo,2027-08,59.7,55.18,64.22,52.78,66.62,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
 Ixtapa - Zihuatanejo,2027-09,40.81,36.29,45.33,33.89,47.73,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-La Paz,2026-10,68.21,64.41,72.01,62.39,74.03,Ingenuo estacional (mismo mes del año anterior),2026-09
-La Paz,2026-11,64.17,60.37,67.97,58.35,69.99,Ingenuo estacional (mismo mes del año anterior),2026-09
-La Paz,2026-12,58.42,54.62,62.22,52.6,64.24,Ingenuo estacional (mismo mes del año anterior),2026-09
-La Paz,2027-01,58.75,54.95,62.55,52.93,64.57,Ingenuo estacional (mismo mes del año anterior),2026-09
-La Paz,2027-02,74.85,71.05,78.65,69.03,80.67,Ingenuo estacional (mismo mes del año anterior),2026-09
-La Paz,2027-03,69.38,65.58,73.18,63.56,75.2,Ingenuo estacional (mismo mes del año anterior),2026-09
-La Paz,2027-04,68.01,64.21,71.81,62.19,73.83,Ingenuo estacional (mismo mes del año anterior),2026-09
-La Paz,2027-05,69.44,65.64,73.24,63.62,75.26,Ingenuo estacional (mismo mes del año anterior),2026-09
-La Paz,2027-06,63.01,59.21,66.81,57.19,68.83,Ingenuo estacional (mismo mes del año anterior),2026-09
-La Paz,2027-07,65.38,61.58,69.18,59.56,71.2,Ingenuo estacional (mismo mes del año anterior),2026-09
-La Paz,2027-08,62.04,58.24,65.84,56.22,67.86,Ingenuo estacional (mismo mes del año anterior),2026-09
-La Paz,2027-09,49.05,45.25,52.85,43.23,54.87,Ingenuo estacional (mismo mes del año anterior),2026-09
-León,2026-10,42.32,37.35,47.28,34.71,49.92,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-León,2026-11,51.2,46.24,56.17,43.6,58.81,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-León,2026-12,31.0,26.03,35.97,23.4,38.61,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-León,2027-01,39.52,34.56,44.49,31.92,47.13,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-León,2027-02,35.39,30.42,40.35,27.78,42.99,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-León,2027-03,33.9,28.93,38.86,26.29,41.5,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-León,2027-04,34.51,29.54,39.47,26.9,42.11,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-León,2027-05,34.87,29.91,39.84,27.27,42.48,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-León,2027-06,32.66,27.69,37.62,25.05,40.26,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-León,2027-07,44.24,39.28,49.21,36.64,51.85,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-León,2027-08,38.71,33.74,43.68,31.11,46.32,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-León,2027-09,48.21,43.24,53.18,40.61,55.82,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-Loreto,2026-03,69.24,58.27,80.21,52.44,86.04,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-02
-Loreto,2026-04,54.81,43.84,65.78,38.02,71.61,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-02
-Loreto,2026-05,47.01,36.04,57.98,30.21,63.81,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-02
-Loreto,2026-06,39.75,28.78,50.72,22.95,56.54,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-02
-Loreto,2026-07,52.08,41.11,63.05,35.28,68.88,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-02
-Loreto,2026-08,43.82,32.85,54.79,27.03,60.62,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-02
-Loreto,2026-09,47.92,36.95,58.89,31.12,64.72,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-02
-Loreto,2026-10,49.42,38.45,60.38,32.62,66.21,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-02
-Loreto,2026-11,50.47,39.5,61.44,33.67,67.27,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-02
-Loreto,2026-12,46.5,35.53,57.47,29.7,63.29,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-02
-Loreto,2027-01,42.69,31.72,53.66,25.89,59.49,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-02
-Loreto,2027-02,52.13,41.16,63.1,35.34,68.93,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-02
+La Paz,2026-10,64.61,60.84,68.37,58.84,70.37,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+La Paz,2026-11,65.17,61.41,68.94,59.41,70.94,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+La Paz,2026-12,59.14,55.37,62.9,53.37,64.9,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+La Paz,2027-01,56.22,52.46,59.98,50.46,61.98,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+La Paz,2027-02,69.25,65.48,73.01,63.48,75.01,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+La Paz,2027-03,68.43,64.67,72.2,62.67,74.2,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+La Paz,2027-04,64.05,60.29,67.82,58.29,69.82,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+La Paz,2027-05,62.61,58.85,66.38,56.85,68.37,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+La Paz,2027-06,61.73,57.97,65.5,55.97,67.5,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+La Paz,2027-07,64.85,61.09,68.61,59.09,70.61,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+La Paz,2027-08,60.76,57.0,64.52,55.0,66.52,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+La Paz,2027-09,52.21,48.45,55.97,46.45,57.97,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+León,2026-10,40.83,36.06,45.61,33.52,48.14,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+León,2026-11,47.91,43.14,52.69,40.6,55.22,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+León,2026-12,29.86,25.09,34.64,22.55,37.18,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+León,2027-01,34.74,29.96,39.51,27.43,42.05,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+León,2027-02,37.11,32.34,41.89,29.8,44.42,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+León,2027-03,35.8,31.02,40.57,28.49,43.11,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+León,2027-04,33.82,29.04,38.59,26.51,41.13,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+León,2027-05,33.29,28.52,38.07,25.98,40.6,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+León,2027-06,34.56,29.79,39.34,27.25,41.87,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+León,2027-07,42.68,37.9,47.45,35.37,49.99,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+León,2027-08,40.02,35.25,44.8,32.71,47.34,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+León,2027-09,47.2,42.42,51.97,39.88,54.51,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Loreto,2026-03,63.35,54.82,71.89,50.28,76.43,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-02
+Loreto,2026-04,52.22,43.69,60.76,39.15,65.3,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-02
+Loreto,2026-05,45.02,36.49,53.56,31.95,58.1,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-02
+Loreto,2026-06,39.8,31.26,48.34,26.73,52.87,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-02
+Loreto,2026-07,54.54,46.01,63.08,41.47,67.62,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-02
+Loreto,2026-08,46.57,38.03,55.11,33.5,59.64,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-02
+Loreto,2026-09,41.63,33.09,50.16,28.55,54.7,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-02
+Loreto,2026-10,48.1,39.57,56.64,35.03,61.18,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-02
+Loreto,2026-11,53.04,44.51,61.58,39.97,66.12,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-02
+Loreto,2026-12,45.9,37.36,54.44,32.83,58.97,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-02
+Loreto,2027-01,43.54,35.0,52.08,30.47,56.61,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-02
+Loreto,2027-02,55.35,46.82,63.89,42.28,68.43,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-02
 Los Cabos,2026-10,65.45,63.81,67.08,62.94,67.96,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
 Los Cabos,2026-11,74.24,72.61,75.88,71.74,76.75,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
 Los Cabos,2026-12,73.69,72.05,75.32,71.18,76.2,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
@@ -323,18 +323,18 @@ Los Mochis,2027-06,44.19,38.49,49.89,35.47,52.91,Ingenuo estacional (mismo mes d
 Los Mochis,2027-07,46.62,40.92,52.32,37.9,55.34,Ingenuo estacional (mismo mes del año anterior),2026-09
 Los Mochis,2027-08,36.17,30.47,41.87,27.45,44.89,Ingenuo estacional (mismo mes del año anterior),2026-09
 Los Mochis,2027-09,35.72,30.02,41.42,27.0,44.44,Ingenuo estacional (mismo mes del año anterior),2026-09
-Manzanillo,2026-10,47.33,41.23,53.42,38.0,56.65,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-Manzanillo,2026-11,54.93,48.83,61.02,45.6,64.26,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-Manzanillo,2026-12,55.66,49.57,61.75,46.33,64.99,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-Manzanillo,2027-01,52.08,45.98,58.17,42.75,61.41,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-Manzanillo,2027-02,52.44,46.35,58.54,43.11,61.77,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-Manzanillo,2027-03,58.78,52.69,64.87,49.45,68.11,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-Manzanillo,2027-04,62.28,56.19,68.37,52.95,71.61,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-Manzanillo,2027-05,62.3,56.2,68.39,52.97,71.63,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-Manzanillo,2027-06,57.62,51.53,63.71,48.29,66.95,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-Manzanillo,2027-07,63.62,57.53,69.72,54.29,72.95,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-Manzanillo,2027-08,60.47,54.38,66.56,51.14,69.8,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-Manzanillo,2027-09,45.75,39.66,51.84,36.42,55.08,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
+Manzanillo,2026-10,52.86,47.83,57.89,45.16,60.56,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Manzanillo,2026-11,59.04,54.01,64.07,51.33,66.74,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Manzanillo,2026-12,62.6,57.57,67.63,54.9,70.31,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Manzanillo,2027-01,56.46,51.43,61.49,48.76,64.17,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Manzanillo,2027-02,58.31,53.28,63.34,50.6,66.01,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Manzanillo,2027-03,61.77,56.74,66.8,54.07,69.47,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Manzanillo,2027-04,67.3,62.27,72.33,59.59,75.0,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Manzanillo,2027-05,64.77,59.74,69.8,57.07,72.47,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Manzanillo,2027-06,63.1,58.07,68.13,55.4,70.8,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Manzanillo,2027-07,64.07,59.04,69.1,56.36,71.77,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Manzanillo,2027-08,61.38,56.35,66.41,53.67,69.08,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Manzanillo,2027-09,49.05,44.02,54.08,41.35,56.75,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
 Mazatlán,2026-10,51.34,41.83,60.86,36.8,65.89,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-09
 Mazatlán,2026-11,59.24,46.93,71.55,40.42,78.07,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-09
 Mazatlán,2026-12,58.39,45.24,71.54,38.28,78.5,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-09
@@ -371,18 +371,18 @@ Monterrey,2027-06,59.3,43.43,75.16,35.04,83.55,"SARIMAX(1,0,1)(0,1,1)12 + interv
 Monterrey,2027-07,60.61,44.43,76.79,35.86,85.35,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-09
 Monterrey,2027-08,60.03,43.59,76.47,34.89,85.18,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-09
 Monterrey,2027-09,58.74,42.08,75.4,33.27,84.21,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-09
-Morelia,2026-10,54.71,47.47,61.95,43.64,65.78,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-09
-Morelia,2026-11,58.16,48.51,67.81,43.4,72.92,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-09
-Morelia,2026-12,52.0,41.29,62.72,35.62,68.39,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-09
-Morelia,2027-01,43.27,32.03,54.51,26.08,60.46,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-09
-Morelia,2027-02,50.59,39.09,62.1,32.99,68.19,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-09
-Morelia,2027-03,52.47,40.84,64.09,34.69,70.24,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-09
-Morelia,2027-04,48.1,36.41,59.79,30.23,65.97,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-09
-Morelia,2027-05,49.05,37.33,60.77,31.12,66.97,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-09
-Morelia,2027-06,47.85,36.11,59.58,29.9,65.8,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-09
-Morelia,2027-07,53.52,41.78,65.27,35.56,71.49,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-09
-Morelia,2027-08,53.59,41.84,65.34,35.61,71.56,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-09
-Morelia,2027-09,49.26,37.51,61.01,31.28,67.24,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-09
+Morelia,2026-10,61.21,56.09,66.33,53.37,69.05,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Morelia,2026-11,62.66,57.54,67.78,54.82,70.5,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Morelia,2026-12,54.59,49.47,59.71,46.75,62.43,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Morelia,2027-01,48.17,43.05,53.29,40.33,56.01,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Morelia,2027-02,54.91,49.79,60.03,47.07,62.75,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Morelia,2027-03,58.67,53.55,63.79,50.83,66.51,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Morelia,2027-04,54.84,49.72,59.96,47.0,62.68,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Morelia,2027-05,57.13,52.01,62.25,49.29,64.97,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Morelia,2027-06,53.97,48.85,59.09,46.13,61.81,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Morelia,2027-07,57.74,52.62,62.86,49.9,65.58,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Morelia,2027-08,60.46,55.34,65.58,52.62,68.3,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Morelia,2027-09,53.33,48.21,58.45,45.49,61.17,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
 Mérida,2026-10,56.46,51.24,61.68,48.46,64.46,Ingenuo estacional (mismo mes del año anterior),2026-09
 Mérida,2026-11,64.87,59.65,70.09,56.87,72.87,Ingenuo estacional (mismo mes del año anterior),2026-09
 Mérida,2026-12,56.44,51.22,61.66,48.44,64.44,Ingenuo estacional (mismo mes del año anterior),2026-09
@@ -419,42 +419,42 @@ Oaxaca,2027-06,41.71,39.35,44.06,38.1,45.31,Ensamble: promedio de SARIMAX e inge
 Oaxaca,2027-07,58.09,55.74,60.45,54.48,61.7,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
 Oaxaca,2027-08,51.85,49.5,54.21,48.25,55.46,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
 Oaxaca,2027-09,43.62,41.27,45.98,40.01,47.23,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-Pachuca,2026-10,66.12,59.51,72.74,55.99,76.26,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-Pachuca,2026-11,69.18,62.57,75.8,59.05,79.32,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-Pachuca,2026-12,65.47,58.85,72.09,55.34,75.6,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-Pachuca,2027-01,59.53,52.91,66.14,49.39,69.66,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-Pachuca,2027-02,58.61,52.0,65.23,48.48,68.75,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-Pachuca,2027-03,65.95,59.34,72.57,55.82,76.09,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-Pachuca,2027-04,61.77,55.15,68.39,51.64,71.9,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-Pachuca,2027-05,65.09,58.47,71.71,54.95,75.22,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-Pachuca,2027-06,61.0,54.39,67.62,50.87,71.14,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-Pachuca,2027-07,63.96,57.34,70.58,53.83,74.09,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-Pachuca,2027-08,62.56,55.94,69.17,52.42,72.69,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-Pachuca,2027-09,62.6,55.99,69.22,52.47,72.74,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-Palenque,2026-10,33.93,28.57,39.29,25.72,42.14,Ingenuo estacional (mismo mes del año anterior),2026-09
-Palenque,2026-11,47.11,41.75,52.47,38.9,55.32,Ingenuo estacional (mismo mes del año anterior),2026-09
-Palenque,2026-12,46.35,40.99,51.71,38.14,54.56,Ingenuo estacional (mismo mes del año anterior),2026-09
-Palenque,2027-01,42.22,36.86,47.58,34.01,50.43,Ingenuo estacional (mismo mes del año anterior),2026-09
-Palenque,2027-02,41.71,36.35,47.07,33.5,49.92,Ingenuo estacional (mismo mes del año anterior),2026-09
-Palenque,2027-03,45.08,39.72,50.44,36.87,53.29,Ingenuo estacional (mismo mes del año anterior),2026-09
-Palenque,2027-04,48.33,42.97,53.69,40.12,56.54,Ingenuo estacional (mismo mes del año anterior),2026-09
-Palenque,2027-05,39.18,33.82,44.54,30.97,47.39,Ingenuo estacional (mismo mes del año anterior),2026-09
-Palenque,2027-06,31.51,26.15,36.87,23.3,39.72,Ingenuo estacional (mismo mes del año anterior),2026-09
-Palenque,2027-07,45.57,40.21,50.93,37.36,53.78,Ingenuo estacional (mismo mes del año anterior),2026-09
-Palenque,2027-08,43.63,38.27,48.99,35.42,51.84,Ingenuo estacional (mismo mes del año anterior),2026-09
-Palenque,2027-09,30.44,25.08,35.8,22.23,38.65,Ingenuo estacional (mismo mes del año anterior),2026-09
-Piedras Negras,2026-10,45.72,38.68,52.76,34.94,56.5,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-Piedras Negras,2026-11,45.5,38.46,52.54,34.72,56.28,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-Piedras Negras,2026-12,45.35,38.31,52.39,34.57,56.13,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-Piedras Negras,2027-01,45.05,38.01,52.09,34.27,55.83,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-Piedras Negras,2027-02,47.99,40.95,55.03,37.21,58.77,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-Piedras Negras,2027-03,50.51,43.47,57.55,39.73,61.29,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-Piedras Negras,2027-04,47.17,40.13,54.21,36.39,57.95,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-Piedras Negras,2027-05,47.61,40.57,54.65,36.83,58.39,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-Piedras Negras,2027-06,48.03,40.99,55.07,37.25,58.81,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-Piedras Negras,2027-07,43.75,36.71,50.79,32.97,54.53,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-Piedras Negras,2027-08,44.8,37.76,51.84,34.02,55.58,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-Piedras Negras,2027-09,46.52,39.48,53.56,35.74,57.3,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
+Pachuca,2026-10,69.76,63.25,76.26,59.8,79.71,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Pachuca,2026-11,72.24,65.74,78.75,62.29,82.2,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Pachuca,2026-12,70.48,63.98,76.98,60.52,80.43,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Pachuca,2027-01,63.25,56.75,69.76,53.3,73.21,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Pachuca,2027-02,65.68,59.17,72.18,55.72,75.63,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Pachuca,2027-03,69.95,63.45,76.45,59.99,79.91,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Pachuca,2027-04,73.43,66.93,79.93,63.47,83.39,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Pachuca,2027-05,68.58,62.08,75.08,58.62,78.54,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Pachuca,2027-06,66.49,59.99,72.99,56.54,76.45,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Pachuca,2027-07,67.61,61.11,74.12,57.66,77.57,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Pachuca,2027-08,65.49,58.98,71.99,55.53,75.44,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Pachuca,2027-09,64.19,57.69,70.69,54.23,74.15,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Palenque,2026-10,36.52,31.77,41.27,29.25,43.79,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Palenque,2026-11,44.43,39.69,49.18,37.16,51.71,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Palenque,2026-12,44.06,39.31,48.81,36.79,51.33,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Palenque,2027-01,38.09,33.34,42.84,30.82,45.36,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Palenque,2027-02,40.06,35.31,44.81,32.79,47.33,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Palenque,2027-03,43.8,39.05,48.55,36.53,51.07,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Palenque,2027-04,46.62,41.87,51.37,39.35,53.89,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Palenque,2027-05,35.27,30.52,40.02,28.0,42.54,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Palenque,2027-06,30.88,26.13,35.63,23.61,38.15,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Palenque,2027-07,45.16,40.42,49.91,37.89,52.44,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Palenque,2027-08,44.92,40.17,49.67,37.65,52.19,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Palenque,2027-09,31.67,26.92,36.42,24.4,38.94,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Piedras Negras,2026-10,40.68,34.59,46.77,31.35,50.01,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Piedras Negras,2026-11,39.41,33.32,45.51,30.08,48.74,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Piedras Negras,2026-12,36.05,29.96,42.14,26.72,45.38,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Piedras Negras,2027-01,34.25,28.15,40.34,24.92,43.58,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Piedras Negras,2027-02,42.49,36.39,48.58,33.16,51.82,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Piedras Negras,2027-03,44.43,38.34,50.52,35.1,53.76,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Piedras Negras,2027-04,41.68,35.59,47.78,32.35,51.01,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Piedras Negras,2027-05,42.63,36.53,48.72,33.3,51.96,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Piedras Negras,2027-06,40.18,34.09,46.28,30.85,49.51,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Piedras Negras,2027-07,36.99,30.9,43.09,27.66,46.32,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Piedras Negras,2027-08,39.47,33.38,45.56,30.14,48.8,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Piedras Negras,2027-09,42.46,36.36,48.55,33.13,51.79,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
 Playas de Rosarito,2026-10,31.38,25.32,37.44,22.11,40.65,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-09
 Playas de Rosarito,2026-11,31.21,24.27,38.15,20.59,41.83,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-09
 Playas de Rosarito,2026-12,23.68,16.32,31.05,12.42,34.94,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-09
@@ -479,18 +479,18 @@ Puebla,2027-06,60.2,58.65,61.75,57.83,62.57,Ingenuo estacional (mismo mes del a�
 Puebla,2027-07,63.98,62.43,65.53,61.61,66.35,Ingenuo estacional (mismo mes del año anterior),2026-09
 Puebla,2027-08,61.95,60.4,63.5,59.58,64.32,Ingenuo estacional (mismo mes del año anterior),2026-09
 Puebla,2027-09,58.86,57.31,60.41,56.49,61.23,Ingenuo estacional (mismo mes del año anterior),2026-09
-Puerto Escondido,2026-10,37.32,33.33,41.31,31.2,43.44,Ingenuo estacional (mismo mes del año anterior),2026-09
-Puerto Escondido,2026-11,49.26,45.27,53.25,43.14,55.38,Ingenuo estacional (mismo mes del año anterior),2026-09
-Puerto Escondido,2026-12,51.64,47.65,55.63,45.52,57.76,Ingenuo estacional (mismo mes del año anterior),2026-09
-Puerto Escondido,2027-01,59.84,55.85,63.83,53.72,65.96,Ingenuo estacional (mismo mes del año anterior),2026-09
-Puerto Escondido,2027-02,53.89,49.9,57.88,47.77,60.01,Ingenuo estacional (mismo mes del año anterior),2026-09
-Puerto Escondido,2027-03,53.32,49.33,57.31,47.2,59.44,Ingenuo estacional (mismo mes del año anterior),2026-09
-Puerto Escondido,2027-04,48.88,44.89,52.87,42.76,55.0,Ingenuo estacional (mismo mes del año anterior),2026-09
-Puerto Escondido,2027-05,43.05,39.06,47.04,36.93,49.17,Ingenuo estacional (mismo mes del año anterior),2026-09
-Puerto Escondido,2027-06,38.06,34.07,42.05,31.94,44.18,Ingenuo estacional (mismo mes del año anterior),2026-09
-Puerto Escondido,2027-07,47.76,43.77,51.75,41.64,53.88,Ingenuo estacional (mismo mes del año anterior),2026-09
-Puerto Escondido,2027-08,45.93,41.94,49.92,39.81,52.05,Ingenuo estacional (mismo mes del año anterior),2026-09
-Puerto Escondido,2027-09,31.63,27.64,35.62,25.51,37.75,Ingenuo estacional (mismo mes del año anterior),2026-09
+Puerto Escondido,2026-10,36.25,33.6,38.9,32.19,40.31,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Puerto Escondido,2026-11,49.23,46.58,51.87,45.17,53.28,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Puerto Escondido,2026-12,52.57,49.92,55.22,48.51,56.63,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Puerto Escondido,2027-01,55.79,53.14,58.44,51.73,59.85,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Puerto Escondido,2027-02,52.63,49.98,55.28,48.57,56.69,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Puerto Escondido,2027-03,50.51,47.86,53.16,46.45,54.57,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Puerto Escondido,2027-04,52.5,49.85,55.15,48.44,56.56,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Puerto Escondido,2027-05,42.76,40.11,45.41,38.7,46.82,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Puerto Escondido,2027-06,37.8,35.15,40.45,33.74,41.86,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Puerto Escondido,2027-07,49.14,46.49,51.79,45.08,53.2,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Puerto Escondido,2027-08,45.3,42.65,47.95,41.25,49.36,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Puerto Escondido,2027-09,31.57,28.93,34.22,27.52,35.63,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
 Puerto Vallarta,2026-04,52.48,43.39,61.57,38.57,66.39,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-03
 Puerto Vallarta,2026-05,51.62,39.5,63.73,33.09,70.14,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-03
 Puerto Vallarta,2026-06,56.35,43.13,69.57,36.13,76.57,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-03
@@ -611,18 +611,18 @@ San Miguel de Allende,2027-06,29.3,19.36,39.24,14.1,44.5,"SARIMAX(1,0,1)(0,1,1)1
 San Miguel de Allende,2027-07,32.94,22.96,42.92,17.68,48.21,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-09
 San Miguel de Allende,2027-08,37.1,27.09,47.1,21.79,52.4,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-09
 San Miguel de Allende,2027-09,37.06,27.03,47.09,21.73,52.39,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-09
-Taxco,2026-10,20.85,16.31,25.38,13.91,27.78,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-Taxco,2026-11,32.37,27.84,36.9,25.43,39.31,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-Taxco,2026-12,34.26,29.72,38.79,27.32,41.19,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-Taxco,2027-01,29.3,24.77,33.83,22.36,36.24,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-Taxco,2027-02,25.77,21.24,30.3,18.83,32.71,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-Taxco,2027-03,23.89,19.36,28.42,16.95,30.83,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-Taxco,2027-04,29.94,25.41,34.47,23.0,36.88,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-Taxco,2027-05,24.19,19.66,28.72,17.25,31.13,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-Taxco,2027-06,19.18,14.65,23.71,12.24,26.12,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-Taxco,2027-07,28.57,24.03,33.1,21.63,35.5,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-Taxco,2027-08,31.19,26.66,35.72,24.25,38.13,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-Taxco,2027-09,21.39,16.86,25.92,14.45,28.33,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
+Taxco,2026-10,19.08,14.85,23.3,12.61,25.55,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Taxco,2026-11,28.91,24.69,33.13,22.44,35.38,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Taxco,2026-12,31.76,27.53,35.98,25.29,38.23,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Taxco,2027-01,24.62,20.39,28.84,18.15,31.09,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Taxco,2027-02,23.63,19.41,27.86,17.17,30.1,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Taxco,2027-03,22.59,18.37,26.82,16.13,29.06,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Taxco,2027-04,29.49,25.27,33.72,23.03,35.96,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Taxco,2027-05,21.7,17.48,25.92,15.23,28.17,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Taxco,2027-06,18.53,14.3,22.75,12.06,24.99,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Taxco,2027-07,27.17,22.95,31.4,20.71,33.64,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Taxco,2027-08,29.47,25.24,33.69,23.0,35.93,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Taxco,2027-09,20.44,16.22,24.67,13.98,26.91,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
 Tecate,2026-10,51.43,44.61,58.25,41.0,61.86,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-09
 Tecate,2026-11,52.69,44.47,60.91,40.12,65.26,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-09
 Tecate,2026-12,48.76,39.49,58.03,34.58,62.93,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-09
@@ -683,30 +683,30 @@ Toluca,2027-06,45.47,38.89,52.05,35.4,55.55,Ensamble: promedio de SARIMAX e inge
 Toluca,2027-07,48.01,41.43,54.59,37.93,58.08,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
 Toluca,2027-08,45.42,38.84,52.0,35.34,55.49,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
 Toluca,2027-09,42.58,36.0,49.15,32.5,52.65,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-Tonalá Puerto Arista,2026-10,29.68,23.7,35.66,20.53,38.83,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-Tonalá Puerto Arista,2026-11,32.67,26.69,38.64,23.51,41.82,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-Tonalá Puerto Arista,2026-12,43.61,37.63,49.59,34.45,52.76,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-Tonalá Puerto Arista,2027-01,35.97,29.99,41.94,26.81,45.12,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-Tonalá Puerto Arista,2027-02,29.86,23.88,35.84,20.7,39.01,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-Tonalá Puerto Arista,2027-03,37.98,32.01,43.96,28.83,47.14,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-Tonalá Puerto Arista,2027-04,44.91,38.94,50.89,35.76,54.07,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-Tonalá Puerto Arista,2027-05,34.89,28.91,40.87,25.74,44.04,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-Tonalá Puerto Arista,2027-06,25.46,19.49,31.44,16.31,34.62,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-Tonalá Puerto Arista,2027-07,31.67,25.69,37.65,22.52,40.83,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-Tonalá Puerto Arista,2027-08,33.6,27.63,39.58,24.45,42.76,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-Tonalá Puerto Arista,2027-09,32.81,26.83,38.79,23.66,41.96,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
-Tuxtla Gutiérrez,2026-10,44.31,40.24,48.38,38.08,50.54,Ingenuo estacional (mismo mes del año anterior),2026-09
-Tuxtla Gutiérrez,2026-11,47.59,43.52,51.66,41.36,53.82,Ingenuo estacional (mismo mes del año anterior),2026-09
-Tuxtla Gutiérrez,2026-12,46.47,42.4,50.54,40.24,52.7,Ingenuo estacional (mismo mes del año anterior),2026-09
-Tuxtla Gutiérrez,2027-01,39.53,35.46,43.6,33.3,45.76,Ingenuo estacional (mismo mes del año anterior),2026-09
-Tuxtla Gutiérrez,2027-02,47.62,43.55,51.69,41.39,53.85,Ingenuo estacional (mismo mes del año anterior),2026-09
-Tuxtla Gutiérrez,2027-03,44.96,40.89,49.03,38.73,51.19,Ingenuo estacional (mismo mes del año anterior),2026-09
-Tuxtla Gutiérrez,2027-04,44.73,40.66,48.8,38.5,50.96,Ingenuo estacional (mismo mes del año anterior),2026-09
-Tuxtla Gutiérrez,2027-05,45.32,41.25,49.39,39.09,51.55,Ingenuo estacional (mismo mes del año anterior),2026-09
-Tuxtla Gutiérrez,2027-06,44.9,40.83,48.97,38.67,51.13,Ingenuo estacional (mismo mes del año anterior),2026-09
-Tuxtla Gutiérrez,2027-07,47.16,43.09,51.23,40.93,53.39,Ingenuo estacional (mismo mes del año anterior),2026-09
-Tuxtla Gutiérrez,2027-08,50.5,46.43,54.57,44.27,56.73,Ingenuo estacional (mismo mes del año anterior),2026-09
-Tuxtla Gutiérrez,2027-09,49.68,45.61,53.75,43.45,55.91,Ingenuo estacional (mismo mes del año anterior),2026-09
+Tonalá Puerto Arista,2026-10,30.58,25.33,35.83,22.54,38.61,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Tonalá Puerto Arista,2026-11,33.46,28.21,38.71,25.43,41.5,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Tonalá Puerto Arista,2026-12,42.61,37.36,47.86,34.57,50.65,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Tonalá Puerto Arista,2027-01,38.01,32.76,43.26,29.98,46.05,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Tonalá Puerto Arista,2027-02,33.57,28.32,38.82,25.53,41.6,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Tonalá Puerto Arista,2027-03,38.85,33.6,44.1,30.82,46.89,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Tonalá Puerto Arista,2027-04,45.67,40.43,50.92,37.64,53.71,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Tonalá Puerto Arista,2027-05,34.39,29.14,39.64,26.35,42.43,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Tonalá Puerto Arista,2027-06,29.6,24.35,34.85,21.57,37.64,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Tonalá Puerto Arista,2027-07,35.18,29.94,40.43,27.15,43.22,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Tonalá Puerto Arista,2027-08,37.25,32.0,42.5,29.21,45.29,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Tonalá Puerto Arista,2027-09,31.57,26.32,36.81,23.53,39.6,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Tuxtla Gutiérrez,2026-10,47.17,43.8,50.53,42.01,52.32,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Tuxtla Gutiérrez,2026-11,52.47,49.1,55.83,47.31,57.62,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Tuxtla Gutiérrez,2026-12,51.24,47.87,54.6,46.08,56.39,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Tuxtla Gutiérrez,2027-01,42.42,39.05,45.79,37.27,47.58,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Tuxtla Gutiérrez,2027-02,45.9,42.54,49.27,40.75,51.06,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Tuxtla Gutiérrez,2027-03,48.62,45.25,51.98,43.46,53.77,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Tuxtla Gutiérrez,2027-04,47.8,44.43,51.16,42.64,52.95,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Tuxtla Gutiérrez,2027-05,47.89,44.53,51.26,42.74,53.05,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Tuxtla Gutiérrez,2027-06,47.25,43.88,50.62,42.09,52.4,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Tuxtla Gutiérrez,2027-07,49.49,46.12,52.86,44.34,54.65,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Tuxtla Gutiérrez,2027-08,49.65,46.29,53.02,44.5,54.81,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Tuxtla Gutiérrez,2027-09,48.23,44.86,51.59,43.07,53.38,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
 Valle de Bravo,2026-07,15.37,11.53,19.21,9.49,21.25,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-06
 Valle de Bravo,2026-08,16.3,12.46,20.14,10.42,22.18,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-06
 Valle de Bravo,2026-09,15.72,11.88,19.56,9.84,21.6,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-06

@@ -1,0 +1,81 @@
+{
+  "fiabilidad": {
+    "periodo": [
+      "2026-11-10 22:07:58+00:00",
+      "2026-12-02 13:48:01+00:00"
+    ],
+    "horas_observadas": 519.7,
+    "corridas": 10,
+    "exitosas": 8,
+    "tasa_exito_pct": 80.0,
+    "incidentes": 1,
+    "detalle_incidentes": [
+      {
+        "inicio": "2026-11-27 21:05:31+00:00",
+        "fin": "2026-11-27 22:12:44+00:00",
+        "minutos": 67.2
+      }
+    ],
+    "mttr_horas": 1.12,
+    "mtbf_horas": 518.5,
+    "disponibilidad_pct": 99.784,
+    "corridas_programadas": 3,
+    "programadas_exitosas_pct": 100.0
+  },
+  "captura_por_fuente": {
+    "banxico_inpc": {
+      "intentos": 10,
+      "exitosos": 9,
+      "bloqueados": 0,
+      "errores": 1,
+      "tasa_exito_pct": 90.0
+    },
+    "banxico_tipo_cambio_fix": {
+      "intentos": 10,
+      "exitosos": 9,
+      "bloqueados": 0,
+      "errores": 1,
+      "tasa_exito_pct": 90.0
+    },
+    "datatur": {
+      "intentos": 11,
+      "exitosos": 1,
+      "bloqueados": 10,
+      "errores": 0,
+      "tasa_exito_pct": 9.1
+    },
+    "datatur_monitoreo": {
+      "intentos": 24,
+      "exitosos": 24,
+      "bloqueados": 0,
+      "errores": 0,
+      "tasa_exito_pct": 100.0
+    },
+    "inegi_denue_colima": {
+      "intentos": 7,
+      "exitosos": 7,
+      "bloqueados": 0,
+      "errores": 0,
+      "tasa_exito_pct": 100.0
+    },
+    "inegi_mg_municipios": {
+      "intentos": 7,
+      "exitosos": 7,
+      "bloqueados": 0,
+      "errores": 0,
+      "tasa_exito_pct": 100.0
+    }
+  },
+  "calidad_datos": {
+    "completitud_oro_pct": 100.0,
+    "completitud_serie_reciente_pct": 100.0,
+    "exactitud_pct_dentro_2pts": 94.7,
+    "exactitud_correlacion": 0.9936,
+    "consistencia_reglas_pct": 100.0,
+    "unicidad_llave_pct": 100.0,
+    "actualidad_rezago_meses": 3,
+    "ultimo_periodo": "2026-09",
+    "trazabilidad_pct": 100.0,
+    "credibilidad": "Fuentes oficiales (SECTUR, Banxico, INEGI); validación cruzada publicada"
+  }
+}

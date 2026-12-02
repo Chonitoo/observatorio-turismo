@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<title>Check-in de consolidación · Observatorio Hotelero de Colima</title>
+<style>
+@page { size: Letter; margin: 16mm 15mm; }
+body { font-family: "Segoe UI", Arial, sans-serif; color: #13232F; font-size: 10.5pt; line-height: 1.45; }
+h1 { font-size: 17pt; margin: 0 0 2px 0; letter-spacing: -.01em; }
+.sub { color: #5B6B7C; margin-bottom: 14px; }
+h2 { font-size: 12pt; color: #0E7C86; border-bottom: 1.5px solid #0E7C86; padding-bottom: 3px; margin: 18px 0 8px 0; }
+table { width: 100%; border-collapse: collapse; font-size: 9.3pt; margin: 6px 0; }
+th { background: #EEF2F5; text-align: left; padding: 5px 7px; border-bottom: 1px solid #C5CED8; }
+td { padding: 5px 7px; border-bottom: 1px solid #E2E8EE; vertical-align: top; }
+td.n { text-align: right; white-space: nowrap; } b.ok { color: #2E8B5E; }
+a { color: #0E7C86; text-decoration: none; word-break: break-all; }
+.caja { background: #F4F7F9; border: 1px solid #E2E8EE; border-radius: 6px; padding: 8px 12px; }
+img { width: 100%; border: 1px solid #C5CED8; border-radius: 4px; margin-top: 6px; }
+.pie { color: #7A8796; font-size: 8.5pt; margin-top: 16px; }
+ul { margin: 4px 0; padding-left: 18px; }
+</style></head><body>
+
+<h1>Check-in de consolidación · Observatorio de Ocupación Hotelera de Colima</h1>
+<div class="sub">Maximiliano Encarnación Velázquez Rodríguez (proyecto individual) · 2 de diciembre de 2026</div>
+
+<h2>1. Repositorio y commit de hoy</h2>
+<div class="caja">
+<b>Repositorio:</b> <a href="https://github.com/Chonitoo/observatorio-turismo">https://github.com/Chonitoo/observatorio-turismo</a><br>
+<b>Commit de hoy</b> (ficha técnica, licencia y sección de limitaciones, ética y PII):
+<a href="https://github.com/Chonitoo/observatorio-turismo/commit/25ea9b1188d627de10e55eec4ce077d84845f608">commit 25ea9b1</a>
+</div>
+<table>
+<tr><th style="width:34%">Entregable</th><th>Ubicación en el repositorio</th></tr>
+<tr><td>Ficha técnica por fuente: justificación, estructura, transformaciones y limitaciones (robots.txt, términos, límites de peticiones, cobertura)</td><td><a href="https://github.com/Chonitoo/observatorio-turismo/blob/main/docs/E4/ficha-tecnica-fuentes.md">docs/E4/ficha-tecnica-fuentes.md</a></td></tr>
+<tr><td>Datasheet del dataset (v1.1.0) y diccionario de datos</td><td><a href="https://github.com/Chonitoo/observatorio-turismo/blob/main/docs/E3/datasheet.md">docs/E3/datasheet.md</a> · <a href="https://github.com/Chonitoo/observatorio-turismo/blob/main/dataset/diccionario_datos.csv">dataset/diccionario_datos.csv</a></td></tr>
+<tr><td>Licencia abierta visible (CC BY 4.0, con atribución a las fuentes)</td><td><a href="https://github.com/Chonitoo/observatorio-turismo/blob/main/dataset/LICENSE.md">dataset/LICENSE.md</a> · también en <code>datapackage.json</code></td></tr>
+<tr><td>Ética, legalidad y privacidad</td><td><a href="https://github.com/Chonitoo/observatorio-turismo/blob/main/docs/etica-datos.md">docs/etica-datos.md</a></td></tr>
+<tr><td>Plan B técnico para el Demo Day · defensa ante el jurado</td><td><a href="https://github.com/Chonitoo/observatorio-turismo/blob/main/docs/E4/plan-b-demo.md">docs/E4/plan-b-demo.md</a> · <a href="https://github.com/Chonitoo/observatorio-turismo/blob/main/docs/E4/defensa-jurado.md">docs/E4/defensa-jurado.md</a></td></tr>
+</table>
+<p><b>PII:</b> sólo el DENUE (INEGI) trae datos personales potenciales: nombre o razón social, teléfono, correo y domicilio.
+El mecanismo es la <b>exclusión</b>: 15 columnas se descartan al leer Bronce y nunca llegan a Plata, Oro ni al dataset.
+Lo garantizan una prueba automática y un control del publicador que aborta si aparece alguna de esas columnas.
+Las demás fuentes son agregados sin datos personales.</p>
+
+<h2>2. Optimización medida (antes vs. después)</h2>
+<table>
+<tr><th>Dimensión</th><th>Métrica</th><th class="n">Antes</th><th class="n">Después</th><th class="n">Cambio</th></tr>
+<tr><td>Tiempo</td><td>Ejecución total del pipeline (mediana de 7 corridas, s)</td><td class="n">14.24</td><td class="n">9.61</td><td class="n"><b class="ok">−32.5 %</b></td></tr>
+<tr><td>Tiempo</td><td>Etapa de escritura (s, instrumentado)</td><td class="n">9.25</td><td class="n">0.15</td><td class="n"><b class="ok">−98.4 %</b></td></tr>
+<tr><td>Recursos</td><td>Memoria pico de Python (MB)</td><td class="n">244.6</td><td class="n">171.1</td><td class="n"><b class="ok">−30.0 %</b></td></tr>
+<tr><td>Errores</td><td>Errores que llegaban hasta la capa Oro</td><td class="n">2</td><td class="n">0</td><td class="n"><b class="ok">−100 %</b></td></tr>
+<tr><td>Errores</td><td>Corridas de GitHub Actions exitosas</td><td class="n">0 de 2 (#6–#7)</td><td class="n">3 de 3 (#8–#10)</td><td class="n"><b class="ok">0 → 100 %</b></td></tr>
+<tr><td>Calidad</td><td>Archivos que cambiaban sin datos nuevos (no determinismo)</td><td class="n">2</td><td class="n">0</td><td class="n"><b class="ok">−100 %</b></td></tr>
+<tr><td>Calidad</td><td>Último mes con dato oficial</td><td class="n">dic-2024</td><td class="n">sep-2026</td><td class="n"><b class="ok">+21 meses</b></td></tr>
+<tr><td>Calidad</td><td>Registros con linaje hasta archivo y fila</td><td class="n">34,471</td><td class="n">35,767</td><td class="n"><b class="ok">100 %</b></td></tr>
+<tr><td>Calidad</td><td>Error mediano del pronóstico frente a la referencia ingenua (misma ventana)</td><td class="n">4.33 pts</td><td class="n">3.50 pts</td><td class="n"><b class="ok">−19.2 %</b></td></tr>
+</table>
+<p style="font-size:9pt;color:#5B6B7C">Benchmark A/B: commits <a href="https://github.com/Chonitoo/observatorio-turismo/commit/d8ba5e4">d8ba5e4</a> (antes) y
+<a href="https://github.com/Chonitoo/observatorio-turismo/commit/230bea0">230bea0</a> (después), con 7 repeticiones intercaladas en procesos nuevos.
+Detalle y método: <a href="https://github.com/Chonitoo/observatorio-turismo/blob/main/docs/E4/optimizacion-medida.md">docs/E4/optimizacion-medida.md</a>.</p>
+
+<h2>3. Corrida exitosa del pipeline</h2>
+<p><b>GitHub Actions #10 en verde</b> (02/12/2026, 2 min 4 s): pruebas → captura → pipeline Bronce→Plata→Oro con puertas de calidad → pronóstico →
+publicación y validación Frictionless del dataset → commit automático de datos.
+<a href="https://github.com/Chonitoo/observatorio-turismo/actions/runs/46895006858">https://github.com/Chonitoo/observatorio-turismo/actions/runs/46895006858</a></p>
+<img src="img/actions_run10.png" alt="Corrida #10 de GitHub Actions en verde">
+<p><b>Verificación local:</b> 38 pruebas aprobadas; dataset con 7 de 7 tablas válidas (Frictionless); tablero probado en 5 destinos sin errores.</p>
+
+<h2>4. Observaciones de la pre-auditoría y correcciones</h2>
+<table>
+<tr><th style="width:22%">Punto revisado</th><th>Observación</th><th>Corrección</th></tr>
+<tr><td>(a) Ficha técnica + licencia</td><td>La fuente nueva (Monitoreo Hotelero 2025-2026) no aparecía en el datasheet, la declaración de ética ni el dataset publicado</td><td>Ficha por fuente, fuente agregada a ética y datasheet, dataset v1.1.0 con la serie reciente y el pronóstico</td></tr>
+<tr><td>(b) Tabla antes/después</td><td>Sólo medía el rendimiento de E3; faltaban la confiabilidad de Actions y la calidad del pronóstico</td><td>Tabla ampliada con métricas reales de Actions, linaje, vigencia y error del pronóstico</td></tr>
+<tr><td>(c) Pipeline / Actions</td><td>Faltaba <code>openpyxl</code> en <code>requirements.txt</code> (la lectura del Excel de SECTUR habría fallado en Actions); aviso de Node.js 20 obsoleto en las acciones</td><td><code>openpyxl</code> declarado antes de la corrida #10; acciones actualizadas a <code>checkout@v5</code> y <code>setup-python@v6</code></td></tr>
+<tr><td>(d) Relatoría E3 con commits</td><td><code>docs/relatoria-E3.md</code> no tenía enlaces a commits</td><td>Sección 9 «Evidencia en commits» con 10 commits enlazados</td></tr>
+<tr><td>Revisión cruzada en clase</td><td colspan="2">Observaciones del equipo revisor: ______________________________________________</td></tr>
+</table>
+
+<div class="pie">Fuentes: SECTUR-DataTur, Banco de México e INEGI. Elaboración propia.</div>
+</body></html>

@@ -85,3 +85,21 @@ indicadores_macro_mes,tipo_cambio_cierre,number,MXN por USD,Último FIX publicad
 indicadores_macro_mes,dias_cotizados,integer,días,Días hábiles con cotización.
 indicadores_macro_mes,inpc,number,índice (2Q jul-2018 = 100),Índice Nacional de Precios al Consumidor (SP1).
 indicadores_macro_mes,inflacion_anual_pct,number,%,Variación del INPC respecto al mismo mes del año anterior.
+ocupacion_serie_reciente,id_registro,string,,Identificador: 'serie|<destino>|<AAAA-MM>' (rastreable en linaje_oro.csv).
+ocupacion_serie_reciente,destino,string,,Centro turístico DataTur.
+ocupacion_serie_reciente,periodo,string,AAAA-MM,Mes de referencia.
+ocupacion_serie_reciente,anio,integer,año,Año calendario.
+ocupacion_serie_reciente,mes,integer,1-12,Mes calendario.
+ocupacion_serie_reciente,ocupacion_pct,number,%,Ocupación hotelera del mes. Vacío si SECTUR no reportó el destino ese mes.
+ocupacion_serie_reciente,cuartos_disponibles,number,cuartos-noche,Cuartos disponibles en el mes.
+ocupacion_serie_reciente,cuartos_ocupados,number,cuartos-noche,Cuartos ocupados en el mes.
+ocupacion_serie_reciente,fuente,string,,"Base70centros (datos abiertos, 2016-2024) o Monitoreo Hotelero mensual (2025 en adelante, preliminar)."
+pronostico_destino_mes,destino,string,,Centro turístico DataTur.
+pronostico_destino_mes,periodo,string,AAAA-MM,Mes pronosticado.
+pronostico_destino_mes,pronostico_pct,number,%,Ocupación pronosticada.
+pronostico_destino_mes,li80,number,%,Límite inferior del rango probable (80 %).
+pronostico_destino_mes,ls80,number,%,Límite superior del rango probable (80 %).
+pronostico_destino_mes,li95,number,%,Límite inferior del rango posible (95 %).
+pronostico_destino_mes,ls95,number,%,Límite superior del rango posible (95 %).
+pronostico_destino_mes,metodo,string,,"Método publicado (SARIMAX, ingenuo estacional o ensamble), elegido por menor error de validación."
+pronostico_destino_mes,ultimo_dato,string,AAAA-MM,Último mes con dato oficial usado para entrenar.

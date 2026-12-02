@@ -1,9 +1,9 @@
 {
   "profile": "tabular-data-package",
   "name": "observatorio-hotelero-colima",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "title": "Observatorio de Ocupación Hotelera de Colima — dataset curado",
-  "description": "Ocupación hotelera mensual de 64 destinos turísticos de México (2016-2024) con énfasis en Colima (Manzanillo y Colima capital), integrada con tipo de cambio e inflación, y oferta de hospedaje georreferenciada de Colima. Datos limpios, validados y trazables.",
+  "description": "Ocupación hotelera mensual de 64 destinos turísticos de México (2016 al último mes publicado por SECTUR) y su pronóstico a 12 meses, con énfasis en Colima (Manzanillo y Colima capital), integrada con tipo de cambio e inflación, y oferta de hospedaje georreferenciada de Colima. Datos limpios, validados y trazables.",
   "homepage": "https://github.com/Chonitoo/observatorio-turismo",
   "created": "2026-12-02T13:47:00Z",
   "contributors": [
@@ -32,6 +32,10 @@
     {
       "title": "SECTUR, DataTur: Ocupación hotelera en los 70 destinos principales (CC-BY 4.0)",
       "path": "https://www.datos.gob.mx/dataset/ocupacion_hotelera_70_destinos_principales_monitoreados_datatur"
+    },
+    {
+      "title": "SECTUR, DataTur: Monitoreo Hotelero mensual (archivos públicos *_Publico.zip, cifras preliminares)",
+      "path": "https://datatur.sectur.gob.mx/SitePages/hoteleria.aspx"
     },
     {
       "title": "Banco de México, Sistema de Información Económica: SF43718 (FIX) y SP1 (INPC)",
@@ -609,6 +613,148 @@
           }
         ],
         "primaryKey": [
+          "periodo"
+        ]
+      }
+    },
+    {
+      "profile": "tabular-data-resource",
+      "name": "ocupacion_serie_reciente",
+      "path": "ocupacion_serie_reciente.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "Serie continua de ocupación por destino: Base70centros 2016-2024 + Monitoreo Hotelero 2025 al último mes publicado (preliminar).",
+      "bytes": 927829,
+      "hash": "sha256:e74bc9dc0d7345ae71c3088b647c639f9adb280b0001a0caeed1b2670d4b6d63",
+      "rows": 8196,
+      "schema": {
+        "fields": [
+          {
+            "name": "id_registro",
+            "type": "string",
+            "description": "Identificador: 'serie|<destino>|<AAAA-MM>' (rastreable en linaje_oro.csv)."
+          },
+          {
+            "name": "destino",
+            "type": "string",
+            "description": "Centro turístico DataTur."
+          },
+          {
+            "name": "periodo",
+            "type": "string",
+            "description": "Mes de referencia.",
+            "unit": "AAAA-MM"
+          },
+          {
+            "name": "anio",
+            "type": "integer",
+            "description": "Año calendario.",
+            "unit": "año"
+          },
+          {
+            "name": "mes",
+            "type": "integer",
+            "description": "Mes calendario.",
+            "unit": "1-12"
+          },
+          {
+            "name": "ocupacion_pct",
+            "type": "number",
+            "description": "Ocupación hotelera del mes. Vacío si SECTUR no reportó el destino ese mes.",
+            "unit": "%"
+          },
+          {
+            "name": "cuartos_disponibles",
+            "type": "number",
+            "description": "Cuartos disponibles en el mes.",
+            "unit": "cuartos-noche"
+          },
+          {
+            "name": "cuartos_ocupados",
+            "type": "number",
+            "description": "Cuartos ocupados en el mes.",
+            "unit": "cuartos-noche"
+          },
+          {
+            "name": "fuente",
+            "type": "string",
+            "description": "Base70centros (datos abiertos, 2016-2024) o Monitoreo Hotelero mensual (2025 en adelante, preliminar)."
+          }
+        ],
+        "primaryKey": [
+          "id_registro"
+        ]
+      }
+    },
+    {
+      "profile": "tabular-data-resource",
+      "name": "pronostico_destino_mes",
+      "path": "pronostico_destino_mes.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "Pronóstico de ocupación a 12 meses por destino con rangos de 80 % y 95 % y método publicado.",
+      "bytes": 82501,
+      "hash": "sha256:7528ef000e9bc071dbfce1b710d9795f437831f63e87a301df7e4fb9552d1ae2",
+      "rows": 768,
+      "schema": {
+        "fields": [
+          {
+            "name": "destino",
+            "type": "string",
+            "description": "Centro turístico DataTur."
+          },
+          {
+            "name": "periodo",
+            "type": "string",
+            "description": "Mes pronosticado.",
+            "unit": "AAAA-MM"
+          },
+          {
+            "name": "pronostico_pct",
+            "type": "number",
+            "description": "Ocupación pronosticada.",
+            "unit": "%"
+          },
+          {
+            "name": "li80",
+            "type": "number",
+            "description": "Límite inferior del rango probable (80 %).",
+            "unit": "%"
+          },
+          {
+            "name": "ls80",
+            "type": "number",
+            "description": "Límite superior del rango probable (80 %).",
+            "unit": "%"
+          },
+          {
+            "name": "li95",
+            "type": "number",
+            "description": "Límite inferior del rango posible (95 %).",
+            "unit": "%"
+          },
+          {
+            "name": "ls95",
+            "type": "number",
+            "description": "Límite superior del rango posible (95 %).",
+            "unit": "%"
+          },
+          {
+            "name": "metodo",
+            "type": "string",
+            "description": "Método publicado (SARIMAX, ingenuo estacional o ensamble), elegido por menor error de validación."
+          },
+          {
+            "name": "ultimo_dato",
+            "type": "string",
+            "description": "Último mes con dato oficial usado para entrenar.",
+            "unit": "AAAA-MM"
+          }
+        ],
+        "primaryKey": [
+          "destino",
           "periodo"
         ]
       }

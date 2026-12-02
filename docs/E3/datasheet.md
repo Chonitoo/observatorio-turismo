@@ -1,4 +1,4 @@
-# Datasheet — Observatorio de Ocupación Hotelera de Colima (dataset curado v1.0.0)
+# Datasheet — Observatorio de Ocupación Hotelera de Colima (dataset curado v1.1.0)
 
 Ficha técnica según el marco *Datasheets for Datasets* (Gebru et al., 2018/2021). Responde las preguntas que un
 tercero necesita para decidir si este dataset le sirve, y cómo usarlo de forma responsable.
@@ -6,12 +6,12 @@ tercero necesita para decidir si este dataset le sirve, y cómo usarlo de forma 
 | Campo | Valor |
 |---|---|
 | Nombre | `observatorio-hotelero-colima` |
-| Versión | 1.0.0 (noviembre 2026) |
+| Versión | 1.1.0 (diciembre 2026): agrega `ocupacion_serie_reciente` (2016 → último mes publicado) y `pronostico_destino_mes` · 1.0.0 (noviembre 2026, tag `e3`) |
 | Ubicación | [`dataset/`](../../dataset) en https://github.com/Chonitoo/observatorio-turismo |
 | Licencia | **Creative Commons Atribución 4.0 Internacional (CC BY 4.0)** |
 | Formato | CSV UTF-8 + Parquet; metadatos `datapackage.json` (Frictionless Data Package, validado) |
 | Autor | Maximiliano Encarnación Velázquez Rodríguez |
-| Cita | Velázquez Rodríguez, M. E. (2026). *Observatorio de Ocupación Hotelera de Colima — dataset curado* (v1.0.0). https://github.com/Chonitoo/observatorio-turismo |
+| Cita | Velázquez Rodríguez, M. E. (2026). *Observatorio de Ocupación Hotelera de Colima — dataset curado* (v1.1.0). https://github.com/Chonitoo/observatorio-turismo |
 
 ---
 
@@ -101,11 +101,13 @@ establecimiento. No contiene información sobre personas.
 | Banco de México, API SIE | API REST con token personal (series SF43718 y SP1) | semanal (GitHub Actions) |
 | INEGI, DENUE 11/2026 (la edición se lee de los metadatos del ZIP) | descarga masiva pública `denue_06_csv.zip` | semestral/anual; se verifica cada semana por SHA-256 |
 | INEGI, Marco Geoestadístico dic-2025 | servicio web wscatgeo (GeoJSON) | anual |
+| SECTUR, DataTur Monitoreo Hotelero (v1.1.0) | descarga pública de los ZIP mensuales `AAAA-MES_MM_Publico.zip` | mensual; se revisan los 3 últimos meses en cada corrida |
 
 **¿Quién participó y cómo?** Un extractor automático que respeta `robots.txt` (RFC 9309), se identifica con un
 User-Agent propio y registra cada intento en `data/bronze/_bitacora_captura.csv` (URL, HTTP, bytes, SHA-256, fecha).
 
-**¿Cuándo?** La serie de ocupación cubre 2016–2024. Las capturas automáticas empezaron el 10/11/2026.
+**¿Cuándo?** La base histórica cubre 2016–2024 y el Monitoreo Hotelero de enero 2025 al último mes publicado
+(septiembre 2026 al 02/12/2026). Ficha técnica por fuente: [`docs/E4/ficha-tecnica-fuentes.md`](../E4/ficha-tecnica-fuentes.md). Las capturas automáticas empezaron el 10/11/2026.
 
 **¿Hubo revisión ética?** El proyecto tiene una declaración de ética y legalidad
 ([`docs/etica-datos.md`](../etica-datos.md)): términos de uso, robots.txt, licencias, privacidad y 10 sesgos con su

@@ -126,3 +126,21 @@ memoria que utiliza.
 1. Pronóstico de la ocupación de Manzanillo con el dataset publicado (SARIMA/SARIMAX).
 2. Archivar la versión `e3` del dataset en Zenodo para obtener un DOI.
 3. Agregar una variable de Semana Santa y puentes para reducir los atípicos sin explicación.
+
+## 9. Evidencia en commits
+
+Versión base del benchmark («antes»): [`d8ba5e4`](https://github.com/Chonitoo/observatorio-turismo/commit/d8ba5e4). Entrega congelada en el tag
+[`e3`](https://github.com/Chonitoo/observatorio-turismo/tree/e3).
+
+| Commit | Qué contiene |
+|---|---|
+| [`1599b96`](https://github.com/Chonitoo/observatorio-turismo/commit/1599b96) | Optimización del pipeline (tiempo, memoria y errores) y benchmark A/B |
+| [`cd68304`](https://github.com/Chonitoo/observatorio-turismo/commit/cd68304) | Escritura atómica con reintentos ante archivos bloqueados |
+| [`5227bb2`](https://github.com/Chonitoo/observatorio-turismo/commit/5227bb2) | CSV con comillas mínimas y desglose por etapa |
+| [`230bea0`](https://github.com/Chonitoo/observatorio-turismo/commit/230bea0) | Benchmark con mediana de corridas instrumentadas (versión «después») |
+| [`a66aa40`](https://github.com/Chonitoo/observatorio-turismo/commit/a66aa40) | Resultados del benchmark A/B (7 corridas intercaladas) |
+| [`df324e2`](https://github.com/Chonitoo/observatorio-turismo/commit/df324e2) | Dataset curado publicado (CC BY 4.0), datasheet y ficha de entrega |
+| [`9aefe55`](https://github.com/Chonitoo/observatorio-turismo/commit/9aefe55) | Corrección: `pyarrow` y `psutil` declarados (falla de la corrida #6) |
+| [`cdd06c1`](https://github.com/Chonitoo/observatorio-turismo/commit/cdd06c1) | Corrección: DENUE 11/2026 con encabezados en mayúsculas (falla de la corrida #7) |
+| [`34b5839`](https://github.com/Chonitoo/observatorio-turismo/commit/34b5839) | Dataset determinista: saltos de línea LF y fecha = ingesta más reciente |
+| [`aaccb47`](https://github.com/Chonitoo/observatorio-turismo/commit/aaccb47) | Indicador Q1 real en la relatoría |

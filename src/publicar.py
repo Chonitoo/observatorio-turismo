@@ -23,7 +23,7 @@ from src.pipeline import geo, integracion
 from src.pipeline.io_rapido import escribir_csv
 
 NOMBRE = "observatorio-hotelero-colima"
-VERSION = "1.0.0"
+VERSION = "1.1.0"
 DESTINO = C.RAIZ / "dataset"
 REPO = "https://github.com/Chonitoo/observatorio-turismo"
 AUTOR = "Maximiliano Encarnación Velázquez Rodríguez"
@@ -129,12 +129,37 @@ DICCIONARIO = {
     ],
 }
 
+DICCIONARIO["ocupacion_serie_reciente"] = [
+    ("id_registro", "string", "", "Identificador: 'serie|<destino>|<AAAA-MM>' (rastreable en linaje_oro.csv)."),
+    ("destino", "string", "", "Centro turístico DataTur."),
+    ("periodo", "string", "AAAA-MM", "Mes de referencia."),
+    ("anio", "integer", "año", "Año calendario."),
+    ("mes", "integer", "1-12", "Mes calendario."),
+    ("ocupacion_pct", "number", "%", "Ocupación hotelera del mes. Vacío si SECTUR no reportó el destino ese mes."),
+    ("cuartos_disponibles", "number", "cuartos-noche", "Cuartos disponibles en el mes."),
+    ("cuartos_ocupados", "number", "cuartos-noche", "Cuartos ocupados en el mes."),
+    ("fuente", "string", "", "Base70centros (datos abiertos, 2016-2024) o Monitoreo Hotelero mensual (2025 en adelante, preliminar)."),
+]
+DICCIONARIO["pronostico_destino_mes"] = [
+    ("destino", "string", "", "Centro turístico DataTur."),
+    ("periodo", "string", "AAAA-MM", "Mes pronosticado."),
+    ("pronostico_pct", "number", "%", "Ocupación pronosticada."),
+    ("li80", "number", "%", "Límite inferior del rango probable (80 %)."),
+    ("ls80", "number", "%", "Límite superior del rango probable (80 %)."),
+    ("li95", "number", "%", "Límite inferior del rango posible (95 %)."),
+    ("ls95", "number", "%", "Límite superior del rango posible (95 %)."),
+    ("metodo", "string", "", "Método publicado (SARIMAX, ingenuo estacional o ensamble), elegido por menor error de validación."),
+    ("ultimo_dato", "string", "AAAA-MM", "Último mes con dato oficial usado para entrenar."),
+]
+
 DESCRIPCION_TABLA = {
     "ocupacion_destino_mes": "Ocupación hotelera mensual por destino turístico (64 destinos, 2016-2024), integrada con tipo de cambio e inflación.",
     "ocupacion_categoria_mes": "Ocupación hotelera mensual por destino y categoría (1★-5★), para análisis de factores.",
     "hospedaje_establecimientos": "Establecimientos de hospedaje de Colima (DENUE 2026) con ubicación, tipo y tamaño. Sin datos de contacto.",
     "hospedaje_municipios": "Oferta de hospedaje por municipio de Colima con densidades por población y superficie.",
     "indicadores_macro_mes": "Tipo de cambio FIX e inflación anual (INPC) mensuales.",
+    "ocupacion_serie_reciente": "Serie continua de ocupación por destino: Base70centros 2016-2024 + Monitoreo Hotelero 2025 al último mes publicado (preliminar).",
+    "pronostico_destino_mes": "Pronóstico de ocupación a 12 meses por destino con rangos de 80 % y 95 % y método publicado.",
 }
 
 PROHIBIDAS = set(geo.COLS_DESCARTADAS_PRIVACIDAD)
@@ -169,8 +194,12 @@ def construir_tablas() -> dict[str, pd.DataFrame]:
     inpc = pd.read_csv(C.PLATA / "banxico_inpc.csv", parse_dates=["fecha"])
     macro = integracion.tipo_cambio_mensual(tc).merge(integracion.inflacion_mensual(inpc), on="periodo", how="outer")
 
+    serie = pd.read_csv(C.ORO / "serie_ocupacion_destino.csv").rename(columns={"id_oro": "id_registro",
+                                                                              "centro": "destino"})
+    pron = pd.read_csv(C.ORO / "pronostico_destino_mes.csv").rename(columns={"centro": "destino"})
     tablas = {"ocupacion_destino_mes": destino, "ocupacion_categoria_mes": hc, "hospedaje_establecimientos": est,
-              "hospedaje_municipios": mun, "indicadores_macro_mes": macro}
+              "hospedaje_municipios": mun, "indicadores_macro_mes": macro, "ocupacion_serie_reciente": serie,
+              "pronostico_destino_mes": pron}
     return {t: df[[c for c, *_ in DICCIONARIO[t]]].copy() for t, df in tablas.items()}
 
 
@@ -192,6 +221,14 @@ def validar(tablas: dict[str, pd.DataFrame]) -> dict:
         "hospedaje_municipios": pa.DataFrameSchema({
             "clave_municipio": pa.Column(str, unique=True), "pct_oferta_estatal": pa.Column(float, pct)}),
         "indicadores_macro_mes": pa.DataFrameSchema({"periodo": pa.Column(str, unique=True)}),
+        "ocupacion_serie_reciente": pa.DataFrameSchema({
+            "id_registro": pa.Column(str, unique=True), "ocupacion_pct": pa.Column(float, pct, nullable=True),
+            "periodo": pa.Column(str, pa.Check.str_matches(r"^\d{4}-\d{2}$"))}),
+        "pronostico_destino_mes": pa.DataFrameSchema({
+            "pronostico_pct": pa.Column(float, pct), "li80": pa.Column(float, pct), "ls80": pa.Column(float, pct)},
+            checks=[pa.Check(lambda d: (d.li95 <= d.li80) & (d.li80 <= d.pronostico_pct)
+                             & (d.pronostico_pct <= d.ls80) & (d.ls80 <= d.ls95), error="bandas ordenadas")],
+            unique=["destino", "periodo"]),
     }
     for t, df in tablas.items():
         esquemas[t].validate(df, lazy=True)
@@ -230,12 +267,15 @@ def publicar() -> dict:
     from src.pipeline import bronce
     ahora = datetime.strptime(max(bronce.captura_vigente(f)["fecha_utc"] for f in
                                   ["datatur", "banxico_tipo_cambio_fix", "banxico_inpc", "inegi_denue_colima",
-                                   "inegi_mg_municipios"]), "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
+                                   "inegi_mg_municipios"]
+                                  + sorted(f.name for f in C.BRONCE.glob("datatur_monitoreo_*") if f.is_dir())),
+                              "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
     paquete = {
         "profile": "tabular-data-package",
         "name": NOMBRE, "version": VERSION,
         "title": "Observatorio de Ocupación Hotelera de Colima — dataset curado",
-        "description": ("Ocupación hotelera mensual de 64 destinos turísticos de México (2016-2024) con énfasis en "
+        "description": ("Ocupación hotelera mensual de 64 destinos turísticos de México (2016 al último mes publicado "
+                        "por SECTUR) y su pronóstico a 12 meses, con énfasis en "
                         "Colima (Manzanillo y Colima capital), integrada con tipo de cambio e inflación, y oferta de "
                         "hospedaje georreferenciada de Colima. Datos limpios, validados y trazables."),
         "homepage": REPO,
@@ -247,6 +287,8 @@ def publicar() -> dict:
         "sources": [
             {"title": "SECTUR, DataTur: Ocupación hotelera en los 70 destinos principales (CC-BY 4.0)",
              "path": "https://www.datos.gob.mx/dataset/ocupacion_hotelera_70_destinos_principales_monitoreados_datatur"},
+            {"title": "SECTUR, DataTur: Monitoreo Hotelero mensual (archivos públicos *_Publico.zip, cifras preliminares)",
+             "path": "https://datatur.sectur.gob.mx/SitePages/hoteleria.aspx"},
             {"title": "Banco de México, Sistema de Información Económica: SF43718 (FIX) y SP1 (INPC)",
              "path": "https://www.banxico.org.mx/SieAPIRest/service/v1/"},
             {"title": f"INEGI, Directorio Estadístico Nacional de Unidades Económicas (DENUE) {edicion}",
@@ -265,8 +307,8 @@ def publicar() -> dict:
             "rows": filas[t],
             "schema": {"fields": [{"name": c, "type": _tipo_frictionless(ty), "description": d,
                                    **({"unit": u} if u else {})} for c, ty, u, d in DICCIONARIO[t]],
-                       **({"primaryKey": ["id_registro"]} if "id_registro" in df.columns
-                          else {"primaryKey": ["periodo"]})},
+                       "primaryKey": (["id_registro"] if "id_registro" in df.columns else
+                                      ["destino", "periodo"] if "destino" in df.columns else ["periodo"])},
         })
     (tmp / "datapackage.json").write_text(json.dumps(paquete, ensure_ascii=False, indent=2), encoding="utf-8", newline="\n")
 
@@ -284,6 +326,8 @@ des el crédito correspondiente:
 ## Atribución de las fuentes originales
 
 - **SECTUR, DataTur**: *Ocupación hotelera en los 70 destinos principales monitoreados*, datos.gob.mx, CC BY 4.0.
+- **SECTUR, DataTur**: *Monitoreo Hotelero* mensual (datatur.sectur.gob.mx), información pública gubernamental;
+  cifras preliminares sujetas a revisión. Se publica sólo el agregado por destino, con atribución.
 - **Banco de México**: Sistema de Información Económica (SIE), series SF43718 y SP1.
 - **Fuente: INEGI**, Directorio Estadístico Nacional de Unidades Económicas (DENUE) {edicion}, y Marco
   Geoestadístico dic-2025 / Censo de Población y Vivienda 2020 (Términos de Libre Uso de la Información del INEGI).

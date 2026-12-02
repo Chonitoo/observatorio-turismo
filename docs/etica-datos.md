@@ -28,6 +28,7 @@ Versión E2 · noviembre 2026 · Aplica a todas las fuentes, capas y productos d
 | 2 | **Banco de México – API SIE**: FIX (`SF43718`) e INPC (`SP1`) | `banxico.org.mx/SieAPIRest/service/v1/series/...` | API REST con token personal | Salvedad de uso del API SIE; información pública con cita | No (indicadores nacionales) | 2 consultas por corrida (límite: 10,000 al día) |
 | 3 | **INEGI – DENUE** Colima (descarga masiva) | `inegi.org.mx/contenidos/masiva/denue/denue_06_csv.zip` | descarga pública | **Términos de Libre Uso de la Información del INEGI** | **Sí, potencialmente** (nombre, razón social, teléfono, correo, domicilio) → **se descartan** | 1 petición por corrida (~3.8 MB); se deduplica por SHA-256 |
 | 4 | **INEGI – Marco Geoestadístico**, municipios de Colima | `gaia.inegi.org.mx/wscatgeo/v2/geo/mgem/06` | servicio web público (GeoJSON) | **Términos de Libre Uso de la Información del INEGI** | No (polígonos y población total del Censo 2020) | 1 petición por corrida (~0.5 MB) |
+| 6 | **SECTUR – DataTur, Monitoreo Hotelero** mensual (E4) | `datatur.sectur.gob.mx/Documentoscompartidos/monitoreo/AAAA-MES_MM_Publico.zip` (meses listados en `SitePages/hoteleria.aspx`) | descarga pública | Información pública gubernamental, sin licencia explícita en el archivo; se publica sólo el agregado por destino, citando a SECTUR | No (agregados por destino) | 1 petición por mes nuevo + revisión de los 3 últimos meses (~0.57 MB c/u), con pausa entre peticiones |
 | 5 | **Entrevista de campo** (E0) | llamada telefónica, 10/11/2026 | consentimiento verbal informado | uso académico | Sólo iniciales y puesto, con consentimiento | — |
 
 ### Fuente evaluada y descartada
@@ -48,6 +49,7 @@ en la columna `robots` de `data/bronze/_bitacora_captura.csv`.
 | `www.banxico.org.mx` | `Disallow: /dyn/`, `/ALEPH` | `/SieAPIRest/service/v1/` | Permitido; es el canal oficial para consultas automatizadas |
 | `www.inegi.org.mx` | `Allow: /app`, `/contenidos/...`; `Disallow: /auth/register/` y diccionarios con parámetros | `/contenidos/masiva/denue/` | Permitido |
 | `gaia.inegi.org.mx` | No publica robots.txt (**HTTP 404**) | `/wscatgeo/v2/geo/mgem/06` | Permitido (RFC 9309: 4xx = sin restricciones) |
+| `datatur.sectur.gob.mx` | No publica robots.txt (**HTTP 404**, registrado en la bitácora en cada descarga) | `/Documentoscompartidos/monitoreo/`, `/SitePages/hoteleria.aspx` | Permitido (RFC 9309: 4xx = sin restricciones) |
 | `overpass-api.de` | `Disallow: /api/` | — | **Prohibido → fuente descartada** |
 
 ## 4. Términos de uso, licencias y atribución
@@ -55,6 +57,7 @@ en la columna `robots` de `data/bronze/_bitacora_captura.csv`.
 | Fuente | Qué permite | Obligaciones que cumple el observatorio |
 |---|---|---|
 | DataTur (CC-BY 4.0) | Copiar, redistribuir, transformar, incluso con fines comerciales | Citar a SECTUR como fuente; indicar que los datos fueron transformados |
+| DataTur Monitoreo Hotelero | Consultar y reutilizar información pública del portal | Citar a SECTUR-DataTur; advertir que las cifras son **preliminares**; no redistribuir el archivo crudo, sólo agregados por destino |
 | Banxico SIE | Consultar y reutilizar las series públicas mediante el API con token | Token personal guardado como *secret* cifrado de GitHub (`BANXICO_TOKEN`), nunca en el código ni en la bitácora; respetar los límites (200 consultas cada 5 min); citar a Banco de México |
 | INEGI (DENUE y Marco Geoestadístico) | Copiar, distribuir, publicar, adaptar, extraer y explotar comercialmente | (a) Citar "Fuente: INEGI, *producto*" y su fecha de actualización; (b) **avisar de las transformaciones** realizadas; (c) **no sugerir** que el análisis lo hizo o lo avala el INEGI |
 
@@ -72,7 +75,7 @@ oficial del INEGI ni implica su aval. El mismo aviso aparece en los mapas.
 
 ## 5. Privacidad y protección de datos personales
 
-- **Agregados, no personas.** DataTur, Banxico y el Marco Geoestadístico no contienen datos personales.
+- **Agregados, no personas.** DataTur (base histórica y Monitoreo Hotelero), Banxico y el Marco Geoestadístico no contienen datos personales.
 - **Minimización en DENUE.** DENUE publica datos de contacto de los negocios. En establecimientos pequeños (pensiones,
   casas de huéspedes, departamentos), el nombre o la razón social pueden ser el **nombre de una persona física**. El
   análisis no los necesita, así que `src/pipeline/geo.py` descarta al leer Bronce estas 15 columnas:

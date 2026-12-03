@@ -344,10 +344,17 @@ with tabs[0]:
     titulo("Perspectiva trimestral", "¿Qué trimestres serán fuertes y cuáles débiles?",
            "Comparado contra el mismo trimestre del año anterior.")
     tri = inf["trimestral"]
-    tabla_html(tri, {"Lectura": {"Fuerte": VERDE, "Débil": CORAL, "Normal": TEXTO2}})
+    tabla_html(tri, {"Frente al resto del año": {"Fuerte": VERDE, "Débil": CORAL, "Normal": TEXTO2}})
+    st.caption("«Frente al resto del año» compara cada trimestre con los otros tres del pronóstico (tercio más alto = "
+               "Fuerte, tercio más bajo = Débil). «vs. año anterior» lo compara con el mismo trimestre del año pasado: "
+               "un trimestre puede crecer contra el año anterior y aun así ser el más flojo del año.")
 
 # ============================================================================= PLAN DE ACCIÓN
 with tabs[1]:
+    titulo("Próximas fechas importantes", "Festivos, puentes y vacaciones que vienen",
+           "Fechas de alta demanda en México con los días que faltan y cuándo empezar a prepararse (6 semanas antes).")
+    tabla_html(inf["proximas_fechas"], anchos={"Fecha": "22%", "Evento": "20%", "Faltan": "10%"})
+    st.write("")
     titulo("Medidas recomendadas", f"Qué hacer, cuándo y por qué en {destino}",
            "Cada medida se deriva del pronóstico y de los datos del destino; la columna «Dato que la respalda» "
            "explica la razón.")
@@ -364,7 +371,15 @@ with tabs[1]:
     titulo("Plan mensual", "Calendario de los próximos 12 meses",
            "La temporada es relativa al destino: sus 4 meses más fuertes (alta), los intermedios y los 4 más "
            "débiles (baja).")
-    tabla_html(inf["plan"], {"Temporada": COLOR_TEMP}, {"Acción principal": "32%"})
+    st.markdown("<div class='decision'><b>Cómo se asigna la temporada.</b> Se ordenan los 12 meses pronosticados de "
+                "mayor a menor ocupación: los 4 primeros son <b>Alta</b>, los 4 últimos <b>Baja</b> y los demás "
+                "<b>Media</b>. Es una comparación dentro del propio año del destino, no contra otros destinos. Como "
+                "SECTUR publica datos por mes completo, el promedio esconde picos de una o dos semanas (Navidad, "
+                "Semana Santa, puentes): por eso la columna <b>Fechas pico del mes</b> los marca, y la acción pide "
+                "tarifa alta en esas fechas aunque el mes sea Media o Baja.</div>", unsafe_allow_html=True)
+    st.write("")
+    tabla_html(inf["plan"], {"Temporada": COLOR_TEMP}, {"Acción principal": "24%", "Por qué": "15%",
+                                                        "Fechas pico del mes": "15%"})
     cT, cR = st.columns([1.2, 1], gap="medium")
     with cT:
         titulo("Temporadas", "Ocupación esperada por mes", "Barras: pronóstico · línea fina: rango probable.")

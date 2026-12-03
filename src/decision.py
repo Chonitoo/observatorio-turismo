@@ -33,6 +33,97 @@ def _anticipar(per: str, semanas: int, hoy: pd.Timestamp | None = None) -> str:
     return f"{fecha.day} de {MESES_L[fecha.month - 1]} {fecha.year}"
 
 
+def _pascua(anio: int) -> pd.Timestamp:
+    """Domingo de Pascua (algoritmo gregoriano anónimo)."""
+    a, b, c = anio % 19, anio // 100, anio % 100
+    d, e = b // 4, b % 4
+    f = (b + 8) // 25
+    g = (b - f + 1) // 3
+    h = (19 * a + b - d - g + 15) % 30
+    i, k = c // 4, c % 4
+    l_ = (32 + 2 * e + 2 * i - h - k) % 7
+    m = (a + 11 * h + 22 * l_) // 451
+    mes = (h + l_ - 7 * m + 114) // 31
+    dia = (h + l_ - 7 * m + 114) % 31 + 1
+    return pd.Timestamp(anio, mes, dia)
+
+
+def _lunes(anio: int, mes: int, n: int) -> int:
+    """Día del n-ésimo lunes del mes (puentes oficiales de la Ley Federal del Trabajo)."""
+    primero = pd.Timestamp(anio, mes, 1)
+    return 1 + (7 - primero.weekday()) % 7 + 7 * (n - 1)
+
+
+def fechas_pico(per: str) -> list[str]:
+    """Fechas de alta demanda dentro de un mes. Los datos de SECTUR son mensuales, así que el promedio del mes
+    diluye picos de una o dos semanas (Navidad, Semana Santa, puentes); este calendario los hace visibles."""
+    anio, mes = map(int, per.split("-"))
+    ab = MESES_L[mes - 1][:3]
+    out = []
+    if mes == 12:
+        out.append("Navidad y Año Nuevo (20–31 dic)")
+    if mes == 1:
+        out.append("Año Nuevo y Reyes (1–6 ene)")
+    pas = _pascua(anio)
+    ini, fin = pas - pd.Timedelta(days=7), pas + pd.Timedelta(days=7)
+    dias = [d for d in pd.date_range(ini, fin) if d.month == mes]
+    if dias:
+        out.append(f"Semana Santa y Pascua ({dias[0].day}–{dias[-1].day} {ab})")
+    if mes == 7:
+        out.append("Vacaciones de verano (desde mediados de julio)")
+    if mes == 8:
+        out.append("Vacaciones de verano (hasta fines de agosto)")
+    puentes = {2: ("Puente de la Constitución", 1), 3: ("Puente del natalicio de Juárez", 3),
+               11: ("Puente de la Revolución", 3)}
+    if mes in puentes:
+        nombre, n = puentes[mes]
+        lun = pd.Timestamp(anio, mes, _lunes(anio, mes, n))
+        sab = lun - pd.Timedelta(days=2)
+        inicio = f"{sab.day} {MESES_L[sab.month - 1][:3]}" if sab.month != mes else f"{sab.day}"
+        out.append(f"{nombre} ({inicio}–{lun.day} {ab})")
+    if mes == 9:
+        out.append("Fiestas patrias (15–16 sep)")
+    return out
+
+
+PICOS_FUERTES = ("Navidad", "Año Nuevo", "Semana Santa", "verano")
+
+
+def _publicar(per: str, semanas: int) -> str:
+    f = _anticipar(per, semanas)
+    return "Publicar tarifas de inmediato." if f == "Inmediato" else f"Publicar tarifas a más tardar el {f}."
+
+
+def proximas_fechas(hoy: pd.Timestamp | None = None, n: int = 6) -> pd.DataFrame:
+    """Próximas fechas de alta demanda (festivos, puentes y vacaciones) con días restantes y qué preparar."""
+    hoy = (hoy or pd.Timestamp.today()).normalize()
+    fuerte = "Tarifa alta, estancia mínima y personal eventual completo"
+    puente = "Promoción de fin de semana largo (Guadalajara y el Bajío); tarifa base"
+    ev = []
+    for a in (hoy.year, hoy.year + 1):
+        pas = _pascua(a)
+        ev += [(pd.Timestamp(a, 12, 20), pd.Timestamp(a + 1, 1, 6), "Navidad, Año Nuevo y Reyes", fuerte),
+               (pas - pd.Timedelta(days=7), pas + pd.Timedelta(days=7), "Semana Santa y Pascua", fuerte),
+               (pd.Timestamp(a, 7, 15), pd.Timestamp(a, 8, 25), "Vacaciones de verano", fuerte),
+               (pd.Timestamp(a, 9, 15), pd.Timestamp(a, 9, 16), "Fiestas patrias", puente),
+               (pd.Timestamp(a, 11, 1), pd.Timestamp(a, 11, 2), "Día de Muertos", puente),
+               (pd.Timestamp(a, 5, 1), pd.Timestamp(a, 5, 1), "Día del Trabajo", puente)]
+        for mes, k, nombre in ((2, 1, "Puente de la Constitución"), (3, 3, "Puente del natalicio de Juárez"),
+                               (11, 3, "Puente de la Revolución")):
+            lun = pd.Timestamp(a, mes, _lunes(a, mes, k))
+            ev.append((lun - pd.Timedelta(days=2), lun, nombre, puente))
+    fmt = lambda d: f"{d.day} {MESES_L[d.month - 1][:3]} {d.year}"  # noqa: E731
+    filas = []
+    for ini, fin, nombre, accion in sorted(ev):
+        if fin < hoy:
+            continue
+        prep = ini - pd.Timedelta(weeks=6)
+        filas.append({"Fecha": f"{fmt(ini)} – {fmt(fin)}" if fin != ini else fmt(ini), "Evento": nombre,
+                      "Faltan": "En curso" if ini <= hoy else f"{(ini - hoy).days} días",
+                      "Qué preparar": accion, "Preparar desde": "Ya" if prep <= hoy else fmt(prep)})
+    return pd.DataFrame(filas[:n])
+
+
 def tabla_md(df: pd.DataFrame) -> str:
     cols = [str(c) for c in df.columns]
     filas = ["| " + " | ".join(cols) + " |", "|" + "---|" * len(cols)]
@@ -113,14 +204,14 @@ def informe(destino: str, serie: pd.DataFrame, pron: pd.DataFrame, destino_mes: 
         trimestral.append({"Trimestre": f"{TRIM[t]} {anio}", "Ocupación esperada": f"{g.pronostico_pct.mean():.1f}%",
                            "Rango probable": f"{g.li80.mean():.0f}–{g.ls80.mean():.0f}%",
                            "vs. año anterior": f"{vs:+.1f} pts" if not np.isnan(vs) else "s/d",
-                           "Lectura": lectura})
+                           "Frente al resto del año": lectura})
 
     # ---------------- 3. medidas por área (regla → medida → dato que la respalda)
     meses = lambda d: ", ".join(_mes_txt(x) for x in d.periodo)  # noqa: E731
     medidas = [
         {"area": "Tarifas (revenue)", "prioridad": "Alta",
          "medida": f"Subir tarifa base 8–15% y exigir estancia mínima de 2 noches en {meses(altos)}.",
-         "cuando": f"Publicar tarifas a más tardar el {_anticipar(altos.periodo.iloc[0], 10)}.",
+         "cuando": _publicar(altos.periodo.iloc[0], 10),
          "dato": f"Son los 4 meses de mayor ocupación esperada (≥{altos.pronostico_pct.min():.0f}%)."},
         {"area": "Tarifas (revenue)", "prioridad": "Alta",
          "medida": f"Paquetes y tarifas promocionales (3×2 noches, tarifa entre semana) en {meses(bajos)}.",
@@ -154,6 +245,17 @@ def informe(destino: str, serie: pd.DataFrame, pron: pd.DataFrame, destino_mes: 
                                   "actividades locales.",
                         "cuando": "Permanente; reforzar en temporada baja.",
                         "dato": f"Estadía promedio de {est:.1f} noches: turismo de fin de semana."})
+    # picos de una o dos semanas dentro de meses que no son temporada alta (el promedio mensual los esconde)
+    picos_ocultos = [(x, f) for x, t, tr in zip(p.periodo, p.temporada, p.transcurrido) if not tr and t != "Alta"
+                     for f in fechas_pico(x) if any(k in f for k in PICOS_FUERTES)]
+    if picos_ocultos:
+        medidas.append({"area": "Tarifas (revenue)", "prioridad": "Alta",
+                        "medida": "Tarifa de temporada alta y estancia mínima en las fechas pico aunque el promedio del "
+                                  "mes no sea alto: " + "; ".join(f for _, f in picos_ocultos) + ".",
+                        "cuando": _publicar(picos_ocultos[0][0], 8),
+                        "dato": "Los datos de SECTUR son mensuales: el promedio del mes diluye picos de una o dos semanas. "
+                                "La entrevista de campo ubicó la segunda quincena de diciembre y Semana Santa entre los "
+                                "techos de ocupación."})
     medidas.append({"area": "Comercial y mercados", "prioridad": "Media",
                     "medida": "Campañas dirigidas a Guadalajara y el Bajío (mercado carretero) para puentes y fines de "
                               "semana largos de temporada baja.",
@@ -164,14 +266,28 @@ def informe(destino: str, serie: pd.DataFrame, pron: pd.DataFrame, destino_mes: 
     accion = {"Alta": "Tarifa alta, estancia mínima, personal eventual completo",
               "Media": "Tarifa base, promociones de fin de semana largo",
               "Baja": "Paquetes y descuentos, mantenimiento, vacaciones del personal"}
+    lugar = (13 - p.pronostico_pct.rank(method="first")).astype(int)
+    porque = {"Alta": "entre los 4 meses de mayor ocupación esperada",
+              "Media": "ocupación intermedia del año",
+              "Baja": "entre los 4 meses de menor ocupación esperada"}
+
+    def _accion(per, temp, transcurrido):
+        if transcurrido:
+            return "Ya transcurrido · dato oficial pendiente"
+        fuertes = [f for f in fechas_pico(per) if any(k in f for k in PICOS_FUERTES)]
+        if fuertes and temp != "Alta":
+            return f"Tarifa alta en {', '.join(fuertes)}; el resto del mes: {accion[temp].lower()}"
+        return accion[temp]
+
     plan = pd.DataFrame({
         "Mes": [_mes_txt(x).capitalize() for x in p.periodo],
         "Ocupación esperada": [f"{v:.0f}%" for v in p.pronostico_pct],
         "Rango probable": [f"{a_:.0f}–{b_:.0f}%" for a_, b_ in zip(p.li80, p.ls80)],
         "vs. año anterior": [f"{v:+.1f}" if not np.isnan(v) else "s/d" for v in p.vs_anio_anterior],
         "Temporada": p.temporada,
-        "Acción principal": ["Ya transcurrido · dato oficial pendiente" if t else accion[x]
-                             for t, x in zip(p.transcurrido, p.temporada)],
+        "Por qué": [f"Lugar {n} de 12: {porque[t]}" for n, t in zip(lugar, p.temporada)],
+        "Fechas pico del mes": ["; ".join(fechas_pico(x)) or "—" for x in p.periodo],
+        "Acción principal": [_accion(x, t, tr) for x, t, tr in zip(p.periodo, p.temporada, p.transcurrido)],
         "Decidir antes del": ["—" if t else _anticipar(x, 6) for t, x in zip(p.transcurrido, p.periodo)],
     })
 
@@ -211,7 +327,8 @@ def informe(destino: str, serie: pd.DataFrame, pron: pd.DataFrame, destino_mes: 
             "ocupacion_ultimos_12": oc_u12, "ocupacion_previos_12": oc_p12, "ocupacion_proximos_12": oc_f12,
             "meses_con_dato_u12": int(len(u12)), "ultimo_periodo": ultimo, "pico": pico.periodo, "valle": valle.periodo,
             "trimestral": pd.DataFrame(trimestral), "medidas": pd.DataFrame(medidas), "plan": plan,
-            "riesgos": riesgos, "kpis": pd.DataFrame(kpis), "escenarios": escenarios, "pronostico": p}
+            "riesgos": riesgos, "kpis": pd.DataFrame(kpis), "escenarios": escenarios, "pronostico": p,
+            "proximas_fechas": proximas_fechas()}
 
 
 def a_markdown(destino: str, inf: dict) -> str:
@@ -221,6 +338,7 @@ def a_markdown(destino: str, inf: dict) -> str:
     m += [f"- {c}" for c in inf["conclusion"]] + ["", f"**Decisión recomendada:** {inf['decision']}", ""]
     m += ["## Perspectiva trimestral", "", tabla_md(inf["trimestral"]), ""]
     m += ["## Medidas recomendadas", "", tabla_md(inf["medidas"].rename(columns=str.capitalize)), ""]
+    m += ["## Próximas fechas importantes", "", tabla_md(inf["proximas_fechas"]), ""]
     m += ["## Plan de acción mensual", "", tabla_md(inf["plan"]), ""]
     m += ["## Riesgos", ""] + [f"- {r}" for r in inf["riesgos"]] + [""]
     m += ["## Indicadores a vigilar", "", tabla_md(inf["kpis"]), ""]

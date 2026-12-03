@@ -353,7 +353,7 @@ with tabs[0]:
 with tabs[1]:
     titulo("Próximas fechas importantes", "Festivos, puentes y vacaciones que vienen",
            "Fechas de alta demanda en México con los días que faltan y cuándo empezar a prepararse (6 semanas antes).")
-    tabla_html(inf["proximas_fechas"], anchos={"Fecha": "22%", "Evento": "20%", "Faltan": "10%"})
+    tabla_html(decision.proximas_fechas(), anchos={"Fecha": "22%", "Evento": "20%", "Faltan": "10%"})
     st.write("")
     titulo("Medidas recomendadas", f"Qué hacer, cuándo y por qué en {destino}",
            "Cada medida se deriva del pronóstico y de los datos del destino; la columna «Dato que la respalda» "

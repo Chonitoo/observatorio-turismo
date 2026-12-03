@@ -21,7 +21,8 @@ Responsable de todas las actividades: el autor. Las horas salen de `calidad/tiem
 | E1 · Datos de confianza | 11/11 – 14/11 | Pipeline Bronce → Plata → Oro; puerta de calidad con Pandera y cuarentena con motivo; diagnóstico de faltantes (MCAR rechazado) e imputación sólo de huecos cortos; atípicos por consenso IQR / Z robusto; normalización, discretización, reducción e integración con Banxico | 2.8 |
 | E2 · Fuente especializada | 15/11 – 23/11 | DENUE y Marco Geoestadístico del INEGI con GeoPandas; exclusión de 15 columnas personales; linaje Oro → Bronce; declaración de ética | 2.3 |
 | E3 · Optimización y dataset | 24/11 – 30/11 | Benchmark A/B (−32.5 % de tiempo, −30 % de memoria, errores en Oro de 2 a 0); dataset CC BY 4.0 con datasheet; primer tablero | 3.5 |
-| E4 · Cierre | 01/12 – 04/12 | Serie 2025-2026 (Monitoreo Hotelero) validada contra 2024; pronóstico de los próximos 12 meses; tablero ejecutivo con plan de acción; laboratorio estadístico (4 modelos de series, experimento factorial, PCA y MANOVA); sistema de calidad (fiabilidad, seguridad, cobertura 66 %, ISO 25010/25012); Demo Day, reporte técnico y reporte de inteligencia | ver registro de tiempo |
+| E4 · Cierre | 01/12 – 04/12 | Serie 2025-2026 (Monitoreo Hotelero) validada contra 2024; pronóstico de los próximos 12 meses; tablero ejecutivo con plan de acción; laboratorio estadístico (4 modelos de series, experimento factorial, PCA y MANOVA); sistema de calidad (fiabilidad, seguridad, cobertura 66 %, ISO 25010/25012); Demo Day, reporte técnico y reporte de inteligencia | 2.5 |
+| **Total** | | | **12.8** |
 
 ## 3. Qué decidimos y por qué
 

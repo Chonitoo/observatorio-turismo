@@ -27,3 +27,4 @@ fecha,inicio,fin,interrupcion_min,delta_min,fase,entrega,actividad,comentarios
 2026-11-27,11:50,12:15,0,25,TEST,E3,Medición A/B intercalada y pruebas nuevas,"31 pruebas"
 2026-11-27,12:15,12:45,0,30,CODE,E3,Publicación del dataset y datapackage,"Validado con Frictionless"
 2026-11-27,12:45,13:30,0,45,DOC,E3,Datasheet ENTREGA y relatoría,
+2026-12-03,,,0,150,CODE,E4,"Cierre E4: serie 2025-2026, tablero ejecutivo, laboratorio estadístico, calidad, Demo Day y reportes","Total declarado por el autor (2.5 h); sin desglose por fase"

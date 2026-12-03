@@ -100,7 +100,7 @@ procesos de 9001 se refleja en el ciclo captura → validación → publicación
 
 **Retrospectiva PSP.** 25 defectos registrados del 10 al 27 de noviembre, 172 minutos de corrección. El 52 % se
 inyectó al codificar y el 28 % en el diseño; el 64 % se detectó en pruebas y el 28 % en revisión, ninguno llegó al
-cliente. El tiempo se concentró en código (265 de 615 min) y documentación (155 min). La lección principal: los
+cliente. El tiempo se concentró en código (265 de 615 min de E0 a E3; E4 suma 150 min más, para un total de 765) y documentación (155 min). La lección principal: los
 defectos más caros vinieron de interfaces con fuentes externas (bloqueos, formatos y esquemas cambiantes), lo que
 justificó las verificaciones de esquema y las pruebas de integración.
 

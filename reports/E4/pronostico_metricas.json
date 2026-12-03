@@ -1,5 +1,5 @@
 {
-  "fecha_utc": "2026-12-03T14:21:26Z",
+  "fecha_utc": "2026-12-03T14:32:27Z",
   "destinos": 64,
   "horizonte_meses": 12,
   "metodo_elegido_por_destinos": {
@@ -26,7 +26,7 @@
       },
       "holt_winters": {
         "mae": 7.21,
-        "mape": 14.59
+        "mape": 14.58
       },
       "elegido": "ingenuo",
       "metodo_publicado": "Ingenuo estacional (mismo mes del año anterior)",

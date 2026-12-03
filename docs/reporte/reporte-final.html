@@ -41,7 +41,7 @@ Análisis de Ciencia de Datos · Tecnológico, 7.º semestre<br>
 Repositorio: https://github.com/Chonitoo/observatorio-turismo<br>
 Datos hasta septiembre 2026 · generado el 02/12/2026</div>
 </div>
-<div class="indice"><h2>Contenido</h2><ol><li>Resumen ejecutivo</li><li>Contexto, cliente y pregunta de negocio</li><li>Arquitectura</li><li>Fuentes, ética y privacidad</li><li>Pipeline de datos: calidad, faltantes, atípicos y linaje</li><li>Hallazgos principales</li><li>Pronóstico a 12 meses</li><li>Optimización medida</li><li>Dataset publicado</li><li>Sistema para el cliente: el tablero</li><li>Guía de operación (para un tercero)</li><li>Calidad del proceso (PSP)</li><li>Modelo de negocio y sostenibilidad</li><li>Relatoría final de aprendizajes</li><li>Limitaciones y trabajo futuro</li></ol></div>
+<div class="indice"><h2>Contenido</h2><ol><li>Resumen ejecutivo</li><li>Contexto, cliente y pregunta de negocio</li><li>Arquitectura</li><li>Fuentes, ética y privacidad</li><li>Pipeline de datos: calidad, faltantes, atípicos y linaje</li><li>Hallazgos principales</li><li>Pronóstico a 12 meses</li><li>Laboratorio estadístico: series, experimento y multivariado</li><li>Sistema de calidad</li><li>Optimización medida</li><li>Dataset publicado</li><li>Sistema para el cliente: el tablero</li><li>Guía de operación (para un tercero)</li><li>Calidad del proceso (PSP)</li><li>Modelo de negocio y sostenibilidad</li><li>Relatoría final de aprendizajes</li><li>Limitaciones y trabajo futuro</li></ol></div>
 <section><h2>1. Resumen ejecutivo</h2>
 <p>El <b>Observatorio de Ocupación Hotelera de Colima</b> es un sistema de datos de punta a punta que le dice a un
 hotel de Manzanillo o de Colima <b>cuánto se va a llenar su destino en los próximos 12 meses y qué hacer al
@@ -52,17 +52,17 @@ ocupación y la convierte en un plan de acción con fechas dentro de un tablero 
 <div><b>38,612</b><span>registros revisados por puertas de calidad</span></div>
 <div><b>100 %</b><span>de las cifras con linaje hasta su archivo y fila</span></div>
 <div><b>septiembre 2026</b><span>último mes con dato oficial integrado</span></div>
-<div><b>±3.5 pts</b><span>error mediano del pronóstico (19 % mejor que la referencia ingenua)</span></div>
+<div><b>±3.4 pts</b><span>error mediano del pronóstico (21 % mejor que la referencia ingenua)</span></div>
 </div>
 <p><b>Resultado para Manzanillo.</b> Ocupación de 57.4 % en los últimos 12 meses con dato
 (octubre 2025 a septiembre 2026). Para octubre 2026 a septiembre 2027 se
-espera un promedio de <b>56.1 %</b>, con el pico en julio 2027
-(≈ 64 %) y el mes más bajo en septiembre 2027 (≈ 46 %).</p>
+espera un promedio de <b>60.1 %</b>, con el pico en abril 2027
+(≈ 67 %) y el mes más bajo en septiembre 2027 (≈ 49 %).</p>
 <p><b>Ingeniería de datos.</b> El pipeline corre solo en GitHub Actions cada lunes y cada día 5. La optimización de
 E3 redujo el tiempo de ejecución 32.5 % y la memoria de Python 30 %, y llevó a cero los errores que llegaban a la
 capa Oro. El dataset curado se publica bajo licencia CC BY 4.0 con su ficha técnica.</p>
 <p><b>Para quién.</b> Hoteles independientes 3★ y 4★, asociaciones hoteleras y la Secretaría de Turismo del Estado,
-mediante una suscripción mensual (sección 13).</p>
+mediante una suscripción mensual (sección 15).</p>
 </section><section><h2>2. Contexto, cliente y pregunta de negocio</h2>
 <p><b>El problema.</b> En la entrevista de campo (10/11/2026), el gerente de operaciones y reservaciones de un hotel
 4★ de Manzanillo, con 14 años de experiencia, explicó que planean compras y personal eventual con apenas 3 o 4
@@ -95,7 +95,7 @@ mismo sistema escala a cualquier destino.</p>
 las 14:00 UTC (y a demanda): pruebas → captura → pipeline → pronóstico → publicación y validación Frictionless →
 commit automático de las capas. Si una prueba o una puerta falla, la corrida se detiene y no publica nada.</p>
 <p><b>Organización del código.</b></p>
-<table><thead><tr><th class='l'>Módulo</th><th class='l'>Responsabilidad</th></tr></thead><tbody><tr><td class='l'><code>src/comun.py</code></td><td class='l'>Descarga ética: robots.txt (RFC 9309), User-Agent honesto, sin evasión de bloqueos, SHA-256 y bitácora</td></tr><tr><td class='l'><code>src/extractores/</code></td><td class='l'>Un extractor por fuente: <code>datatur</code>, <code>banxico</code>, <code>inegi</code>, <code>monitoreo</code></td></tr><tr><td class='l'><code>src/captura.py</code></td><td class='l'>Ejecuta todos los extractores y resume cuántas capturas fueron exitosas</td></tr><tr><td class='l'><code>src/pipeline/</code></td><td class='l'><code>bronce</code> (captura vigente), <code>calidad</code> (esquemas Pandera), <code>faltantes</code>, <code>atipicos</code>, <code>integracion</code>, <code>transformacion</code>, <code>geo</code>, <code>reciente</code> (Monitoreo 2025 →), <code>linaje</code>, <code>ejecutar</code> (orquestador)</td></tr><tr><td class='l'><code>src/pronostico.py</code></td><td class='l'>Pronóstico a 12 meses por destino con validación fuera de muestra</td></tr><tr><td class='l'><code>src/decision.py</code></td><td class='l'>Informe de decisión: conclusión, medidas, plan mensual, riesgos e indicadores</td></tr><tr><td class='l'><code>src/publicar.py</code></td><td class='l'>Dataset curado: CSV, Parquet, diccionario, datapackage, licencia y SHA-256</td></tr><tr><td class='l'><code>src/benchmark.py</code></td><td class='l'>Benchmark A/B entre dos commits (tiempo, memoria, errores)</td></tr><tr><td class='l'><code>dashboard/</code></td><td class='l'>Tablero para el cliente (Streamlit + Plotly)</td></tr><tr><td class='l'><code>tests/</code></td><td class='l'>38 pruebas automáticas (pytest)</td></tr></tbody></table>
+<table><thead><tr><th class='l'>Módulo</th><th class='l'>Responsabilidad</th></tr></thead><tbody><tr><td class='l'><code>src/comun.py</code></td><td class='l'>Descarga ética: robots.txt (RFC 9309), User-Agent honesto, sin evasión de bloqueos, SHA-256 y bitácora</td></tr><tr><td class='l'><code>src/extractores/</code></td><td class='l'>Un extractor por fuente: <code>datatur</code>, <code>banxico</code>, <code>inegi</code>, <code>monitoreo</code></td></tr><tr><td class='l'><code>src/captura.py</code></td><td class='l'>Ejecuta todos los extractores y resume cuántas capturas fueron exitosas</td></tr><tr><td class='l'><code>src/pipeline/</code></td><td class='l'><code>bronce</code> (captura vigente), <code>calidad</code> (esquemas Pandera), <code>faltantes</code>, <code>atipicos</code>, <code>integracion</code>, <code>transformacion</code>, <code>geo</code>, <code>reciente</code> (Monitoreo 2025 →), <code>linaje</code>, <code>ejecutar</code> (orquestador)</td></tr><tr><td class='l'><code>src/pronostico.py</code></td><td class='l'>Pronóstico a 12 meses por destino con validación fuera de muestra</td></tr><tr><td class='l'><code>src/decision.py</code></td><td class='l'>Informe de decisión: conclusión, medidas, plan mensual, riesgos e indicadores</td></tr><tr><td class='l'><code>src/publicar.py</code></td><td class='l'>Dataset curado: CSV, Parquet, diccionario, datapackage, licencia y SHA-256</td></tr><tr><td class='l'><code>src/benchmark.py</code></td><td class='l'>Benchmark A/B entre dos commits (tiempo, memoria, errores)</td></tr><tr><td class='l'><code>dashboard/</code></td><td class='l'>Tablero para el cliente (Streamlit + Plotly)</td></tr><tr><td class='l'><code>src/laboratorio/</code>, <code>laboratorio/</code></td><td class='l'>Laboratorio estadístico: series de tiempo, experimento factorial y análisis multivariado (cuadernos ejecutados)</td></tr><tr><td class='l'><code>src/fiabilidad.py</code></td><td class='l'>Métricas de fiabilidad, disponibilidad y calidad de datos (ISO/IEC 25012)</td></tr><tr><td class='l'><code>tests/</code></td><td class='l'>49 pruebas automáticas (pytest), cobertura 66 %</td></tr></tbody></table>
 </section><section><h2>4. Fuentes, ética y privacidad</h2>
 <table><thead><tr><th class='l'>Fuente</th><th class='l'>Uso</th><th class='l'>Cobertura</th><th class='l'>robots.txt</th><th class='l'>Términos</th></tr></thead><tbody><tr><td class='l'>SECTUR-DataTur, Base70centros</td><td class='l'>Serie histórica por destino y categoría</td><td class='l'>ene-2016 → dic-2024</td><td class='l'>403 geográfico: se respeta, copia manual con SHA-256</td><td class='l'>CC BY 4.0</td></tr><tr><td class='l'>SECTUR-DataTur, Monitoreo Hotelero</td><td class='l'>Meses recientes (21 archivos)</td><td class='l'>ene-2025 → septiembre 2026</td><td class='l'>404 → permitido</td><td class='l'>Información pública; cifras preliminares</td></tr><tr><td class='l'>Banco de México, API SIE</td><td class='l'>Tipo de cambio FIX e INPC</td><td class='l'>2015 → mes actual</td><td class='l'>Ruta permitida; token como secret</td><td class='l'>Uso del API citando la fuente</td></tr><tr><td class='l'>INEGI, DENUE Colima</td><td class='l'>295 establecimientos de hospedaje</td><td class='l'>edición 11/2026</td><td class='l'>Ruta permitida</td><td class='l'>Libre Uso INEGI</td></tr><tr><td class='l'>INEGI, Marco Geoestadístico</td><td class='l'>Municipios y población</td><td class='l'>dic-2025 / Censo 2020</td><td class='l'>404 → permitido</td><td class='l'>Libre Uso INEGI</td></tr></tbody></table>
 <p><b>Principios del extractor.</b> Revisa <code>robots.txt</code> antes de cada descarga y lo registra en la
@@ -156,18 +156,66 @@ estado; Armería tiene la mayor densidad por habitante y Villa de Álvarez casi 
 </section><section><h2>7. Pronóstico a 12 meses</h2>
 <p><b>Datos.</b> Serie continua por destino: base histórica 2016-2024 más el Monitoreo Hotelero de 2025 a
 septiembre 2026. Sin la serie reciente el pronóstico habría cubierto 2025, un año ya transcurrido.</p>
-<p><b>Método.</b> Para cada destino se reserva el último año real, se ajustan tres candidatos con lo anterior y se
+<p><b>Método.</b> Para cada destino se reserva el último año real, se ajustan cuatro candidatos con lo anterior y se
 publica el que menos se equivoca (MAE). SARIMAX incluye una variable de intervención para aislar la caída de la
-pandemia. Las bandas de 80 % y 95 % del ingenuo y del ensamble se construyen con el error real de validación.</p>
-<table><thead><tr><th class='l'>Candidato</th><th class='r'>Destinos donde gana</th><th class='r'>Error en Manzanillo (pts)</th></tr></thead><tbody><tr><td class='l'>SARIMAX(1,0,1)(0,1,1)₁₂ + intervención COVID</td><td class='r'>21</td><td class='r'>5.32</td></tr><tr><td class='l'>Ingenuo estacional</td><td class='r'>14</td><td class='r'>5.31</td></tr><tr><td class='l'>Ensamble (promedio)</td><td class='r'>29</td><td class='r'>4.76 ← publicado</td></tr></tbody></table>
-<p>Error mediano del método publicado en los 64 destinos: <b>3.5 pts</b>,
-contra 4.33 pts de la referencia «mismo mes del año anterior» (19 % menos).</p>
+pandemia; Holt-Winters se ajusta con el régimen pospandemia (2022 en adelante), porque el suavizamiento no puede
+«apagar» esos meses. Las bandas de 80 % y 95 % de los candidatos sin intervalo propio se construyen con el error real
+de validación. El análisis completo de la serie (descomposición, estacionariedad, ACF/PACF y residuos) está en la
+sección siguiente.</p>
+<table><thead><tr><th class='l'>Candidato</th><th class='r'>Destinos donde gana</th><th class='r'>Error en Manzanillo (pts)</th></tr></thead><tbody><tr><td class='l'>SARIMAX(1,0,1)(0,1,1)₁₂ + intervención COVID</td><td class='r'>19</td><td class='r'>5.32</td></tr><tr><td class='l'>Ingenuo estacional</td><td class='r'>10</td><td class='r'>5.31</td></tr><tr><td class='l'>Ensamble (promedio)</td><td class='r'>20</td><td class='r'>4.76</td></tr><tr><td class='l'>Holt-Winters aditivo (régimen 2022 →)</td><td class='r'>15</td><td class='r'>3.93 ← publicado</td></tr></tbody></table>
+<p>Error mediano del método publicado en los 64 destinos: <b>3.41 pts</b>,
+contra 4.33 pts de la referencia «mismo mes del año anterior» (21 % menos).</p>
 <img src="img/pronostico_manzanillo.png" alt="Pronóstico de ocupación de Manzanillo">
 <p><b>Del pronóstico a la decisión.</b> <code>src/decision.py</code> convierte el pronóstico en un informe para el
 hotelero: conclusión ejecutiva (tendencia, pico, valle, incertidumbre), decisión recomendada, perspectiva
 trimestral, medidas por área con fecha límite y el dato que las respalda, plan mensual, riesgos e indicadores a
 vigilar con disparadores. Los meses que ya pasaron pero aún no tienen dato oficial se marcan como estimación.</p>
-</section><section><h2>8. Optimización medida</h2>
+</section><section><h2>8. Laboratorio estadístico: series, experimento y multivariado</h2>
+<p>Tres cuadernos reproducibles en <code>laboratorio/</code> (generados y ejecutados con
+<code>python laboratorio/construir.py</code>); la lógica está en <code>src/laboratorio/</code> con pruebas.</p>
+<h3>1. Series de tiempo de Manzanillo</h3>
+<p><b>Caracterización y descomposición.</b> 129 meses (2016-01 a septiembre 2026), con un cambio estructural en 2020-2021
+(pandemia) y un nivel pospandemia más alto que el previo; se modela desde 2022. Descomposición <b>aditiva</b>: la
+amplitud estacional no crece con el nivel (correlación -0.455) y la varianza residual es
+equivalente a la del modelo multiplicativo.</p>
+<p><b>Estacionariedad y autocorrelación.</b> Dickey-Fuller aumentada en nivel p = 0.0636
+(no estacionaria); con diferencia estacional p = 0.0019 (estacionaria). ACF
+significativa en los rezagos [1, 12, 24] (estacionalidad anual) y PACF en
+[1, 5]. La correlación cruzada con el tipo de cambio no es significativa
+(-0.065 en el rezago 0). SARIMA elegido por AIC:
+(2,1,2)(0,1,1)₁₂.</p>
+<table><thead><tr><th class='l'>Modelo (12 meses de prueba no vistos)</th><th class='r'>MAE</th><th class='r'>RMSE</th><th class='r'>MAPE</th><th class='l'></th></tr></thead><tbody><tr><td class='l'>Suavizamiento exponencial simple</td><td class='r'>9.57</td><td class='r'>11.53</td><td class='r'>15.7 %</td><td class='l'></td></tr><tr><td class='l'>Holt (tendencia amortiguada)</td><td class='r'>8.58</td><td class='r'>10.40</td><td class='r'>14.1 %</td><td class='l'></td></tr><tr><td class='l'>Holt-Winters aditivo</td><td class='r'>3.93</td><td class='r'>4.90</td><td class='r'>6.8 %</td><td class='l'><b>ganador</b></td></tr><tr><td class='l'>SARIMA</td><td class='r'>6.02</td><td class='r'>6.99</td><td class='r'>10.7 %</td><td class='l'></td></tr><tr><td class='l'>Referencia: mismo mes del año anterior</td><td class='r'>5.31</td><td class='r'>6.64</td><td class='r'>9.3 %</td><td class='l'></td></tr></tbody></table>
+<p><b>Supuestos del ganador (puerta 3).</b> Ljung-Box p = 0.1916 y 0.1756
+(sin autocorrelación residual); ARCH p = 0.4368 y Levene p = 0.2275 (varianza estable).
+Por eso el pronóstico y su intervalo se publican.</p>
+<h3>2. Experimento factorial sobre el pipeline (ruta ingeniería)</h3>
+<p>Diseño 2³ (A formato CSV/Parquet, B compresión sin/con, C tipos texto/categóricos) con 3 réplicas como bloques y
+orden aleatorio dentro de cada bloque (24 corridas). El formato domina (efecto sobre log-tiempo
+-1.7443); la compresión y los tipos interactúan con el formato (AB = -0.2852,
+AC = -0.1723). Supuestos: Levene p = 0.7023, Shapiro p =
+0.0451; respaldo por permutación dentro de bloques (formato p = 0.0005).
+Diseño de dos factores formato (3 niveles) × compresión con interacción significativa, y 2⁴ completo frente a 2⁴⁻¹
+fraccionado (I = ABCD, resolución IV, 50 % menos corridas), que recupera los mismos efectos principales.</p>
+<p><b>Confirmación:</b> el óptimo (Parquet + zstd + categóricos) tarda 0.3407 s contra
+1.702 s de la configuración actual (<b>80.0 % menos</b>, predicción 0.3451 s)
+y ocupa 2.045 MB contra 15.185 MB, sin perder tipos.</p>
+<h3>3. Mapa multivariado de los 64 destinos</h3>
+<p>Siete variables por destino (ocupación, noches por turista, % de extranjeros, turistas por cuarto, amplitud
+estacional, tamaño y recuperación pos/pre) y tres grupos (playas del Pacífico, del Golfo y Caribe, ciudades). Mardia
+rechaza la normalidad multivariada, así que el MANOVA se lee con la traza de Pillai y se confirma por permutación.
+PCA sobre datos estandarizados: 2 componentes con valor propio mayor que 1 explican
+63 % de la varianza: <b>CP1 · Índice de consolidación turística</b> y <b>CP2 · Índice de recuperación con turismo familiar</b>.
+MANOVA: Wilks 0.2756, Pillai 0.8807 (p &lt; 0.001; permutación p =
+0.001). Destinos gemelos de Manzanillo: Xalapa, Veracruz-Boca del Río, Puerto Escondido.</p>
+<img src="../laboratorio/img/mv_biplot.png" alt="Biplot de los 64 destinos">
+</section><section><h2>9. Sistema de calidad</h2>
+<p>Detalle: <code>docs/calidad/sistema-calidad.md</code> (plan SQA compacto, requerimientos verificables, ISO/IEC
+25010 y 25012, modelos de proceso, retrospectiva PSP y criterios del Sello TDL).</p>
+<table><thead><tr><th class='l'>Métrica</th><th class='r'>Valor</th><th class='l'>Detalle</th></tr></thead><tbody><tr><td class='l'>Disponibilidad (MTBF / (MTBF + MTTR))</td><td class='r'>99.784 %</td><td class='l'>1 incidente en 519.7 h; MTBF 518.5 h, MTTR 1.12 h</td></tr><tr><td class='l'>Corridas exitosas de GitHub Actions</td><td class='r'>80.0 %</td><td class='l'>8 de 10</td></tr><tr><td class='l'>Vulnerabilidades en dependencias (pip-audit)</td><td class='r'>0</td><td class='l'>requests y pytest actualizados</td></tr><tr><td class='l'>Secretos en el historial</td><td class='r'>0</td><td class='l'>búsqueda en todos los commits</td></tr><tr><td class='l'>Cobertura de pruebas</td><td class='r'>66 %</td><td class='l'>49 pruebas, incluidas de integración de punta a punta</td></tr><tr><td class='l'>Completitud de la capa Oro (ISO 25012)</td><td class='r'>100.0 %</td><td class='l'>columnas clave de destino_mes</td></tr><tr><td class='l'>Exactitud (validación cruzada)</td><td class='r'>94.7 %</td><td class='l'>r = 0.9936</td></tr><tr><td class='l'>Consistencia con reglas de negocio</td><td class='r'>100.0 %</td><td class='l'>ocupados ≤ disponibles, noches ≥ llegadas</td></tr><tr><td class='l'>Actualidad</td><td class='r'>3 meses</td><td class='l'>último dato septiembre 2026</td></tr><tr><td class='l'>Trazabilidad</td><td class='r'>100.0 %</td><td class='l'>linaje Oro → Bronce</td></tr></tbody></table>
+<p><b>Auditoría.</b> Proyecto individual: no hubo auditoría cruzada con otro equipo. Se hizo una autoauditoría de los
+cuatro puntos críticos con apoyo de un asistente de IA; sus hallazgos se corrigieron (ver
+<code>docs/E4/checkin-consolidacion.pdf</code>).</p>
+</section><section><h2>10. Optimización medida</h2>
 <p>Benchmark A/B con <code>src/benchmark.py</code>: commit <code>d8ba5e4</code> (antes) contra
 <code>230bea0</code> (después), 7 repeticiones por versión en procesos nuevos e
 intercalados.</p>
@@ -177,16 +225,16 @@ lectura selectiva del DENUE, cálculo vectorizado de meses faltantes y salidas d
 ningún archivo cambia). En E4 se sumaron: dependencias declaradas tras las fallas de las corridas #6 y #7 de
 Actions (de 0 de 2 a todas en verde desde la #8), datos 21 meses más recientes y un pronóstico 19 % más preciso que
 la referencia. Detalle: <code>docs/E4/optimizacion-medida.md</code>.</p>
-</section><section><h2>9. Dataset publicado</h2>
+</section><section><h2>11. Dataset publicado</h2>
 <p>Carpeta <code>dataset/</code>, versión <b>1.1.0</b>, licencia <b>CC BY 4.0</b>. Incluye CSV y Parquet,
 diccionario de datos, <code>datapackage.json</code> (Frictionless, validado en cada corrida), <code>LICENSE.md</code> con
 atribución a las fuentes y <code>SHA256SUMS.txt</code>. Ficha técnica (datasheet): <code>docs/E3/datasheet.md</code>.</p>
 <table><thead><tr><th class='l'>Tabla</th><th class='r'>Filas</th><th class='r'>Columnas</th><th class='l'>Contenido</th></tr></thead><tbody><tr><td class='l'><code>ocupacion_destino_mes.csv</code></td><td class='r'>6,900</td><td class='r'>31</td><td class='l'>Ocupación hotelera mensual por destino turístico (64 destinos, 2016-2024), integrada con tipo de cambio e inflación.</td></tr><tr><td class='l'><code>ocupacion_categoria_mes.csv</code></td><td class='r'>31,265</td><td class='r'>16</td><td class='l'>Ocupación hotelera mensual por destino y categoría (1★-5★), para análisis de factores.</td></tr><tr><td class='l'><code>hospedaje_establecimientos.csv</code></td><td class='r'>295</td><td class='r'>16</td><td class='l'>Establecimientos de hospedaje de Colima (DENUE 2026) con ubicación, tipo y tamaño. Sin datos de contacto.</td></tr><tr><td class='l'><code>hospedaje_municipios.csv</code></td><td class='r'>10</td><td class='r'>17</td><td class='l'>Oferta de hospedaje por municipio de Colima con densidades por población y superficie.</td></tr><tr><td class='l'><code>indicadores_macro_mes.csv</code></td><td class='r'>144</td><td class='r'>6</td><td class='l'>Tipo de cambio FIX e inflación anual (INPC) mensuales.</td></tr><tr><td class='l'><code>ocupacion_serie_reciente.csv</code></td><td class='r'>8,196</td><td class='r'>9</td><td class='l'>Serie continua de ocupación por destino: Base70centros 2016-2024 + Monitoreo Hotelero 2025 al último mes publicado (preliminar).</td></tr><tr><td class='l'><code>pronostico_destino_mes.csv</code></td><td class='r'>768</td><td class='r'>9</td><td class='l'>Pronóstico de ocupación a 12 meses por destino con rangos de 80 % y 95 % y método publicado.</td></tr></tbody></table>
-</section><section><h2>10. Sistema para el cliente: el tablero</h2>
+</section><section><h2>12. Sistema para el cliente: el tablero</h2>
 <p>Tablero ejecutivo en Streamlit. Arriba se elige el grupo (Colima primero; luego Pacífico, Golfo y Caribe, y
 Ciudades) y el destino. La primera vista muestra cinco indicadores: ocupación de los últimos 12 meses, último mes,
 pronóstico del próximo mes, promedio de los próximos 12 meses y posición en el año.</p>
-<table><thead><tr><th class='l'>Pestaña</th><th class='l'>Qué ofrece</th></tr></thead><tbody><tr><td class='l'>Resumen y decisión</td><td class='l'>Gráfica de 3 años más 12 meses de pronóstico, conclusión ejecutiva, decisión recomendada, escenarios y perspectiva trimestral</td></tr><tr><td class='l'>Plan de acción</td><td class='l'>Medidas por área con prioridad, fecha y dato que las respalda; plan mensual; riesgos; indicadores con disparadores; informe descargable</td></tr><tr><td class='l'>Mi hotel</td><td class='l'>Ingreso esperado y camaristas por mes según categoría, cuartos y tarifa; simulador de estrategias de tarifa</td></tr><tr><td class='l'>Explorador</td><td class='l'>Comparación de hasta 8 destinos por mes, año o acumulado del año, con descarga</td></tr><tr><td class='l'>Competencia</td><td class='l'>Ranking del grupo con la ocupación acumulada del año en curso</td></tr><tr><td class='l'>Mapa</td><td class='l'>Los 295 establecimientos de hospedaje del estado (DENUE) por tipo y tamaño</td></tr><tr><td class='l'>Confiabilidad</td><td class='l'>Fuentes, registros revisados, validación y rastreo de cualquier cifra hasta su archivo</td></tr></tbody></table><p>Guía de uso para el cliente: <code>docs/GUIA_TABLERO.md</code>.</p></section><section><h2>11. Guía de operación (para un tercero)</h2>
+<table><thead><tr><th class='l'>Pestaña</th><th class='l'>Qué ofrece</th></tr></thead><tbody><tr><td class='l'>Resumen y decisión</td><td class='l'>Gráfica de 3 años más 12 meses de pronóstico, conclusión ejecutiva, decisión recomendada, escenarios y perspectiva trimestral</td></tr><tr><td class='l'>Plan de acción</td><td class='l'>Medidas por área con prioridad, fecha y dato que las respalda; plan mensual; riesgos; indicadores con disparadores; informe descargable</td></tr><tr><td class='l'>Mi hotel</td><td class='l'>Ingreso esperado y camaristas por mes según categoría, cuartos y tarifa; simulador de estrategias de tarifa</td></tr><tr><td class='l'>Explorador</td><td class='l'>Comparación de hasta 8 destinos por mes, año o acumulado del año, con descarga</td></tr><tr><td class='l'>Competencia</td><td class='l'>Ranking del grupo con la ocupación acumulada del año en curso</td></tr><tr><td class='l'>Mapa</td><td class='l'>Los 295 establecimientos de hospedaje del estado (DENUE) por tipo y tamaño</td></tr><tr><td class='l'>Confiabilidad</td><td class='l'>Fuentes, registros revisados, validación y rastreo de cualquier cifra hasta su archivo</td></tr></tbody></table><p>Guía de uso para el cliente: <code>docs/GUIA_TABLERO.md</code>.</p></section><section><h2>13. Guía de operación (para un tercero)</h2>
 <h3>Instalación</h3>
 <pre>git clone https://github.com/Chonitoo/observatorio-turismo.git
 cd observatorio-turismo
@@ -202,7 +250,7 @@ desde <i>Actions → Captura Bronce y pipeline → Run workflow</i>.</p>
 <h3>Solución de problemas</h3>
 <table><thead><tr><th class='l'>Síntoma</th><th class='l'>Qué hacer</th></tr></thead><tbody><tr><td class='l'>DataTur responde 403</td><td class='l'>Bloqueo geográfico a clientes automatizados fuera de México. No evadirlo: el pipeline usa la última copia válida. Para actualizar, descargar a mano el CSV desde un navegador en México y guardarlo en <code>data/bronze/datatur/</code></td></tr><tr><td class='l'>Una fuente cambió su esquema (p. ej. DENUE 11/2026 con encabezados en mayúsculas)</td><td class='l'>La verificación de esquema detiene la corrida antes de contaminar Plata u Oro. Ajustar el lector en <code>src/pipeline/</code> y agregar una prueba</td></tr><tr><td class='l'>Banxico rechaza el token o llega al límite</td><td class='l'>Renovar el token y actualizar el secret. Límites: 200 consultas cada 5 min y 10,000 al día; el pipeline usa 2 por corrida</td></tr><tr><td class='l'>Falta una dependencia en Actions</td><td class='l'>Declararla con versión fija en <code>requirements.txt</code> y correr las pruebas en un entorno virtual limpio</td></tr><tr><td class='l'>Un mes nuevo del Monitoreo no aparece</td><td class='l'>SECTUR publica con unos dos meses de retraso; el extractor revisa los 3 últimos meses en cada corrida</td></tr></tbody></table>
 <p>Plan B para presentaciones en vivo: <code>docs/E4/plan-b-demo.md</code>.</p>
-</section><section><h2>12. Calidad del proceso (PSP)</h2>
+</section><section><h2>14. Calidad del proceso (PSP)</h2>
 <p>Registro personal de tiempo y defectos en <code>calidad/</code>.</p>
 <table><thead><tr><th class='l'>Etapa</th><th class='r'>Minutos</th><th class='r'>Horas</th></tr></thead><tbody><tr><td class='l'>E0</td><td class='r'>100</td><td class='r'>1.7</td></tr><tr><td class='l'>E1</td><td class='r'>165</td><td class='r'>2.8</td></tr><tr><td class='l'>E2</td><td class='r'>140</td><td class='r'>2.3</td></tr><tr><td class='l'>E3</td><td class='r'>210</td><td class='r'>3.5</td></tr><tr><td class='l'><b>Total</b></td><td class='r'><b>615</b></td><td class='r'><b>10.2</b></td></tr></tbody></table>
 <p><b>Por fase:</b> CODE 265 min, DLD 30 min, DOC 155 min, PLAN 85 min, TEST 80 min.</p>
@@ -210,7 +258,7 @@ desde <i>Actions → Captura Bronce y pipeline → Run workflow</i>.</p>
 removieron en CODE: 1, PLAN: 1, REV: 7, TEST: 16. Los más frecuentes fueron de función e interfaz con
 fuentes externas (bloqueos, formatos y esquemas cambiantes), lo que justificó las verificaciones de esquema y las
 pruebas automáticas.</p>
-</section><section><h2>13. Modelo de negocio y sostenibilidad</h2>
+</section><section><h2>15. Modelo de negocio y sostenibilidad</h2>
 <p><b>Propuesta de valor.</b> Tres meses de ventaja para decidir tarifas, personal y compras, con datos oficiales y
 verificables, a un costo accesible para el hotel independiente que hoy no tiene ninguna herramienta de pronóstico.</p>
 <table><thead><tr><th class='l'>Segmento</th><th class='l'>Qué recibe</th><th class='l'>Precio (supuesto)</th></tr></thead><tbody><tr><td class='l'>Hotel independiente (3★ y 4★)</td><td class='l'>Tablero de su destino, Mi hotel, simulador e informe de decisión mensual</td><td class='l'>$990 MXN / mes</td></tr><tr><td class='l'>Asociación hotelera</td><td class='l'>Acceso para todos sus socios, comparativos por categoría y competencia</td><td class='l'>$6,000 MXN / mes</td></tr><tr><td class='l'>Secretaría de Turismo del Estado</td><td class='l'>Informe trimestral, mapa de oferta y datos abiertos para política pública</td><td class='l'>Licencia anual por cotizar</td></tr></tbody></table>
@@ -229,7 +277,9 @@ linaje); y competencia de sistemas de revenue de cadenas (diferenciación: preci
 independientes).</p>
 <p><b>Siguientes pasos.</b> Publicarlo en línea, piloto con hoteles de Manzanillo, informe semanal automático y
 comparación con «destinos gemelos» agrupados por comportamiento.</p>
-</section><section><h2>14. Relatoría final de aprendizajes</h2>
+</section><section><h2>16. Relatoría final de aprendizajes</h2>
+<p>La relatoría completa (cronología, decisiones, defectos, evidencias y declaración de uso de IA) está en
+<code>docs/relatoria-final.md</code>. Aquí, lo aprendido por etapa y por materia.</p>
 <p><b>E1 · Calidad.</b> Al analizar los datos encontré problemas que no esperaba: registros con más cuartos ocupados
 que disponibles, cuartos ocupados con cero turistas y más de 2,400 meses que no aparecían. Implementé una puerta de
 calidad que no borra lo que falla, sino que lo aparta con su motivo. Aprendí que antes de rellenar faltantes hay que
@@ -247,9 +297,19 @@ los reportes mensuales de 2025-2026, validarlos contra 2024 y convertir el pron�
 que transformó el proyecto en algo que un hotel podría usar. También aprendí que la automatización se rompe por
 detalles pequeños (una dependencia sin declarar, un cambio de mayúsculas en una fuente) y que las pruebas y las
 puertas de calidad son las que permiten detectarlo a tiempo.</p>
+<p><b>Ingeniería de Datos.</b> Una puerta de calidad que aparta lo que falla vale más que una que lo borra, y las
+verificaciones de esquema son parte del sistema: la corrida #7 se detuvo antes de contaminar Plata cuando el DENUE
+cambió su formato.</p>
+<p><b>Análisis Estadístico.</b> Un modelo más sofisticado no es necesariamente mejor (Holt-Winters superó a SARIMA en
+Manzanillo) y los supuestos importan: cuando no se cumplieron, las conclusiones se confirmaron con pruebas de
+permutación.</p>
+<p><b>Calidad.</b> Medir en lugar de suponer: la disponibilidad real fue 99.78 %, pero la tasa de éxito por corrida no
+alcanzó la meta por un solo incidente, algo que sólo se ve con bitácoras.</p>
+<p><b>Uso de IA.</b> Se usó Claude (Anthropic) como asistente de programación y redacción, y como revisor en la
+pre-auditoría; las decisiones, la entrevista, la verificación de resultados y los aprendizajes son del autor.</p>
 <p><b>Lo que haría distinto.</b> Validar antes la vigencia de las fuentes, probar en un entorno limpio desde el
 inicio y entrevistar a más hoteleros para validar el modelo de negocio.</p>
-</section><section><h2>15. Limitaciones y trabajo futuro</h2>
+</section><section><h2>17. Limitaciones y trabajo futuro</h2>
 <ul>
 <li>La ocupación cubre hoteles registrados ante SECTUR; no incluye renta vacacional (Airbnb y similares).</li>
 <li>Las cifras 2025-2026 son preliminares y SECTUR publica con unos dos meses de retraso (al cierre de este reporte el

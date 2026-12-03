@@ -23,11 +23,23 @@ pd.read_csv("https://raw.githubusercontent.com/Chonitoo/observatorio-turismo/mai
 Tablero ejecutivo para hoteleros y la Secretaría de Turismo:
 - **Primera vista:** cinco indicadores clave: últimos 12 meses, último mes, próximo mes, próximos 12 meses y
   posición en el año.
-- **Resumen y decisión:** pronóstico a 12 meses (SARIMAX, ingenuo estacional o ensamble, elegido por validación),
+- **Resumen y decisión:** pronóstico a 12 meses (SARIMAX, Holt-Winters, ingenuo estacional o ensamble, elegido por validación),
   conclusión ejecutiva, decisión recomendada, escenarios y perspectiva trimestral (`src/decision.py`).
 - **Plan de acción:** medidas por área con fecha y dato que las respalda, plan mensual, riesgos e indicadores, más
   un informe descargable.
-- **Mi hotel** con simulador, **Explorador** para comparar destinos, **Competencia**, **Mapa** y **Confiabilidad**.
+- **Mi hotel** con simulador, **Explorador** para comparar destinos, **Competencia**, **Perfiles** (mapa de
+  componentes principales de los 64 destinos), **Mapa** y **Confiabilidad**.
+
+## Laboratorio estadístico y sistema de calidad
+
+| Cuaderno / documento | Contenido |
+|---|---|
+| [laboratorio/01_series_tiempo.ipynb](laboratorio/01_series_tiempo.ipynb) | Descomposición, Dickey-Fuller, ACF/PACF, suavizamiento simple, Holt, Holt-Winters y SARIMA; selección por MAE/RMSE/MAPE; Ljung-Box |
+| [laboratorio/02_experimento_factorial.ipynb](laboratorio/02_experimento_factorial.ipynb) | 2³ con bloques, ANOVA, dos factores con interacción, 2⁴ vs. 2⁴⁻¹ y confirmación (sobre el propio pipeline) |
+| [laboratorio/03_multivariado.ipynb](laboratorio/03_multivariado.ipynb) | Mardia, PCA, biplot, MANOVA (Wilks y Pillai) y destinos gemelos |
+| [docs/calidad/sistema-calidad.md](docs/calidad/sistema-calidad.md) | Plan SQA, fiabilidad medida (99.78 %), seguridad, ISO/IEC 25010 y 25012, Sello TDL |
+
+Regenerar los cuadernos: `python laboratorio/construir.py`. Métricas de calidad: `python -m src.fiabilidad --actualizar`.
 
 Guía: [docs/GUIA_TABLERO.md](docs/GUIA_TABLERO.md).
 
@@ -51,9 +63,14 @@ src/
   extractores/inegi.py          INEGI: DENUE (hospedaje) y Marco Geoestadístico (municipios)
   benchmark.py                  Medición A/B del pipeline (tiempo, memoria, errores)
   publicar.py                   Publicación del dataset curado
+  pronostico.py                 Pronóstico a 12 meses (4 candidatos, elegido por validación)
+  decision.py                   Informe de decisión (conclusión, medidas, plan mensual)
+  fiabilidad.py                 Fiabilidad, disponibilidad y calidad de datos (ISO 25012)
+  laboratorio/                  Series de tiempo, experimento factorial y análisis multivariado
   pipeline/                     Bronce → Plata → Oro: Puerta de Calidad (Pandera), faltantes,
                                 atípicos, integración, jerarquías, normalización
 dashboard/app.py                Tablero interactivo (Streamlit)
+laboratorio/                    Cuadernos ejecutados del laboratorio estadístico
 dataset/                        Dataset curado publicado (CC BY 4.0)
 data/bronze/                    Capa Bronce: datos crudos inmutables + _bitacora_captura.csv
 data/silver/                    Capa Plata: datos limpios y validados
@@ -62,7 +79,7 @@ data/quarantine/                Registros rechazados por la Puerta de Calidad, c
 reports/E1/                     Evidencia de cada etapa del pipeline (JSON)
 docs/E0/, docs/E1/               Documentación de cada entrega
 calidad/                        Bitácoras PSP de tiempo y defectos, objetivos de calidad
-tests/                          Pruebas de integridad de Bronce
+tests/                          49 pruebas: unitarias, del laboratorio y de integración (cobertura 66 %)
 ```
 
 ## Entregas
@@ -73,6 +90,7 @@ tests/                          Pruebas de integridad de Bronce
 | E1: Limpieza y Puerta de Calidad | `e1` | [Notebook](docs/E1/limpieza.ipynb) · [Ficha técnica](docs/E1/ENTREGA.md) · [Relatoría](docs/relatoria-E1.md) |
 | E2: Fuente geoespacial, linaje y ética | `e2` | [Notebook](docs/E2/geoespacial_linaje.ipynb) · [Ficha técnica](docs/E2/ENTREGA.md) · [Relatoría](docs/relatoria-E2.md) · [Ética](docs/etica-datos.md) |
 | E3: Optimización y publicación del dataset | `e3` | [Comparativa](reports/E3/comparativa.md) · [Datasheet](docs/E3/datasheet.md) · [Ficha técnica](docs/E3/ENTREGA.md) · [Relatoría](docs/relatoria-E3.md) |
+| E4: Demo Day y reporte final | `e4` | [Ficha de entrega](docs/E4/ENTREGA.md) · [Reporte técnico](docs/reporte-final.pdf) · [Reporte de inteligencia](docs/E4/reporte-inteligencia.pdf) · [Relatoría final](docs/relatoria-final.md) |
 
 ## Fuentes y licencias
 

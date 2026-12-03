@@ -49,10 +49,11 @@ validación** (último año real, fuera de muestra), mediana de los 64 destinos.
 | Versión | Candidatos | Error mediano de la referencia (pts) | Error mediano del método publicado (pts) | Mejora |
 |---|---|---:|---:|---:|
 | Antes (`c484f3b`, valida 2024) | SARIMAX o ingenuo | 3.91 | 3.51 | −10.2 % |
-| Después (valida oct-2025 a sep-2026) | SARIMAX, ingenuo o **ensamble** | 4.33 | **3.50** | **−19.2 %** |
+| Después (valida oct-2025 a sep-2026) | SARIMAX, ingenuo, ensamble o **Holt-Winters** | 4.33 | **3.41** | **−21.2 %** |
 
-El ensamble fue el mejor en 29 destinos, SARIMAX en 21 y el ingenuo en 14
-(`reports/E4/pronostico_metricas.json`). En Manzanillo, el ensamble bajó el error de validación de 5.31 a 4.76 pts.
+Con cuatro candidatos, el ensamble fue el mejor en 20 destinos, SARIMAX en 19, Holt-Winters en 15 y el ingenuo en 10
+(`reports/E4/pronostico_metricas.json`). En Manzanillo, Holt-Winters bajó el error de validación de 5.31 (ingenuo) y
+4.76 (ensamble) a 3.93 pts; el análisis completo está en `laboratorio/01_series_tiempo.ipynb`.
 
 ## Cómo reproducir
 

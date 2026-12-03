@@ -63,6 +63,10 @@ geo = leer(REP / "E2" / "geoespacial.json")
 cmp_ = leer(REP / "E3" / "comparativa.json")
 val = leer(REP / "E4" / "validacion_monitoreo.json")
 pm = leer(REP / "E4" / "pronostico_metricas.json")
+lab_s = leer(REP / "estadistica" / "series_manzanillo.json")
+lab_x = leer(REP / "estadistica" / "experimento.json")
+lab_m = leer(REP / "estadistica" / "multivariado.json")
+calq = leer(REP / "calidad" / "metricas_calidad.json")
 paquete = leer(RAIZ / "dataset" / "datapackage.json")
 serie = pd.read_csv(ORO / "serie_ocupacion_destino.csv")
 pron = pd.read_csv(ORO / "pronostico_destino_mes.csv")
@@ -106,7 +110,7 @@ espera un promedio de <b>{pmz.pronostico_pct.mean():.1f} %</b>, con el pico en {
 E3 redujo el tiempo de ejecución 32.5 % y la memoria de Python 30 %, y llevó a cero los errores que llegaban a la
 capa Oro. El dataset curado se publica bajo licencia CC BY 4.0 con su ficha técnica.</p>
 <p><b>Para quién.</b> Hoteles independientes 3★ y 4★, asociaciones hoteleras y la Secretaría de Turismo del Estado,
-mediante una suscripción mensual (sección 13).</p>
+mediante una suscripción mensual (sección 15).</p>
 """))
 
 S.append(("Contexto, cliente y pregunta de negocio", """
@@ -153,7 +157,9 @@ commit automático de las capas. Si una prueba o una puerta falla, la corrida se
     ["<code>src/publicar.py</code>", "Dataset curado: CSV, Parquet, diccionario, datapackage, licencia y SHA-256"],
     ["<code>src/benchmark.py</code>", "Benchmark A/B entre dos commits (tiempo, memoria, errores)"],
     ["<code>dashboard/</code>", "Tablero para el cliente (Streamlit + Plotly)"],
-    ["<code>tests/</code>", "38 pruebas automáticas (pytest)"],
+    ["<code>src/laboratorio/</code>, <code>laboratorio/</code>", "Laboratorio estadístico: series de tiempo, experimento factorial y análisis multivariado (cuadernos ejecutados)"],
+    ["<code>src/fiabilidad.py</code>", "Métricas de fiabilidad, disponibilidad y calidad de datos (ISO/IEC 25012)"],
+    ["<code>tests/</code>", "49 pruebas automáticas (pytest), cobertura 66 %"],
 ], ["Módulo", "Responsabilidad"])}
 """))
 
@@ -230,14 +236,17 @@ estado; Armería tiene la mayor densidad por habitante y Villa de Álvarez casi 
 
 met_rows = []
 for k, nombre in [("modelo", "SARIMAX(1,0,1)(0,1,1)₁₂ + intervención COVID"), ("ingenuo", "Ingenuo estacional"),
-                  ("ensamble", "Ensamble (promedio)")]:
+                  ("ensamble", "Ensamble (promedio)"), ("holt_winters", "Holt-Winters aditivo (régimen 2022 →)")]:
     met_rows.append([nombre, str(conteo_metodos.get(k, 0)), f"{mmz[k]['mae']:.2f}" + (" ← publicado" if mmz['elegido'] == k else "")])
 S.append(("Pronóstico a 12 meses", f"""
 <p><b>Datos.</b> Serie continua por destino: base histórica 2016-2024 más el Monitoreo Hotelero de 2025 a
 {mes(ULTIMO)}. Sin la serie reciente el pronóstico habría cubierto 2025, un año ya transcurrido.</p>
-<p><b>Método.</b> Para cada destino se reserva el último año real, se ajustan tres candidatos con lo anterior y se
+<p><b>Método.</b> Para cada destino se reserva el último año real, se ajustan cuatro candidatos con lo anterior y se
 publica el que menos se equivoca (MAE). SARIMAX incluye una variable de intervención para aislar la caída de la
-pandemia. Las bandas de 80 % y 95 % del ingenuo y del ensamble se construyen con el error real de validación.</p>
+pandemia; Holt-Winters se ajusta con el régimen pospandemia (2022 en adelante), porque el suavizamiento no puede
+«apagar» esos meses. Las bandas de 80 % y 95 % de los candidatos sin intervalo propio se construyen con el error real
+de validación. El análisis completo de la serie (descomposición, estacionariedad, ACF/PACF y residuos) está en la
+sección siguiente.</p>
 {tabla(met_rows, ["Candidato", "Destinos donde gana", "Error en Manzanillo (pts)"], "lrr")}
 <p>Error mediano del método publicado en los {pm['destinos']} destinos: <b>{pm['mae_mediano_publicado_pts']} pts</b>,
 contra {pm['mae_mediano_ingenuo_pts']} pts de la referencia «mismo mes del año anterior» ({mejora_pron:.0f} % menos).</p>
@@ -246,6 +255,75 @@ contra {pm['mae_mediano_ingenuo_pts']} pts de la referencia «mismo mes del año
 hotelero: conclusión ejecutiva (tendencia, pico, valle, incertidumbre), decisión recomendada, perspectiva
 trimestral, medidas por área con fecha límite y el dato que las respalda, plan mensual, riesgos e indicadores a
 vigilar con disparadores. Los meses que ya pasaron pero aún no tienen dato oficial se marcan como estimación.</p>
+"""))
+
+ls_c, ls_d, ls_e, ls_a, ls_r = (lab_s["comparacion"], lab_s["descomposicion"], lab_s["estacionariedad"],
+                                lab_s["autocorrelacion"], lab_s["residuos"])
+filas_mod = [[e(v["modelo"]), f"{v['mae']:.2f}", f"{v['rmse']:.2f}", f"{v['mape']:.1f} %",
+              ("<b>ganador</b>" if k == ls_c["ganador"] else "")] for k, v in ls_c["modelos"].items()]
+filas_mod.append(["Referencia: mismo mes del año anterior", f"{ls_c['referencia_ingenua']['mae']:.2f}",
+                  f"{ls_c['referencia_ingenua']['rmse']:.2f}", f"{ls_c['referencia_ingenua']['mape']:.1f} %", ""])
+F3, K = lab_x["factorial_2_3"], lab_x["confirmacion"]
+mv_, pca_ = lab_m["manova"], lab_m["pca"]
+S.append(("Laboratorio estadístico: series, experimento y multivariado", f"""
+<p>Tres cuadernos reproducibles en <code>laboratorio/</code> (generados y ejecutados con
+<code>python laboratorio/construir.py</code>); la lógica está en <code>src/laboratorio/</code> con pruebas.</p>
+<h3>1. Series de tiempo de Manzanillo</h3>
+<p><b>Caracterización y descomposición.</b> 129 meses (2016-01 a {mes(ULTIMO)}), con un cambio estructural en 2020-2021
+(pandemia) y un nivel pospandemia más alto que el previo; se modela desde 2022. Descomposición <b>aditiva</b>: la
+amplitud estacional no crece con el nivel (correlación {ls_d['corr_nivel_amplitud']}) y la varianza residual es
+equivalente a la del modelo multiplicativo.</p>
+<p><b>Estacionariedad y autocorrelación.</b> Dickey-Fuller aumentada en nivel p = {ls_e['nivel_2022']['adf_p']}
+(no estacionaria); con diferencia estacional p = {ls_e['diferencia_estacional_2022']['adf_p']} (estacionaria). ACF
+significativa en los rezagos {ls_a['acf_rezagos_significativos']} (estacionalidad anual) y PACF en
+{ls_a['pacf_rezagos_significativos']}. La correlación cruzada con el tipo de cambio no es significativa
+({ls_a['ccf_valor_max']} en el rezago {ls_a['ccf_rezago_max']}). SARIMA elegido por AIC:
+({','.join(map(str, ls_c['sarima_orden']))})({','.join(map(str, ls_c['sarima_estacional'][:3]))})₁₂.</p>
+{tabla(filas_mod, ["Modelo (12 meses de prueba no vistos)", "MAE", "RMSE", "MAPE", ""], "lrrrl")}
+<p><b>Supuestos del ganador (puerta 3).</b> Ljung-Box p = {ls_r['ljung_box']['6']['p']} y {ls_r['ljung_box']['12']['p']}
+(sin autocorrelación residual); ARCH p = {ls_r['arch_p']} y Levene p = {ls_r['levene_mitades_p']} (varianza estable).
+Por eso el pronóstico y su intervalo se publican.</p>
+<h3>2. Experimento factorial sobre el pipeline (ruta ingeniería)</h3>
+<p>Diseño 2³ (A formato CSV/Parquet, B compresión sin/con, C tipos texto/categóricos) con 3 réplicas como bloques y
+orden aleatorio dentro de cada bloque ({F3['corridas']} corridas). El formato domina (efecto sobre log-tiempo
+{F3['efectos_log_tiempo']['A']}); la compresión y los tipos interactúan con el formato (AB = {F3['efectos_log_tiempo']['AB']},
+AC = {F3['efectos_log_tiempo']['AC']}). Supuestos: Levene p = {F3['supuestos']['levene_p']}, Shapiro p =
+{F3['supuestos']['shapiro_p']}; respaldo por permutación dentro de bloques (formato p = {F3['permutacion_p']['formato']}).
+Diseño de dos factores formato (3 niveles) × compresión con interacción significativa, y 2⁴ completo frente a 2⁴⁻¹
+fraccionado (I = ABCD, resolución IV, 50 % menos corridas), que recupera los mismos efectos principales.</p>
+<p><b>Confirmación:</b> el óptimo (Parquet + zstd + categóricos) tarda {K['observado_optimo_s']} s contra
+{K['observado_actual_s']} s de la configuración actual (<b>{K['mejora_pct']} % menos</b>, predicción {K['prediccion_tiempo_s']} s)
+y ocupa {K['tamano_optimo_mb']} MB contra {K['tamano_actual_mb']} MB, sin perder tipos.</p>
+<h3>3. Mapa multivariado de los 64 destinos</h3>
+<p>Siete variables por destino (ocupación, noches por turista, % de extranjeros, turistas por cuarto, amplitud
+estacional, tamaño y recuperación pos/pre) y tres grupos (playas del Pacífico, del Golfo y Caribe, ciudades). Mardia
+rechaza la normalidad multivariada, así que el MANOVA se lee con la traza de Pillai y se confirma por permutación.
+PCA sobre datos estandarizados: {pca_['componentes_kaiser']} componentes con valor propio mayor que 1 explican
+{100 * pca_['acumulada'][1]:.0f} % de la varianza: <b>CP1 · {pca_['nombres']['CP1']}</b> y <b>CP2 · {pca_['nombres']['CP2']}</b>.
+MANOVA: Wilks {mv_["Wilks' lambda"]['valor']}, Pillai {mv_["Pillai's trace"]['valor']} (p &lt; 0.001; permutación p =
+{lab_m['pillai_permutacion_p']}). Destinos gemelos de Manzanillo: {', '.join(g['centro'] for g in lab_m['gemelos_manzanillo'])}.</p>
+<img src="../laboratorio/img/mv_biplot.png" alt="Biplot de los 64 destinos">
+"""))
+
+fia, cd_ = calq["fiabilidad"], calq["calidad_datos"]
+S.append(("Sistema de calidad", f"""
+<p>Detalle: <code>docs/calidad/sistema-calidad.md</code> (plan SQA compacto, requerimientos verificables, ISO/IEC
+25010 y 25012, modelos de proceso, retrospectiva PSP y criterios del Sello TDL).</p>
+{tabla([
+    ["Disponibilidad (MTBF / (MTBF + MTTR))", f"{fia['disponibilidad_pct']} %", f"{fia['incidentes']} incidente en {fia['horas_observadas']} h; MTBF {fia['mtbf_horas']} h, MTTR {fia['mttr_horas']} h"],
+    ["Corridas exitosas de GitHub Actions", f"{fia['tasa_exito_pct']} %", f"{fia['exitosas']} de {fia['corridas']}"],
+    ["Vulnerabilidades en dependencias (pip-audit)", "0", "requests y pytest actualizados"],
+    ["Secretos en el historial", "0", "búsqueda en todos los commits"],
+    ["Cobertura de pruebas", "66 %", "49 pruebas, incluidas de integración de punta a punta"],
+    ["Completitud de la capa Oro (ISO 25012)", f"{cd_['completitud_oro_pct']} %", "columnas clave de destino_mes"],
+    ["Exactitud (validación cruzada)", f"{cd_['exactitud_pct_dentro_2pts']} %", f"r = {cd_['exactitud_correlacion']}"],
+    ["Consistencia con reglas de negocio", f"{cd_['consistencia_reglas_pct']} %", "ocupados ≤ disponibles, noches ≥ llegadas"],
+    ["Actualidad", f"{cd_['actualidad_rezago_meses']} meses", f"último dato {mes(cd_['ultimo_periodo'])}"],
+    ["Trazabilidad", f"{cd_['trazabilidad_pct']} %", "linaje Oro → Bronce"],
+], ["Métrica", "Valor", "Detalle"], "lrl")}
+<p><b>Auditoría.</b> Proyecto individual: no hubo auditoría cruzada con otro equipo. Se hizo una autoauditoría de los
+cuatro puntos críticos con apoyo de un asistente de IA; sus hallazgos se corrigieron (ver
+<code>docs/E4/checkin-consolidacion.pdf</code>).</p>
 """))
 
 opt = [[e(m["metrica"]), f"{m['antes']:,} {e(m['unidad'])}", f"{m['despues']:,} {e(m['unidad'])}",
@@ -358,6 +436,8 @@ comparación con «destinos gemelos» agrupados por comportamiento.</p>
 """))
 
 S.append(("Relatoría final de aprendizajes", """
+<p>La relatoría completa (cronología, decisiones, defectos, evidencias y declaración de uso de IA) está en
+<code>docs/relatoria-final.md</code>. Aquí, lo aprendido por etapa y por materia.</p>
 <p><b>E1 · Calidad.</b> Al analizar los datos encontré problemas que no esperaba: registros con más cuartos ocupados
 que disponibles, cuartos ocupados con cero turistas y más de 2,400 meses que no aparecían. Implementé una puerta de
 calidad que no borra lo que falla, sino que lo aparta con su motivo. Aprendí que antes de rellenar faltantes hay que
@@ -375,6 +455,16 @@ los reportes mensuales de 2025-2026, validarlos contra 2024 y convertir el pron�
 que transformó el proyecto en algo que un hotel podría usar. También aprendí que la automatización se rompe por
 detalles pequeños (una dependencia sin declarar, un cambio de mayúsculas en una fuente) y que las pruebas y las
 puertas de calidad son las que permiten detectarlo a tiempo.</p>
+<p><b>Ingeniería de Datos.</b> Una puerta de calidad que aparta lo que falla vale más que una que lo borra, y las
+verificaciones de esquema son parte del sistema: la corrida #7 se detuvo antes de contaminar Plata cuando el DENUE
+cambió su formato.</p>
+<p><b>Análisis Estadístico.</b> Un modelo más sofisticado no es necesariamente mejor (Holt-Winters superó a SARIMA en
+Manzanillo) y los supuestos importan: cuando no se cumplieron, las conclusiones se confirmaron con pruebas de
+permutación.</p>
+<p><b>Calidad.</b> Medir en lugar de suponer: la disponibilidad real fue 99.78 %, pero la tasa de éxito por corrida no
+alcanzó la meta por un solo incidente, algo que sólo se ve con bitácoras.</p>
+<p><b>Uso de IA.</b> Se usó Claude (Anthropic) como asistente de programación y redacción, y como revisor en la
+pre-auditoría; las decisiones, la entrevista, la verificación de resultados y los aprendizajes son del autor.</p>
 <p><b>Lo que haría distinto.</b> Validar antes la vigencia de las fuentes, probar en un entorno limpio desde el
 inicio y entrevistar a más hoteleros para validar el modelo de negocio.</p>
 """))

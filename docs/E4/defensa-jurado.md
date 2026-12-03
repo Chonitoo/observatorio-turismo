@@ -43,7 +43,7 @@ y el tablero. Cada respuesta indica dónde está la evidencia.
 | Pregunta | Respuesta | Evidencia |
 |---|---|---|
 | ¿Por qué no pronostican con la base abierta hasta 2024? | Porque pronosticaría 2025, que ya pasó. Integré el Monitoreo Hotelero 2025-2026 y lo validé contra 2024: 94.7 % de los pares coinciden ±2 pts | `reports/E4/validacion_monitoreo.json` |
-| ¿Qué tan preciso es el pronóstico? | Se valida con el último año real fuera de muestra. Error mediano de 3.5 pts, 19 % mejor que «el mismo mes del año pasado». Se publica el mejor de tres métodos por destino | `reports/E4/pronostico_metricas.json` |
+| ¿Qué tan preciso es el pronóstico? | Se valida con el último año real fuera de muestra. Error mediano de 3.4 pts, 21 % mejor que «el mismo mes del año pasado». Se publica el mejor de cuatro métodos por destino (en Manzanillo, Holt-Winters con ±3.9 pts) | `reports/E4/pronostico_metricas.json` |
 | ¿Qué pasa si una API se cae el día del demo? | Nada en el tablero: lee archivos de Oro, no APIs. El pipeline usa la última captura válida y registra la falla | [`plan-b-demo.md`](plan-b-demo.md) |
 | ¿Qué hicieron con el bloqueo 403 de DataTur? | Respetarlo. Se registra como `bloqueado`, no cambio IP ni User-Agent. La copia vigente es una descarga manual legítima, con SHA-256 | `docs/etica-datos.md` §3 |
 | ¿Hay datos personales? | Sólo en el DENUE (nombre, teléfono, correo, domicilio). Se **excluyen** 15 columnas al leer Bronce; una prueba y el publicador bloquean cualquier fuga | [`ficha-tecnica-fuentes.md`](ficha-tecnica-fuentes.md) |
@@ -56,7 +56,7 @@ y el tablero. Cada respuesta indica dónde está la evidencia.
 ## Recorrido del demo en vivo (≈ 3 min dentro del pitch de 7)
 
 1. **Primera vista** (30 s): los cinco indicadores de Manzanillo, con datos hasta septiembre 2026.
-2. **Resumen y decisión** (45 s): gráfica con el pronóstico y conclusión ejecutiva («año estable, pico en julio,
+2. **Resumen y decisión** (45 s): gráfica con el pronóstico y conclusión ejecutiva («año de crecimiento, pico en abril,
    septiembre el más bajo»).
 3. **Plan de acción** (45 s): medidas con fecha («publicar tarifas de temporada alta antes del 21 de enero»).
 4. **Mi hotel** (30 s): escribir 60 cuartos a $1,800 → ingreso esperado y camaristas.

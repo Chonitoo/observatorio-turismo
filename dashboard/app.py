@@ -321,7 +321,7 @@ with tabs[0]:
         estilo(fig, 440).update_layout(legend=dict(orientation="h", y=-0.12, x=0), margin=dict(b=40))
         st.plotly_chart(fig, width="stretch", config=CFG)
         met_d = D["met"]["por_destino"].get(destino, {})
-        st.caption(f"Método publicado: {met_d.get('metodo_publicado', 's/d')}. Elegido entre tres candidatos por su "
+        st.caption(f"Método publicado: {met_d.get('metodo_publicado', 's/d')}. Elegido entre cuatro candidatos por su "
                    f"error al pronosticar el último año real: ±{met_d.get('mae_publicado', float('nan')):.1f} puntos en "
                    f"promedio. Entrenado con {met_d.get('meses_entrenamiento', 0)} meses (2016 → {mes_txt(ULTIMO)}).")
     with cD:

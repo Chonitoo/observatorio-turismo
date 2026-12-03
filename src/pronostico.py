@@ -93,7 +93,7 @@ def pronosticar() -> dict:
         y, covid = _serie(o, centro)
         if len(y) < MIN_MESES:
             continue
-        # --- validación: último año fuera de muestra, tres candidatos
+        # --- validación: último año fuera de muestra, cuatro candidatos
         ent, prueba = y.iloc[:-HORIZONTE], y.iloc[-HORIZONTE:]
         real = prueba.to_numpy()
         p_ing_v = _ingenuo(ent, HORIZONTE)

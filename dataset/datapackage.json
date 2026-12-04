@@ -5,7 +5,7 @@
   "title": "Observatorio de Ocupación Hotelera de Colima — dataset curado",
   "description": "Ocupación hotelera mensual de 64 destinos turísticos de México (2016 al último mes publicado por SECTUR) y su pronóstico a 12 meses, con énfasis en Colima (Manzanillo y Colima capital), integrada con tipo de cambio e inflación, y oferta de hospedaje georreferenciada de Colima. Datos limpios, validados y trazables.",
   "homepage": "https://github.com/Chonitoo/observatorio-turismo",
-  "created": "2026-12-03T14:31:37Z",
+  "created": "2026-12-04T08:27:52Z",
   "contributors": [
     {
       "title": "Maximiliano Encarnación Velázquez Rodríguez",
@@ -570,8 +570,8 @@
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "description": "Tipo de cambio FIX e inflación anual (INPC) mensuales.",
-      "bytes": 5967,
-      "hash": "sha256:b0aba0eb61ff9ddd78b69ad1435a0b76b88a35c81676d7f94425c1b6748c2191",
+      "bytes": 5968,
+      "hash": "sha256:7bc4b19092f2ec864a028af17d005ba8434c0787518ddf582c07361485501cde",
       "rows": 144,
       "schema": {
         "fields": [
@@ -696,7 +696,7 @@
       "encoding": "utf-8",
       "description": "Pronóstico de ocupación a 12 meses por destino con rangos de 80 % y 95 % y método publicado.",
       "bytes": 84992,
-      "hash": "sha256:2db565f0048c41b47802360e11599384aa8b43048422b8deb085d30f1d125d1d",
+      "hash": "sha256:0db9d10fdd0c64e115386b998e37ab201bc41679a2d13de54fda2bffd29dd15f",
       "rows": 768,
       "schema": {
         "fields": [

@@ -156,16 +156,16 @@ Cozumel,2027-07,53.35,41.52,65.18,35.26,71.44,"SARIMAX(1,0,1)(0,1,1)12 + interve
 Cozumel,2027-08,46.46,34.63,58.29,28.36,64.56,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-09
 Cozumel,2027-09,38.28,26.44,50.11,20.17,56.38,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-09
 Culiacán,2026-10,37.38,32.08,42.68,29.27,45.5,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
-Culiacán,2026-11,44.08,38.78,49.37,35.96,52.19,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
-Culiacán,2026-12,29.41,24.11,34.71,21.3,37.53,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
-Culiacán,2027-01,28.01,22.72,33.31,19.9,36.13,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Culiacán,2026-11,44.07,38.78,49.37,35.96,52.19,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Culiacán,2026-12,29.41,24.11,34.71,21.3,37.52,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Culiacán,2027-01,28.02,22.72,33.31,19.9,36.13,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
 Culiacán,2027-02,36.95,31.65,42.25,28.84,45.07,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
-Culiacán,2027-03,37.9,32.6,43.2,29.78,46.01,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Culiacán,2027-03,37.9,32.6,43.2,29.79,46.01,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
 Culiacán,2027-04,35.88,30.58,41.18,27.77,44.0,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
 Culiacán,2027-05,36.7,31.4,42.0,28.58,44.81,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
 Culiacán,2027-06,38.11,32.81,43.41,30.0,46.23,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
-Culiacán,2027-07,38.3,33.0,43.6,30.19,46.41,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
-Culiacán,2027-08,41.63,36.33,46.93,33.51,49.74,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Culiacán,2027-07,38.3,33.0,43.6,30.19,46.42,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Culiacán,2027-08,41.63,36.33,46.93,33.52,49.74,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
 Culiacán,2027-09,30.84,25.54,36.14,22.72,38.95,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
 Durango,2026-10,51.04,47.01,55.07,44.87,57.22,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
 Durango,2026-11,48.04,44.01,52.07,41.87,54.22,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
@@ -293,11 +293,11 @@ Loreto,2026-05,45.03,36.49,53.56,31.95,58.1,"Holt-Winters aditivo (régimen posp
 Loreto,2026-06,39.8,31.27,48.34,26.73,52.88,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-02
 Loreto,2026-07,54.55,46.01,63.08,41.47,67.62,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-02
 Loreto,2026-08,46.57,38.03,55.11,33.5,59.64,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-02
-Loreto,2026-09,41.63,33.09,50.17,28.55,54.7,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-02
+Loreto,2026-09,41.63,33.09,50.16,28.55,54.7,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-02
 Loreto,2026-10,48.1,39.57,56.64,35.03,61.18,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-02
 Loreto,2026-11,53.04,44.51,61.58,39.97,66.12,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-02
 Loreto,2026-12,45.9,37.36,54.44,32.83,58.97,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-02
-Loreto,2027-01,43.54,35.0,52.08,30.46,56.61,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-02
+Loreto,2027-01,43.54,35.0,52.08,30.47,56.61,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-02
 Loreto,2027-02,55.35,46.82,63.89,42.28,68.43,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-02
 Los Cabos,2026-10,65.45,63.81,67.08,62.94,67.96,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
 Los Cabos,2026-11,74.24,72.61,75.88,71.74,76.75,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-09
@@ -427,10 +427,10 @@ Pachuca,2027-02,65.67,59.17,72.18,55.72,75.63,"Holt-Winters aditivo (régimen po
 Pachuca,2027-03,69.95,63.45,76.45,59.99,79.91,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
 Pachuca,2027-04,73.43,66.93,79.93,63.47,83.39,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
 Pachuca,2027-05,68.58,62.08,75.08,58.62,78.54,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
-Pachuca,2027-06,66.49,59.99,72.99,56.54,76.45,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Pachuca,2027-06,66.49,59.99,72.99,56.53,76.45,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
 Pachuca,2027-07,67.61,61.11,74.12,57.66,77.57,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
 Pachuca,2027-08,65.49,58.98,71.99,55.53,75.44,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
-Pachuca,2027-09,64.19,57.69,70.69,54.24,74.15,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Pachuca,2027-09,64.19,57.69,70.69,54.23,74.15,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
 Palenque,2026-10,36.52,31.77,41.27,29.25,43.79,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
 Palenque,2026-11,44.44,39.69,49.18,37.16,51.71,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
 Palenque,2026-12,44.06,39.31,48.81,36.79,51.33,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
@@ -443,13 +443,13 @@ Palenque,2027-06,30.88,26.13,35.63,23.61,38.15,"Holt-Winters aditivo (régimen p
 Palenque,2027-07,45.16,40.42,49.91,37.89,52.44,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
 Palenque,2027-08,44.92,40.17,49.67,37.65,52.19,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
 Palenque,2027-09,31.67,26.92,36.42,24.4,38.94,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
-Piedras Negras,2026-10,40.68,34.59,46.77,31.35,50.01,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Piedras Negras,2026-10,40.68,34.58,46.77,31.35,50.01,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
 Piedras Negras,2026-11,39.41,33.32,45.51,30.08,48.74,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
 Piedras Negras,2026-12,36.05,29.96,42.14,26.72,45.38,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
 Piedras Negras,2027-01,34.25,28.15,40.34,24.92,43.58,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
-Piedras Negras,2027-02,42.49,36.39,48.58,33.16,51.81,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Piedras Negras,2027-02,42.49,36.39,48.58,33.16,51.82,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
 Piedras Negras,2027-03,44.43,38.34,50.52,35.1,53.76,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
-Piedras Negras,2027-04,41.68,35.59,47.77,32.35,51.01,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
+Piedras Negras,2027-04,41.68,35.59,47.78,32.35,51.01,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
 Piedras Negras,2027-05,42.63,36.53,48.72,33.3,51.96,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
 Piedras Negras,2027-06,40.18,34.09,46.28,30.85,49.51,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
 Piedras Negras,2027-07,36.99,30.9,43.09,27.66,46.32,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-09
@@ -462,7 +462,7 @@ Playas de Rosarito,2027-01,22.51,14.93,30.08,10.92,34.09,"SARIMAX(1,0,1)(0,1,1)1
 Playas de Rosarito,2027-02,28.33,20.64,36.01,16.58,40.08,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-09
 Playas de Rosarito,2027-03,35.41,27.68,43.15,23.58,47.25,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-09
 Playas de Rosarito,2027-04,38.52,30.75,46.29,26.64,50.4,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-09
-Playas de Rosarito,2027-05,37.94,30.16,45.72,26.04,49.85,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-09
+Playas de Rosarito,2027-05,37.94,30.16,45.72,26.04,49.84,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-09
 Playas de Rosarito,2027-06,37.99,30.2,45.78,26.07,49.91,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-09
 Playas de Rosarito,2027-07,53.1,45.3,60.89,41.17,65.02,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-09
 Playas de Rosarito,2027-08,50.86,43.06,58.66,38.94,62.79,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-09

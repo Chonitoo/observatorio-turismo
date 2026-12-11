@@ -1,9 +1,9 @@
 {
-  "fecha_utc": "2026-12-10T04:49:09Z",
-  "duracion_s": 3.5,
+  "fecha_utc": "2026-12-11T06:53:44Z",
+  "duracion_s": 3.6,
   "fuentes": {
     "datatur": "data/bronze/datatur/Base70centros_2026-11-10_manual.csv",
-    "banxico_tipo_cambio": "data/bronze/banxico_tipo_cambio_fix/SF43718_tipo_cambio_fix_2026-12-10T044906Z.json",
+    "banxico_tipo_cambio": "data/bronze/banxico_tipo_cambio_fix/SF43718_tipo_cambio_fix_2026-12-11T065342Z.json",
     "banxico_inpc": "data/bronze/banxico_inpc/SP1_inpc_2026-12-10T044907Z.json",
     "inegi_denue_colima": "data/bronze/inegi_denue_colima/denue_06_csv_2026-11-27T214923Z.zip",
     "inegi_mg_municipios": "data/bronze/inegi_mg_municipios/mgem_06_colima_2026-11-23T022329Z.geojson"
@@ -26,8 +26,8 @@
       "fuente": "banxico_tipo_cambio",
       "etapa": "1_entrada",
       "esquema": "banxico_tipo_cambio",
-      "registros_entrada": 3002,
-      "registros_validos": 3002,
+      "registros_entrada": 3003,
+      "registros_validos": 3003,
       "registros_cuarentena": 0,
       "registros_por_regla": {}
     },

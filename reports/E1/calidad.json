@@ -1,6 +1,6 @@
 {
-  "fecha_utc": "2026-12-13T05:27:49Z",
-  "duracion_s": 4.8,
+  "fecha_utc": "2026-12-14T04:44:08Z",
+  "duracion_s": 4.0,
   "fuentes": {
     "datatur": "data/bronze/datatur/Base70centros_2026-11-10_manual.csv",
     "banxico_tipo_cambio": "data/bronze/banxico_tipo_cambio_fix/SF43718_tipo_cambio_fix_2026-12-12T065123Z.json",

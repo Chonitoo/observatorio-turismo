@@ -1,23 +1,23 @@
 {
-  "archivos": 21,
-  "registros_leidos": 4032,
+  "archivos": 22,
+  "registros_leidos": 4224,
   "puerta": {
     "fuente": "datatur_monitoreo",
     "etapa": "M_entrada",
     "esquema": "datatur_monitoreo",
-    "registros_entrada": 4032,
-    "registros_validos": 3902,
-    "registros_cuarentena": 130,
+    "registros_entrada": 4224,
+    "registros_validos": 4089,
+    "registros_cuarentena": 135,
     "registros_por_regla": {
-      "not_nullable": 127,
+      "not_nullable": 132,
       "sin cuartos disponibles": 3
     }
   },
   "centros": 64,
-  "ultimo_periodo": "2026-09",
-  "meses_recientes": 21,
+  "ultimo_periodo": "2026-10",
+  "meses_recientes": 22,
   "validacion_2024": {
-    "pares_comparados_2024": 753,
+    "pares_comparados_2024": 754,
     "diferencia_media_pts": 0.27,
     "diferencia_absoluta_mediana_pts": 0.0,
     "pct_pares_dentro_de_2pts": 94.7,

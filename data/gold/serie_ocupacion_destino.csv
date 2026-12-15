@@ -116,7 +116,7 @@ serie|Acapulco|2025-06,Acapulco,2025-06,2025,6,34.77,513990,178714.323,DataTur M
 serie|Acapulco|2025-07,Acapulco,2025-07,2025,7,40.88,532363,217629.99440000003,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_07:f7dd18d517:23
 serie|Acapulco|2025-08,Acapulco,2025-08,2025,8,57.48,553660,318243.768,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_08:d5feaa9433:23
 serie|Acapulco|2025-09,Acapulco,2025-09,2025,9,29.88,516360,154288.368,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_09:c896a77a72:23
-serie|Acapulco|2025-10,Acapulco,2025-10,2025,10,25.27,529387,133776.0949,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_10:202bd00d21:23
+serie|Acapulco|2025-10,Acapulco,2025-10,2025,10,25.27,529387,133776.0949,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_10:ec16df382a:23
 serie|Acapulco|2025-11,Acapulco,2025-11,2025,11,47.55,514770,244773.13499999998,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_11:bea713872d:23
 serie|Acapulco|2025-12,Acapulco,2025-12,2025,12,51.29,578212,296564.9348,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_12:bfe04c2592:23
 serie|Acapulco|2026-01,Acapulco,2026-01,2026,1,55.88,597928,334122.16640000005,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_01:3a9a4a4aae:23
@@ -128,6 +128,7 @@ serie|Acapulco|2026-06,Acapulco,2026-06,2026,6,38.09,584430,222609.387,DataTur M
 serie|Acapulco|2026-07,Acapulco,2026-07,2026,7,46.37,606515,281241.00549999997,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_07:f7dd18d517:23
 serie|Acapulco|2026-08,Acapulco,2026-08,2026,8,55.82,612343,341809.86260000005,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_08:d5feaa9433:23
 serie|Acapulco|2026-09,Acapulco,2026-09,2026,9,31.21,583530,182119.713,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_09:c896a77a72:23
+serie|Acapulco|2026-10,Acapulco,2026-10,2026,10,29.35,603911,177247.87850000002,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_10:ec16df382a:23
 serie|Aguascalientes|2016-01,Aguascalientes,2016-01,2016,1,43.169,136441,58900,DataTur Base70centros (datos abiertos),Aguascalientes|2016-01
 serie|Aguascalientes|2016-02,Aguascalientes,2016-02,2016,2,50.559,129792,65622,DataTur Base70centros (datos abiertos),Aguascalientes|2016-02
 serie|Aguascalientes|2016-03,Aguascalientes,2016-03,2016,3,59.784,139714,83527,DataTur Base70centros (datos abiertos),Aguascalientes|2016-03
@@ -245,7 +246,7 @@ serie|Aguascalientes|2025-06,Aguascalientes,2025-06,2025,6,49,192780,94462.2,Dat
 serie|Aguascalientes|2025-07,Aguascalientes,2025-07,2025,7,54.76,199020,108983.35199999998,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_07:f7dd18d517:48
 serie|Aguascalientes|2025-08,Aguascalientes,2025-08,2025,8,51.9,199144,103355.736,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_08:d5feaa9433:48
 serie|Aguascalientes|2025-09,Aguascalientes,2025-09,2025,9,48.62,192570,93627.53399999999,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_09:c896a77a72:48
-serie|Aguascalientes|2025-10,Aguascalientes,2025-10,2025,10,60.55,199082,120544.151,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_10:202bd00d21:48
+serie|Aguascalientes|2025-10,Aguascalientes,2025-10,2025,10,60.55,199082,120544.151,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_10:ec16df382a:48
 serie|Aguascalientes|2025-11,Aguascalientes,2025-11,2025,11,61.29,192420,117934.21800000001,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_11:bea713872d:48
 serie|Aguascalientes|2025-12,Aguascalientes,2025-12,2025,12,40.52,198586,80467.0472,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_12:bfe04c2592:50
 serie|Aguascalientes|2026-01,Aguascalientes,2026-01,2026,1,37.92,197563,74915.88960000001,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_01:3a9a4a4aae:48
@@ -257,6 +258,7 @@ serie|Aguascalientes|2026-06,Aguascalientes,2026-06,2026,6,48.47,192240,93178.72
 serie|Aguascalientes|2026-07,Aguascalientes,2026-07,2026,7,53.72,198865,106830.27799999999,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_07:f7dd18d517:48
 serie|Aguascalientes|2026-08,Aguascalientes,2026-08,2026,8,46.45,198400,92156.8,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_08:d5feaa9433:48
 serie|Aguascalientes|2026-09,Aguascalientes,2026-09,2026,9,46.28,192060,88885.368,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_09:c896a77a72:48
+serie|Aguascalientes|2026-10,Aguascalientes,2026-10,2026,10,53.2,198989,105862.14800000002,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_10:ec16df382a:48
 serie|Bahías de Huatulco|2016-01,Bahías de Huatulco,2016-01,2016,1,76.278,113150,86309,DataTur Base70centros (datos abiertos),Bahías de Huatulco|2016-01
 serie|Bahías de Huatulco|2016-02,Bahías de Huatulco,2016-02,2016,2,71.289,105850,75459,DataTur Base70centros (datos abiertos),Bahías de Huatulco|2016-02
 serie|Bahías de Huatulco|2016-03,Bahías de Huatulco,2016-03,2016,3,72.145,113148,81631,DataTur Base70centros (datos abiertos),Bahías de Huatulco|2016-03
@@ -374,7 +376,7 @@ serie|Bahías de Huatulco|2025-06,Bahías de Huatulco,2025-06,2025,6,48.13,13245
 serie|Bahías de Huatulco|2025-07,Bahías de Huatulco,2025-07,2025,7,62.16,136865,85075.28399999999,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_07:f7dd18d517:14
 serie|Bahías de Huatulco|2025-08,Bahías de Huatulco,2025-08,2025,8,60.49,136865,82789.6385,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_08:d5feaa9433:14
 serie|Bahías de Huatulco|2025-09,Bahías de Huatulco,2025-09,2025,9,45.97,125700,57784.29,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_09:c896a77a72:14
-serie|Bahías de Huatulco|2025-10,Bahías de Huatulco,2025-10,2025,10,51.55,128898,66446.919,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_10:202bd00d21:14
+serie|Bahías de Huatulco|2025-10,Bahías de Huatulco,2025-10,2025,10,51.55,128898,66446.919,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_10:ec16df382a:14
 serie|Bahías de Huatulco|2025-11,Bahías de Huatulco,2025-11,2025,11,71.04,128880,91556.352,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_11:bea713872d:14
 serie|Bahías de Huatulco|2025-12,Bahías de Huatulco,2025-12,2025,12,74.66,134633,100516.99779999998,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_12:bfe04c2592:14
 serie|Bahías de Huatulco|2026-01,Bahías de Huatulco,2026-01,2026,1,81.38,136989,111481.6482,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_01:3a9a4a4aae:14
@@ -386,6 +388,7 @@ serie|Bahías de Huatulco|2026-06,Bahías de Huatulco,2026-06,2026,6,52.5,120840
 serie|Bahías de Huatulco|2026-07,Bahías de Huatulco,2026-07,2026,7,67.9,126511,85900.96900000001,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_07:f7dd18d517:14
 serie|Bahías de Huatulco|2026-08,Bahías de Huatulco,2026-08,2026,8,68.17,126821,86453.87569999999,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_08:d5feaa9433:14
 serie|Bahías de Huatulco|2026-09,Bahías de Huatulco,2026-09,2026,9,46.82,118770,55608.114,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_09:c896a77a72:14
+serie|Bahías de Huatulco|2026-10,Bahías de Huatulco,2026-10,2026,10,54.49,123752,67432.4648,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_10:ec16df382a:14
 serie|Campeche|2016-01,Campeche,2016-01,2016,1,49.627,42856,21268,DataTur Base70centros (datos abiertos),Campeche|2016-01
 serie|Campeche|2016-02,Campeche,2016-02,2016,2,50.352,40094,20188,DataTur Base70centros (datos abiertos),Campeche|2016-02
 serie|Campeche|2016-03,Campeche,2016-03,2016,3,62.068,42842,26591,DataTur Base70centros (datos abiertos),Campeche|2016-03
@@ -503,7 +506,7 @@ serie|Campeche|2025-06,Campeche,2025-06,2025,6,41.36,58500,24195.6,DataTur Monit
 serie|Campeche|2025-07,Campeche,2025-07,2025,7,51.87,60481,31371.494699999996,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_07:f7dd18d517:49
 serie|Campeche|2025-08,Campeche,2025-08,2025,8,45.12,60357,27233.0784,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_08:d5feaa9433:49
 serie|Campeche|2025-09,Campeche,2025-09,2025,9,33.99,58500,19884.15,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_09:c896a77a72:49
-serie|Campeche|2025-10,Campeche,2025-10,2025,10,40.65,59644,24245.286,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_10:202bd00d21:49
+serie|Campeche|2025-10,Campeche,2025-10,2025,10,40.65,59644,24245.286,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_10:ec16df382a:49
 serie|Campeche|2025-11,Campeche,2025-11,2025,11,54.68,57720,31561.295999999995,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_11:bea713872d:49
 serie|Campeche|2025-12,Campeche,2025-12,2025,12,42.33,59644,25247.305200000003,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_12:bfe04c2592:51
 serie|Campeche|2026-01,Campeche,2026-01,2026,1,54.49,59644,32500.0156,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_01:3a9a4a4aae:49
@@ -515,6 +518,7 @@ serie|Campeche|2026-06,Campeche,2026-06,2026,6,30.58,57540,17595.731999999996,Da
 serie|Campeche|2026-07,Campeche,2026-07,2026,7,45.15,59644,26929.266,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_07:f7dd18d517:49
 serie|Campeche|2026-08,Campeche,2026-08,2026,8,40.99,59489,24384.541100000002,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_08:d5feaa9433:49
 serie|Campeche|2026-09,Campeche,2026-09,2026,9,34.24,57540,19701.696,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_09:c896a77a72:49
+serie|Campeche|2026-10,Campeche,2026-10,2026,10,39.08,59396,23211.9568,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_10:ec16df382a:49
 serie|Cancún|2016-01,Cancún,2016-01,2016,1,78.729,983113,773995,DataTur Base70centros (datos abiertos),Cancún|2016-01
 serie|Cancún|2016-02,Cancún,2016-02,2016,2,79.442,919263,730280,DataTur Base70centros (datos abiertos),Cancún|2016-02
 serie|Cancún|2016-03,Cancún,2016-03,2016,3,83.092,982095,816046,DataTur Base70centros (datos abiertos),Cancún|2016-03
@@ -632,7 +636,7 @@ serie|Cancún|2025-06,Cancún,2025-06,2025,6,70.96,1066620,756873.5519999999,Dat
 serie|Cancún|2025-07,Cancún,2025-07,2025,7,75.34,1102670,830751.5780000001,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_07:f7dd18d517:15
 serie|Cancún|2025-08,Cancún,2025-08,2025,8,66.75,1128741,753434.6174999999,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_08:d5feaa9433:15
 serie|Cancún|2025-09,Cancún,2025-09,2025,9,61.07,1092330,667085.931,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_09:c896a77a72:15
-serie|Cancún|2025-10,Cancún,2025-10,2025,10,65.25,1128741,736503.5025,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_10:202bd00d21:15
+serie|Cancún|2025-10,Cancún,2025-10,2025,10,65.79,1128741,742598.7039000001,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_10:ec16df382a:15
 serie|Cancún|2025-11,Cancún,2025-11,2025,11,74.02,1096560,811673.7119999999,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_11:bea713872d:15
 serie|Cancún|2025-12,Cancún,2025-12,2025,12,74.22,1154967,857216.5073999999,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_12:bfe04c2592:15
 serie|Cancún|2026-01,Cancún,2026-01,2026,1,78.27,1154967,903992.6709,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_01:3a9a4a4aae:15
@@ -644,6 +648,7 @@ serie|Cancún|2026-06,Cancún,2026-06,2026,6,66.48,1119150,744010.92,DataTur Mon
 serie|Cancún|2026-07,Cancún,2026-07,2026,7,68.33,1157106,790650.5298,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_07:f7dd18d517:15
 serie|Cancún|2026-08,Cancún,2026-08,2026,8,58.37,1157447,675601.8139,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_08:d5feaa9433:15
 serie|Cancún|2026-09,Cancún,2026-09,2026,9,56.36,1120110,631293.996,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_09:c896a77a72:15
+serie|Cancún|2026-10,Cancún,2026-10,2026,10,61.44,1157447,711135.4367999999,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_10:ec16df382a:15
 serie|Celaya|2016-01,Celaya,2016-01,2016,1,44.964,63953,28756,DataTur Base70centros (datos abiertos),Celaya|2016-01
 serie|Celaya|2016-02,Celaya,2016-02,2016,2,51.094,59827,30568,DataTur Base70centros (datos abiertos),Celaya|2016-02
 serie|Celaya|2016-03,Celaya,2016-03,2016,3,48.939,63953,31298,DataTur Base70centros (datos abiertos),Celaya|2016-03
@@ -761,7 +766,7 @@ serie|Celaya|2025-06,Celaya,2025-06,2025,6,34.53,76320,26353.296,DataTur Monitor
 serie|Celaya|2025-07,Celaya,2025-07,2025,7,37.78,77810,29396.618000000002,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_07:f7dd18d517:50
 serie|Celaya|2025-08,Celaya,2025-08,2025,8,36.22,77562,28092.9564,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_08:d5feaa9433:50
 serie|Celaya|2025-09,Celaya,2025-09,2025,9,33.91,76170,25829.247,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_09:c896a77a72:50
-serie|Celaya|2025-10,Celaya,2025-10,2025,10,38.55,75671,29171.170499999997,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_10:202bd00d21:50
+serie|Celaya|2025-10,Celaya,2025-10,2025,10,38.55,75671,29171.170499999997,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_10:ec16df382a:50
 serie|Celaya|2025-11,Celaya,2025-11,2025,11,42.82,77490,33181.218,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_11:bea713872d:50
 serie|Celaya|2025-12,Celaya,2025-12,2025,12,36.13,80042,28919.174600000002,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_12:bfe04c2592:52
 serie|Celaya|2026-01,Celaya,2026-01,2026,1,26.65,80073,21339.454499999996,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_01:3a9a4a4aae:50
@@ -773,6 +778,7 @@ serie|Celaya|2026-06,Celaya,2026-06,2026,6,37.57,75990,28549.443,DataTur Monitor
 serie|Celaya|2026-07,Celaya,2026-07,2026,7,40.46,78523,31770.405800000004,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_07:f7dd18d517:50
 serie|Celaya|2026-08,Celaya,2026-08,2026,8,36.67,78523,28794.384100000003,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_08:d5feaa9433:50
 serie|Celaya|2026-09,Celaya,2026-09,2026,9,36.82,75990,27979.518,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_09:c896a77a72:50
+serie|Celaya|2026-10,Celaya,2026-10,2026,10,42.81,78523,33615.6963,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_10:ec16df382a:50
 serie|Chihuahua|2016-01,Chihuahua,2016-01,2016,1,41.162,123069,50658,DataTur Base70centros (datos abiertos),Chihuahua|2016-01
 serie|Chihuahua|2016-02,Chihuahua,2016-02,2016,2,52.512,115094,60438,DataTur Base70centros (datos abiertos),Chihuahua|2016-02
 serie|Chihuahua|2016-03,Chihuahua,2016-03,2016,3,49.116,122976,60401,DataTur Base70centros (datos abiertos),Chihuahua|2016-03
@@ -890,7 +896,7 @@ serie|Chihuahua|2025-06,Chihuahua,2025-06,2025,6,63.76,146550,93440.28,DataTur M
 serie|Chihuahua|2025-07,Chihuahua,2025-07,2025,7,57.56,150846,86826.9576,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_07:f7dd18d517:51
 serie|Chihuahua|2025-08,Chihuahua,2025-08,2025,8,66.97,151404,101395.2588,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_08:d5feaa9433:51
 serie|Chihuahua|2025-09,Chihuahua,2025-09,2025,9,61.86,143970,89059.84200000002,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_09:c896a77a72:51
-serie|Chihuahua|2025-10,Chihuahua,2025-10,2025,10,67.36,152272,102570.4192,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_10:202bd00d21:51
+serie|Chihuahua|2025-10,Chihuahua,2025-10,2025,10,67.74,151435,102582.069,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_10:ec16df382a:51
 serie|Chihuahua|2025-11,Chihuahua,2025-11,2025,11,62.08,147330,91462.464,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_11:bea713872d:51
 serie|Chihuahua|2025-12,Chihuahua,2025-12,2025,12,53.11,152272,80871.6592,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_12:bfe04c2592:53
 serie|Chihuahua|2026-01,Chihuahua,2026-01,2026,1,45.17,152272,68781.26239999999,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_01:3a9a4a4aae:51
@@ -902,6 +908,7 @@ serie|Chihuahua|2026-06,Chihuahua,2026-06,2026,6,59.07,147360,87045.552,DataTur 
 serie|Chihuahua|2026-07,Chihuahua,2026-07,2026,7,54.9,152055,83478.19499999999,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_07:f7dd18d517:51
 serie|Chihuahua|2026-08,Chihuahua,2026-08,2026,8,62.7,152272,95474.54400000001,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_08:d5feaa9433:51
 serie|Chihuahua|2026-09,Chihuahua,2026-09,2026,9,67.7,147210,99661.17000000001,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_09:c896a77a72:51
+serie|Chihuahua|2026-10,Chihuahua,2026-10,2026,10,70.44,149916,105600.8304,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_10:ec16df382a:51
 serie|Ciudad Juárez|2016-01,Ciudad Juárez,2016-01,2016,1,56.17,129950,72993,DataTur Base70centros (datos abiertos),Ciudad Juárez|2016-01
 serie|Ciudad Juárez|2016-02,Ciudad Juárez,2016-02,2016,2,64.604,121446,78459,DataTur Base70centros (datos abiertos),Ciudad Juárez|2016-02
 serie|Ciudad Juárez|2016-03,Ciudad Juárez,2016-03,2016,3,61.862,129954,80392,DataTur Base70centros (datos abiertos),Ciudad Juárez|2016-03
@@ -1019,7 +1026,7 @@ serie|Ciudad Juárez|2025-06,Ciudad Juárez,2025-06,2025,6,68.54,136200,93351.48
 serie|Ciudad Juárez|2025-07,Ciudad Juárez,2025-07,2025,7,65.64,140802,92422.4328,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_07:f7dd18d517:86
 serie|Ciudad Juárez|2025-08,Ciudad Juárez,2025-08,2025,8,67.14,140740,94492.836,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_08:d5feaa9433:86
 serie|Ciudad Juárez|2025-09,Ciudad Juárez,2025-09,2025,9,65.23,136260,88882.398,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_09:c896a77a72:86
-serie|Ciudad Juárez|2025-10,Ciudad Juárez,2025-10,2025,10,68.18,144522,98535.0996,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_10:202bd00d21:86
+serie|Ciudad Juárez|2025-10,Ciudad Juárez,2025-10,2025,10,68.18,144522,98535.0996,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_10:ec16df382a:86
 serie|Ciudad Juárez|2025-11,Ciudad Juárez,2025-11,2025,11,67.18,139860,93957.948,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_11:bea713872d:86
 serie|Ciudad Juárez|2025-12,Ciudad Juárez,2025-12,2025,12,58.61,144336,84595.3296,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_12:bfe04c2592:88
 serie|Ciudad Juárez|2026-01,Ciudad Juárez,2026-01,2026,1,54,143623,77556.42,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_01:3a9a4a4aae:86
@@ -1031,6 +1038,7 @@ serie|Ciudad Juárez|2026-06,Ciudad Juárez,2026-06,2026,6,65.16,139860,91132.77
 serie|Ciudad Juárez|2026-07,Ciudad Juárez,2026-07,2026,7,62.2,144522,89892.68400000001,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_07:f7dd18d517:86
 serie|Ciudad Juárez|2026-08,Ciudad Juárez,2026-08,2026,8,58.09,144522,83952.8298,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_08:d5feaa9433:86
 serie|Ciudad Juárez|2026-09,Ciudad Juárez,2026-09,2026,9,50.37,139860,70447.48199999999,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_09:c896a77a72:86
+serie|Ciudad Juárez|2026-10,Ciudad Juárez,2026-10,2026,10,49.48,144522,71509.4856,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_10:ec16df382a:86
 serie|Ciudad de México|2016-01,Ciudad de México,2016-01,2016,1,61.965,1578213,977937,DataTur Base70centros (datos abiertos),Ciudad de México|2016-01
 serie|Ciudad de México|2016-02,Ciudad de México,2016-02,2016,2,68.22,1482130,1011111,DataTur Base70centros (datos abiertos),Ciudad de México|2016-02
 serie|Ciudad de México|2016-03,Ciudad de México,2016-03,2016,3,69.868,1584941,1107360,DataTur Base70centros (datos abiertos),Ciudad de México|2016-03
@@ -1148,7 +1156,7 @@ serie|Ciudad de México|2025-06,Ciudad de México,2025-06,2025,6,53.16,1831980,9
 serie|Ciudad de México|2025-07,Ciudad de México,2025-07,2025,7,56.69,1907120,1081146.3279999997,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_07:f7dd18d517:44
 serie|Ciudad de México|2025-08,Ciudad de México,2025-08,2025,8,58.55,1907585,1116891.0175,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_08:d5feaa9433:44
 serie|Ciudad de México|2025-09,Ciudad de México,2025-09,2025,9,55.72,1847190,1029254.2680000002,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_09:c896a77a72:44
-serie|Ciudad de México|2025-10,Ciudad de México,2025-10,2025,10,65.75,1908670,1254950.5250000001,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_10:202bd00d21:44
+serie|Ciudad de México|2025-10,Ciudad de México,2025-10,2025,10,65.1,1909352,1242988.1519999998,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_10:ec16df382a:44
 serie|Ciudad de México|2025-11,Ciudad de México,2025-11,2025,11,69.02,1848450,1275800.19,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_11:bea713872d:44
 serie|Ciudad de México|2025-12,Ciudad de México,2025-12,2025,12,59.62,1910065,1138780.753,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_12:bfe04c2592:46
 serie|Ciudad de México|2026-01,Ciudad de México,2026-01,2026,1,53.68,1903679,1021894.8871999999,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_01:3a9a4a4aae:44
@@ -1160,6 +1168,7 @@ serie|Ciudad de México|2026-06,Ciudad de México,2026-06,2026,6,52.66,1855200,9
 serie|Ciudad de México|2026-07,Ciudad de México,2026-07,2026,7,57.74,1915769,1106165.0206000002,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_07:f7dd18d517:44
 serie|Ciudad de México|2026-08,Ciudad de México,2026-08,2026,8,57.78,1916265,1107217.9170000001,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_08:d5feaa9433:44
 serie|Ciudad de México|2026-09,Ciudad de México,2026-09,2026,9,57.24,1859940,1064629.656,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_09:c896a77a72:44
+serie|Ciudad de México|2026-10,Ciudad de México,2026-10,2026,10,63.95,1922217,1229257.7715,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_10:ec16df382a:44
 serie|Coatzacoalcos|2016-01,Coatzacoalcos,2016-01,2016,1,47.301,49705,23511,DataTur Base70centros (datos abiertos),Coatzacoalcos|2016-01
 serie|Coatzacoalcos|2016-02,Coatzacoalcos,2016-02,2016,2,48.586,51762,25149,DataTur Base70centros (datos abiertos),Coatzacoalcos|2016-02
 serie|Coatzacoalcos|2016-03,Coatzacoalcos,2016-03,2016,3,51.224,55296,28325,DataTur Base70centros (datos abiertos),Coatzacoalcos|2016-03
@@ -1277,7 +1286,7 @@ serie|Coatzacoalcos|2025-06,Coatzacoalcos,2025-06,2025,6,57.41,58320,33481.51199
 serie|Coatzacoalcos|2025-07,Coatzacoalcos,2025-07,2025,7,55.01,60264,33151.22640000001,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_07:f7dd18d517:52
 serie|Coatzacoalcos|2025-08,Coatzacoalcos,2025-08,2025,8,56.73,61039,34627.42469999999,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_08:d5feaa9433:52
 serie|Coatzacoalcos|2025-09,Coatzacoalcos,2025-09,2025,9,47.79,59070,28229.553,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_09:c896a77a72:52
-serie|Coatzacoalcos|2025-10,Coatzacoalcos,2025-10,2025,10,48.24,61070,29460.167999999998,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_10:202bd00d21:52
+serie|Coatzacoalcos|2025-10,Coatzacoalcos,2025-10,2025,10,48.24,61070,29460.167999999998,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_10:ec16df382a:52
 serie|Coatzacoalcos|2025-11,Coatzacoalcos,2025-11,2025,11,49.68,55170,27408.456000000002,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_11:bea713872d:52
 serie|Coatzacoalcos|2025-12,Coatzacoalcos,2025-12,2025,12,40.01,54219,21693.021899999996,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_12:bfe04c2592:54
 serie|Coatzacoalcos|2026-01,Coatzacoalcos,2026-01,2026,1,43.49,58311,25359.4539,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_01:3a9a4a4aae:52
@@ -1289,6 +1298,7 @@ serie|Coatzacoalcos|2026-06,Coatzacoalcos,2026-06,2026,6,50.73,52470,26618.031,D
 serie|Coatzacoalcos|2026-07,Coatzacoalcos,2026-07,2026,7,52.72,54219,28584.2568,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_07:f7dd18d517:52
 serie|Coatzacoalcos|2026-08,Coatzacoalcos,2026-08,2026,8,50.45,54436,27462.962000000003,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_08:d5feaa9433:52
 serie|Coatzacoalcos|2026-09,Coatzacoalcos,2026-09,2026,9,37.5,52650,19743.75,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_09:c896a77a72:52
+serie|Coatzacoalcos|2026-10,Coatzacoalcos,2026-10,2026,10,42.46,54436,23113.5256,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_10:ec16df382a:52
 serie|Colima|2016-01,Colima,2016-01,2016,1,50.923,29295,14918,DataTur Base70centros (datos abiertos),Colima|2016-01
 serie|Colima|2016-02,Colima,2016-02,2016,2,43.164,27405,11829,DataTur Base70centros (datos abiertos),Colima|2016-02
 serie|Colima|2016-03,Colima,2016-03,2016,3,47.721,29295,13980,DataTur Base70centros (datos abiertos),Colima|2016-03
@@ -1406,7 +1416,7 @@ serie|Colima|2025-06,Colima,2025-06,2025,6,44.72,34860,15589.392,DataTur Monitor
 serie|Colima|2025-07,Colima,2025-07,2025,7,41.54,36022,14963.5388,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_07:f7dd18d517:53
 serie|Colima|2025-08,Colima,2025-08,2025,8,42.2,36022,15201.284000000001,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_08:d5feaa9433:53
 serie|Colima|2025-09,Colima,2025-09,2025,9,36.91,34860,12866.826,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_09:c896a77a72:53
-serie|Colima|2025-10,Colima,2025-10,2025,10,40.42,36022,14560.092400000001,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_10:202bd00d21:53
+serie|Colima|2025-10,Colima,2025-10,2025,10,40.42,36022,14560.092400000001,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_10:ec16df382a:53
 serie|Colima|2025-11,Colima,2025-11,2025,11,52.26,34860,18217.835999999996,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_11:bea713872d:53
 serie|Colima|2025-12,Colima,2025-12,2025,12,45.19,35991,16264.3329,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_12:bfe04c2592:55
 serie|Colima|2026-01,Colima,2026-01,2026,1,62.39,33883,21139.6037,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_01:3a9a4a4aae:53
@@ -1418,6 +1428,7 @@ serie|Colima|2026-06,Colima,2026-06,2026,6,48.85,29730,14523.105,DataTur Monitor
 serie|Colima|2026-07,Colima,2026-07,2026,7,50.98,30721,15661.565799999998,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_07:f7dd18d517:53
 serie|Colima|2026-08,Colima,2026-08,2026,8,34.34,44392,15244.212800000003,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_08:d5feaa9433:53
 serie|Colima|2026-09,Colima,2026-09,2026,9,45.88,29730,13640.124000000002,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_09:c896a77a72:53
+serie|Colima|2026-10,Colima,2026-10,2026,10,61.38,30721,18856.5498,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_10:ec16df382a:53
 serie|Comitán de Domínguez|2016-01,Comitán de Domínguez,2016-01,2016,1,33.315,22137,7375,DataTur Base70centros (datos abiertos),Comitán de Domínguez|2016-01
 serie|Comitán de Domínguez|2016-02,Comitán de Domínguez,2016-02,2016,2,27.442,20735,5690,DataTur Base70centros (datos abiertos),Comitán de Domínguez|2016-02
 serie|Comitán de Domínguez|2016-03,Comitán de Domínguez,2016-03,2016,3,45.432,22134,10056,DataTur Base70centros (datos abiertos),Comitán de Domínguez|2016-03
@@ -1535,7 +1546,7 @@ serie|Comitán de Domínguez|2025-06,Comitán de Domínguez,2025-06,2025,6,20.47
 serie|Comitán de Domínguez|2025-07,Comitán de Domínguez,2025-07,2025,7,26.5,42811,11344.915,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_07:f7dd18d517:54
 serie|Comitán de Domínguez|2025-08,Comitán de Domínguez,2025-08,2025,8,26.59,42842,11391.687800000002,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_08:d5feaa9433:54
 serie|Comitán de Domínguez|2025-09,Comitán de Domínguez,2025-09,2025,9,23.56,41460,9767.975999999999,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_09:c896a77a72:54
-serie|Comitán de Domínguez|2025-10,Comitán de Domínguez,2025-10,2025,10,25.29,42842,10834.741800000002,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_10:202bd00d21:54
+serie|Comitán de Domínguez|2025-10,Comitán de Domínguez,2025-10,2025,10,25.29,42842,10834.741800000002,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_10:ec16df382a:54
 serie|Comitán de Domínguez|2025-11,Comitán de Domínguez,2025-11,2025,11,26.69,41460,11065.674,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_11:bea713872d:54
 serie|Comitán de Domínguez|2025-12,Comitán de Domínguez,2025-12,2025,12,33.36,42842,14292.0912,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_12:bfe04c2592:56
 serie|Comitán de Domínguez|2026-01,Comitán de Domínguez,2026-01,2026,1,22.15,42842,9489.502999999999,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_01:3a9a4a4aae:54
@@ -1547,6 +1558,7 @@ serie|Comitán de Domínguez|2026-06,Comitán de Domínguez,2026-06,2026,6,23.28
 serie|Comitán de Domínguez|2026-07,Comitán de Domínguez,2026-07,2026,7,31.25,42811,13378.4375,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_07:f7dd18d517:54
 serie|Comitán de Domínguez|2026-08,Comitán de Domínguez,2026-08,2026,8,30.46,45570,13880.622,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_08:d5feaa9433:54
 serie|Comitán de Domínguez|2026-09,Comitán de Domínguez,2026-09,2026,9,21.54,42480,9150.192,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_09:c896a77a72:54
+serie|Comitán de Domínguez|2026-10,Comitán de Domínguez,2026-10,2026,10,21.53,43927,9457.483100000001,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_10:ec16df382a:54
 serie|Cozumel|2016-01,Cozumel,2016-01,2016,1,62.427,133982,83641,DataTur Base70centros (datos abiertos),Cozumel|2016-01
 serie|Cozumel|2016-02,Cozumel,2016-02,2016,2,71.29,125338,89353,DataTur Base70centros (datos abiertos),Cozumel|2016-02
 serie|Cozumel|2016-03,Cozumel,2016-03,2016,3,70.906,133765,94848,DataTur Base70centros (datos abiertos),Cozumel|2016-03
@@ -1664,7 +1676,7 @@ serie|Cozumel|2025-06,Cozumel,2025-06,2025,6,46.54,155310,72281.27399999999,Data
 serie|Cozumel|2025-07,Cozumel,2025-07,2025,7,54.91,160487,88123.41169999998,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_07:f7dd18d517:24
 serie|Cozumel|2025-08,Cozumel,2025-08,2025,8,51.34,160487,82394.02580000002,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_08:d5feaa9433:24
 serie|Cozumel|2025-09,Cozumel,2025-09,2025,9,40.55,155310,62978.204999999994,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_09:c896a77a72:24
-serie|Cozumel|2025-10,Cozumel,2025-10,2025,10,43.93,160487,70501.9391,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_10:202bd00d21:24
+serie|Cozumel|2025-10,Cozumel,2025-10,2025,10,44.01,160487,70630.3287,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_10:ec16df382a:24
 serie|Cozumel|2025-11,Cozumel,2025-11,2025,11,58.96,155310,91570.776,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_11:bea713872d:24
 serie|Cozumel|2025-12,Cozumel,2025-12,2025,12,59.7,160487,95810.739,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_12:bfe04c2592:24
 serie|Cozumel|2026-01,Cozumel,2026-01,2026,1,66.52,158503,105436.1956,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_01:3a9a4a4aae:24
@@ -1676,6 +1688,7 @@ serie|Cozumel|2026-06,Cozumel,2026-06,2026,6,45.65,153390,70022.535,DataTur Moni
 serie|Cozumel|2026-07,Cozumel,2026-07,2026,7,52.62,158503,83404.27859999999,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_07:f7dd18d517:24
 serie|Cozumel|2026-08,Cozumel,2026-08,2026,8,46.21,155186,71711.45060000001,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_08:d5feaa9433:24
 serie|Cozumel|2026-09,Cozumel,2026-09,2026,9,38.57,153390,59162.523,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_09:c896a77a72:24
+serie|Cozumel|2026-10,Cozumel,2026-10,2026,10,44.22,158503,70090.0266,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_10:ec16df382a:24
 serie|Culiacán|2016-01,Culiacán,2016-01,2016,1,37.754,76084,28725,DataTur Base70centros (datos abiertos),Culiacán|2016-01
 serie|Culiacán|2016-02,Culiacán,2016-02,2016,2,49.053,71670,35156,DataTur Base70centros (datos abiertos),Culiacán|2016-02
 serie|Culiacán|2016-03,Culiacán,2016-03,2016,3,42.448,76229,32358,DataTur Base70centros (datos abiertos),Culiacán|2016-03
@@ -1793,6 +1806,7 @@ serie|Culiacán|2025-06,Culiacán,2025-06,2025,6,45.76,84930,38863.968,DataTur M
 serie|Culiacán|2025-07,Culiacán,2025-07,2025,7,44.41,87761,38974.660099999994,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_07:f7dd18d517:55
 serie|Culiacán|2025-08,Culiacán,2025-08,2025,8,44.48,87761,39036.0928,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_08:d5feaa9433:55
 serie|Culiacán|2025-09,Culiacán,2025-09,2025,9,33.28,84930,28264.703999999998,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_09:c896a77a72:55
+serie|Culiacán|2025-10,Culiacán,2025-10,2025,10,35.35,88164,31165.974000000006,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_10:ec16df382a:55
 serie|Culiacán|2025-11,Culiacán,2025-11,2025,11,42.65,75000,31987.5,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_11:bea713872d:55
 serie|Culiacán|2025-12,Culiacán,2025-12,2025,12,29.33,88195,25867.5935,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_12:bfe04c2592:57
 serie|Culiacán|2026-01,Culiacán,2026-01,2026,1,36.49,88040,32125.796000000002,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_01:3a9a4a4aae:55
@@ -1804,6 +1818,7 @@ serie|Culiacán|2026-06,Culiacán,2026-06,2026,6,40.25,84930,34184.325,DataTur M
 serie|Culiacán|2026-07,Culiacán,2026-07,2026,7,34.22,87761,30031.8142,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_07:f7dd18d517:55
 serie|Culiacán|2026-08,Culiacán,2026-08,2026,8,45.14,87761,39615.31540000001,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_08:d5feaa9433:55
 serie|Culiacán|2026-09,Culiacán,2026-09,2026,9,30.32,84930,25750.776,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_09:c896a77a72:55
+serie|Culiacán|2026-10,Culiacán,2026-10,2026,10,36,88195,31750.2,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_10:ec16df382a:55
 serie|Durango|2016-01,Durango,2016-01,2016,1,48.867,53226,26010,DataTur Base70centros (datos abiertos),Durango|2016-01
 serie|Durango|2016-02,Durango,2016-02,2016,2,58.111,49805,28942,DataTur Base70centros (datos abiertos),Durango|2016-02
 serie|Durango|2016-03,Durango,2016-03,2016,3,64.814,52800,34222,DataTur Base70centros (datos abiertos),Durango|2016-03
@@ -1921,7 +1936,7 @@ serie|Durango|2025-06,Durango,2025-06,2025,6,47.59,58050,27625.995000000003,Data
 serie|Durango|2025-07,Durango,2025-07,2025,7,61.94,61194,37903.5636,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_07:f7dd18d517:56
 serie|Durango|2025-08,Durango,2025-08,2025,8,56.88,61318,34877.6784,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_08:d5feaa9433:56
 serie|Durango|2025-09,Durango,2025-09,2025,9,51.16,56490,28900.283999999996,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_09:c896a77a72:56
-serie|Durango|2025-10,Durango,2025-10,2025,10,49.81,58869,29322.648900000004,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_10:202bd00d21:56
+serie|Durango|2025-10,Durango,2025-10,2025,10,49.81,58869,29322.648900000004,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_10:ec16df382a:56
 serie|Durango|2025-11,Durango,2025-11,2025,11,46.98,56970,26764.506,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_11:bea713872d:56
 serie|Durango|2025-12,Durango,2025-12,2025,12,44.08,57412,25307.2096,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_12:bfe04c2592:58
 serie|Durango|2026-01,Durango,2026-01,2026,1,41.08,57474,23610.319199999998,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_01:3a9a4a4aae:56
@@ -1933,6 +1948,7 @@ serie|Durango|2026-06,Durango,2026-06,2026,6,46.21,55560,25674.276,DataTur Monit
 serie|Durango|2026-07,Durango,2026-07,2026,7,59.82,57474,34380.9468,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_07:f7dd18d517:56
 serie|Durango|2026-08,Durango,2026-08,2026,8,62.41,57598,35946.9118,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_08:d5feaa9433:56
 serie|Durango|2026-09,Durango,2026-09,2026,9,48.1,55620,26753.220000000005,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_09:c896a77a72:56
+serie|Durango|2026-10,Durango,2026-10,2026,10,49.69,57474,28558.830599999998,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_10:ec16df382a:56
 serie|El Fuerte|2016-01,El Fuerte,2016-01,2016,1,19.004,12245,2327,DataTur Base70centros (datos abiertos),El Fuerte|2016-01
 serie|El Fuerte|2016-02,El Fuerte,2016-02,2016,2,18.429,11455,2111,DataTur Base70centros (datos abiertos),El Fuerte|2016-02
 serie|El Fuerte|2016-03,El Fuerte,2016-03,2016,3,39.91,12245,4887,DataTur Base70centros (datos abiertos),El Fuerte|2016-03
@@ -2037,6 +2053,7 @@ serie|El Fuerte|2025-06,El Fuerte,2025-06,2025,6,26.27,12720,3341.544,DataTur Mo
 serie|El Fuerte|2025-07,El Fuerte,2025-07,2025,7,23.87,13516,3226.2692000000006,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_07:f7dd18d517:57
 serie|El Fuerte|2025-08,El Fuerte,2025-08,2025,8,17.69,12989,2297.7541,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_08:d5feaa9433:57
 serie|El Fuerte|2025-09,El Fuerte,2025-09,2025,9,21.4,13080,2799.12,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_09:c896a77a72:57
+serie|El Fuerte|2025-10,El Fuerte,2025-10,2025,10,31.52,13547,4270.0144,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_10:ec16df382a:57
 serie|El Fuerte|2026-02,El Fuerte,2026-02,2026,2,16.34,13384,2186.9456,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_02:27f9948870:57
 serie|El Fuerte|2026-03,El Fuerte,2026-03,2026,3,26.79,14973,4011.266699999999,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_03:81a3fa44e2:57
 serie|El Fuerte|2026-04,El Fuerte,2026-04,2026,4,30.3,14430,4372.29,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_04:ec005b51bc:57
@@ -2045,6 +2062,7 @@ serie|El Fuerte|2026-06,El Fuerte,2026-06,2026,6,24.03,13800,3316.1400000000003,
 serie|El Fuerte|2026-07,El Fuerte,2026-07,2026,7,35.25,14384,5070.36,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_07:f7dd18d517:57
 serie|El Fuerte|2026-08,El Fuerte,2026-08,2026,8,28.24,14911,4210.8664,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_08:d5feaa9433:57
 serie|El Fuerte|2026-09,El Fuerte,2026-09,2026,9,38.71,14400,5574.24,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_09:c896a77a72:57
+serie|El Fuerte|2026-10,El Fuerte,2026-10,2026,10,32.24,14973,4827.2952000000005,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_10:ec16df382a:57
 serie|Guadalajara|2016-01,Guadalajara,2016-01,2016,1,43.651,557800,243483,DataTur Base70centros (datos abiertos),Guadalajara|2016-01
 serie|Guadalajara|2016-02,Guadalajara,2016-02,2016,2,49.837,530509,264389,DataTur Base70centros (datos abiertos),Guadalajara|2016-02
 serie|Guadalajara|2016-03,Guadalajara,2016-03,2016,3,57.082,565844,322997,DataTur Base70centros (datos abiertos),Guadalajara|2016-03
@@ -2162,7 +2180,7 @@ serie|Guadalajara|2025-06,Guadalajara,2025-06,2025,6,56.22,679110,381795.6420000
 serie|Guadalajara|2025-07,Guadalajara,2025-07,2025,7,56.3,700445,394350.535,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_07:f7dd18d517:45
 serie|Guadalajara|2025-08,Guadalajara,2025-08,2025,8,54.71,700197,383077.7787,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_08:d5feaa9433:45
 serie|Guadalajara|2025-09,Guadalajara,2025-09,2025,9,50.38,681300,343238.94,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_09:c896a77a72:45
-serie|Guadalajara|2025-10,Guadalajara,2025-10,2025,10,57.32,704909,404053.8388,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_10:202bd00d21:45
+serie|Guadalajara|2025-10,Guadalajara,2025-10,2025,10,57.32,704909,404053.8388,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_10:ec16df382a:45
 serie|Guadalajara|2025-11,Guadalajara,2025-11,2025,11,59.66,681210,406409.886,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_11:bea713872d:45
 serie|Guadalajara|2025-12,Guadalajara,2025-12,2025,12,47.59,703979,335023.60610000003,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_12:bfe04c2592:47
 serie|Guadalajara|2026-01,Guadalajara,2026-01,2026,1,42.63,703390,299855.157,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_01:3a9a4a4aae:45
@@ -2174,6 +2192,7 @@ serie|Guadalajara|2026-06,Guadalajara,2026-06,2026,6,53.27,863310,459885.2370000
 serie|Guadalajara|2026-07,Guadalajara,2026-07,2026,7,57.22,891250,509973.25,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_07:f7dd18d517:45
 serie|Guadalajara|2026-08,Guadalajara,2026-08,2026,8,52.02,892273,464160.4146,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_08:d5feaa9433:45
 serie|Guadalajara|2026-09,Guadalajara,2026-09,2026,9,50.72,862950,437688.24,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_09:c896a77a72:45
+serie|Guadalajara|2026-10,Guadalajara,2026-10,2026,10,56.65,891715,505156.5475,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_10:ec16df382a:45
 serie|Guanajuato|2016-01,Guanajuato,2016-01,2016,1,35.84,92411,33120,DataTur Base70centros (datos abiertos),Guanajuato|2016-01
 serie|Guanajuato|2016-02,Guanajuato,2016-02,2016,2,29.483,86449,25488,DataTur Base70centros (datos abiertos),Guanajuato|2016-02
 serie|Guanajuato|2016-03,Guanajuato,2016-03,2016,3,47.336,92402,43739,DataTur Base70centros (datos abiertos),Guanajuato|2016-03
@@ -2291,7 +2310,7 @@ serie|Guanajuato|2025-06,Guanajuato,2025-06,2025,6,29.78,108210,32224.9380000000
 serie|Guanajuato|2025-07,Guanajuato,2025-07,2025,7,40.32,110267,44459.6544,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_07:f7dd18d517:58
 serie|Guanajuato|2025-08,Guanajuato,2025-08,2025,8,34.51,111693,38545.2543,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_08:d5feaa9433:58
 serie|Guanajuato|2025-09,Guanajuato,2025-09,2025,9,34.55,108120,37355.46,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_09:c896a77a72:58
-serie|Guanajuato|2025-10,Guanajuato,2025-10,2025,10,52.41,110081,57693.452099999995,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_10:202bd00d21:58
+serie|Guanajuato|2025-10,Guanajuato,2025-10,2025,10,52.41,110081,57693.452099999995,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_10:ec16df382a:58
 serie|Guanajuato|2025-11,Guanajuato,2025-11,2025,11,53.23,106650,56769.795,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_11:bea713872d:58
 serie|Guanajuato|2025-12,Guanajuato,2025-12,2025,12,37.13,110174,40907.6062,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_12:bfe04c2592:60
 serie|Guanajuato|2026-01,Guanajuato,2026-01,2026,1,32.35,110143,35631.260500000004,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_01:3a9a4a4aae:58
@@ -2303,6 +2322,7 @@ serie|Guanajuato|2026-06,Guanajuato,2026-06,2026,6,28.96,106320,30790.272,DataTu
 serie|Guanajuato|2026-07,Guanajuato,2026-07,2026,7,39.99,110174,44058.58260000001,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_07:f7dd18d517:58
 serie|Guanajuato|2026-08,Guanajuato,2026-08,2026,8,39.14,110236,43146.3704,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_08:d5feaa9433:58
 serie|Guanajuato|2026-09,Guanajuato,2026-09,2026,9,38.18,107370,40993.865999999995,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_09:c896a77a72:58
+serie|Guanajuato|2026-10,Guanajuato,2026-10,2026,10,55.4,110980,61482.91999999999,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_10:ec16df382a:58
 serie|Hermosillo|2016-01,Hermosillo,2016-01,2016,1,43.657,85924,37512,DataTur Base70centros (datos abiertos),Hermosillo|2016-01
 serie|Hermosillo|2016-02,Hermosillo,2016-02,2016,2,50.457,80372,40553,DataTur Base70centros (datos abiertos),Hermosillo|2016-02
 serie|Hermosillo|2016-03,Hermosillo,2016-03,2016,3,54.861,85904,47128,DataTur Base70centros (datos abiertos),Hermosillo|2016-03
@@ -2420,7 +2440,7 @@ serie|Hermosillo|2025-06,Hermosillo,2025-06,2025,6,56.94,92820,52851.708,DataTur
 serie|Hermosillo|2025-07,Hermosillo,2025-07,2025,7,51.67,95914,49558.7638,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_07:f7dd18d517:59
 serie|Hermosillo|2025-08,Hermosillo,2025-08,2025,8,46.56,95914,44657.558399999994,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_08:d5feaa9433:59
 serie|Hermosillo|2025-09,Hermosillo,2025-09,2025,9,53.29,92820,49463.778000000006,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_09:c896a77a72:59
-serie|Hermosillo|2025-10,Hermosillo,2025-10,2025,10,65.15,95914,62487.971000000005,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_10:202bd00d21:59
+serie|Hermosillo|2025-10,Hermosillo,2025-10,2025,10,65.15,95914,62487.971000000005,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_10:ec16df382a:59
 serie|Hermosillo|2025-11,Hermosillo,2025-11,2025,11,65.58,70680,46351.943999999996,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_11:bea713872d:59
 serie|Hermosillo|2025-12,Hermosillo,2025-12,2025,12,55.82,95914,53539.194800000005,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_12:bfe04c2592:61
 serie|Hermosillo|2026-01,Hermosillo,2026-01,2026,1,49.65,95914,47621.301,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_01:3a9a4a4aae:59
@@ -2432,6 +2452,7 @@ serie|Hermosillo|2026-06,Hermosillo,2026-06,2026,6,53.43,92820,49593.726,DataTur
 serie|Hermosillo|2026-07,Hermosillo,2026-07,2026,7,47.64,95914,45693.4296,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_07:f7dd18d517:59
 serie|Hermosillo|2026-08,Hermosillo,2026-08,2026,8,38.2,125736,48031.152,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_08:d5feaa9433:59
 serie|Hermosillo|2026-09,Hermosillo,2026-09,2026,9,53.96,94980,51251.208,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_09:c896a77a72:59
+serie|Hermosillo|2026-10,Hermosillo,2026-10,2026,10,56.61,98146,55560.45060000001,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_10:ec16df382a:59
 serie|Irapuato|2016-01,Irapuato,2016-01,2016,1,49.52,53940,26711,DataTur Base70centros (datos abiertos),Irapuato|2016-01
 serie|Irapuato|2016-02,Irapuato,2016-02,2016,2,51.033,50460,25751,DataTur Base70centros (datos abiertos),Irapuato|2016-02
 serie|Irapuato|2016-03,Irapuato,2016-03,2016,3,53.721,53940,28977,DataTur Base70centros (datos abiertos),Irapuato|2016-03
@@ -2549,7 +2570,7 @@ serie|Irapuato|2025-06,Irapuato,2025-06,2025,6,34.73,83430,28975.238999999994,Da
 serie|Irapuato|2025-07,Irapuato,2025-07,2025,7,36.58,86211,31535.983799999998,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_07:f7dd18d517:60
 serie|Irapuato|2025-08,Irapuato,2025-08,2025,8,39.66,86211,34191.28259999999,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_08:d5feaa9433:60
 serie|Irapuato|2025-09,Irapuato,2025-09,2025,9,32.95,83430,27490.185,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_09:c896a77a72:60
-serie|Irapuato|2025-10,Irapuato,2025-10,2025,10,32.42,86211,27949.606200000002,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_10:202bd00d21:60
+serie|Irapuato|2025-10,Irapuato,2025-10,2025,10,32.42,86211,27949.606200000002,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_10:ec16df382a:60
 serie|Irapuato|2025-11,Irapuato,2025-11,2025,11,43.91,83400,36620.939999999995,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_11:bea713872d:60
 serie|Irapuato|2025-12,Irapuato,2025-12,2025,12,29.16,86180,25130.088,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_12:bfe04c2592:62
 serie|Irapuato|2026-01,Irapuato,2026-01,2026,1,29.08,86180,25061.144,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_01:3a9a4a4aae:60
@@ -2561,6 +2582,7 @@ serie|Irapuato|2026-06,Irapuato,2026-06,2026,6,35.64,86400,30792.96,DataTur Moni
 serie|Irapuato|2026-07,Irapuato,2026-07,2026,7,35.48,89125,31621.549999999996,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_07:f7dd18d517:60
 serie|Irapuato|2026-08,Irapuato,2026-08,2026,8,29.72,89280,26534.015999999996,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_08:d5feaa9433:60
 serie|Irapuato|2026-09,Irapuato,2026-09,2026,9,32.64,86430,28210.752,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_09:c896a77a72:60
+serie|Irapuato|2026-10,Irapuato,2026-10,2026,10,34.29,89280,30614.111999999997,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_10:ec16df382a:60
 serie|Isla Mujeres|2016-01,Isla Mujeres,2016-01,2016,1,64.837,36208,23476,DataTur Base70centros (datos abiertos),Isla Mujeres|2016-01
 serie|Isla Mujeres|2016-02,Isla Mujeres,2016-02,2016,2,76.116,33872,25782,DataTur Base70centros (datos abiertos),Isla Mujeres|2016-02
 serie|Isla Mujeres|2016-03,Isla Mujeres,2016-03,2016,3,69.121,38719,26763,DataTur Base70centros (datos abiertos),Isla Mujeres|2016-03
@@ -2678,7 +2700,7 @@ serie|Isla Mujeres|2025-06,Isla Mujeres,2025-06,2025,6,42.3,49170,20798.91,DataT
 serie|Isla Mujeres|2025-07,Isla Mujeres,2025-07,2025,7,49.35,50778,25058.943,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_07:f7dd18d517:31
 serie|Isla Mujeres|2025-08,Isla Mujeres,2025-08,2025,8,45.31,66247,30016.5157,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_08:d5feaa9433:31
 serie|Isla Mujeres|2025-09,Isla Mujeres,2025-09,2025,9,24.91,64080,15962.328,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_09:c896a77a72:31
-serie|Isla Mujeres|2025-10,Isla Mujeres,2025-10,2025,10,36.27,66061,23960.3247,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_10:202bd00d21:31
+serie|Isla Mujeres|2025-10,Isla Mujeres,2025-10,2025,10,36.27,66061,23960.3247,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_10:ec16df382a:31
 serie|Isla Mujeres|2025-11,Isla Mujeres,2025-11,2025,11,41.77,50790,21214.983,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_11:bea713872d:31
 serie|Isla Mujeres|2025-12,Isla Mujeres,2025-12,2025,12,55.2,52483,28970.616,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_12:bfe04c2592:31
 serie|Isla Mujeres|2026-01,Isla Mujeres,2026-01,2026,1,47.85,66247,31699.189500000004,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_01:3a9a4a4aae:31
@@ -2690,6 +2712,7 @@ serie|Isla Mujeres|2026-06,Isla Mujeres,2026-06,2026,6,51.27,64110,32869.197,Dat
 serie|Isla Mujeres|2026-07,Isla Mujeres,2026-07,2026,7,55.07,66216,36465.1512,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_07:f7dd18d517:31
 serie|Isla Mujeres|2026-08,Isla Mujeres,2026-08,2026,8,50.46,70029,35336.633400000006,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_08:d5feaa9433:31
 serie|Isla Mujeres|2026-09,Isla Mujeres,2026-09,2026,9,24.42,67770,16549.434,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_09:c896a77a72:31
+serie|Isla Mujeres|2026-10,Isla Mujeres,2026-10,2026,10,32.57,69843,22747.8651,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_10:ec16df382a:31
 serie|Ixtapa - Zihuatanejo|2016-01,Ixtapa - Zihuatanejo,2016-01,2016,1,77.298,160924,124391,DataTur Base70centros (datos abiertos),Ixtapa - Zihuatanejo|2016-01
 serie|Ixtapa - Zihuatanejo|2016-02,Ixtapa - Zihuatanejo,2016-02,2016,2,79.59,150497,119780,DataTur Base70centros (datos abiertos),Ixtapa - Zihuatanejo|2016-02
 serie|Ixtapa - Zihuatanejo|2016-03,Ixtapa - Zihuatanejo,2016-03,2016,3,69.262,164944,114244,DataTur Base70centros (datos abiertos),Ixtapa - Zihuatanejo|2016-03
@@ -2807,7 +2830,7 @@ serie|Ixtapa - Zihuatanejo|2025-06,Ixtapa - Zihuatanejo,2025-06,2025,6,55.46,204
 serie|Ixtapa - Zihuatanejo|2025-07,Ixtapa - Zihuatanejo,2025-07,2025,7,64.61,225835,145911.99349999998,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_07:f7dd18d517:16
 serie|Ixtapa - Zihuatanejo|2025-08,Ixtapa - Zihuatanejo,2025-08,2025,8,63.13,210738,133038.8994,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_08:d5feaa9433:16
 serie|Ixtapa - Zihuatanejo|2025-09,Ixtapa - Zihuatanejo,2025-09,2025,9,44.15,204180,90145.47,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_09:c896a77a72:16
-serie|Ixtapa - Zihuatanejo|2025-10,Ixtapa - Zihuatanejo,2025-10,2025,10,51.86,226145,117278.79699999998,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_10:202bd00d21:16
+serie|Ixtapa - Zihuatanejo|2025-10,Ixtapa - Zihuatanejo,2025-10,2025,10,51.86,226145,117278.79699999998,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_10:ec16df382a:16
 serie|Ixtapa - Zihuatanejo|2025-11,Ixtapa - Zihuatanejo,2025-11,2025,11,64.11,218880,140323.96800000002,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_11:bea713872d:16
 serie|Ixtapa - Zihuatanejo|2025-12,Ixtapa - Zihuatanejo,2025-12,2025,12,69.05,226207,156195.93349999998,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_12:bfe04c2592:16
 serie|Ixtapa - Zihuatanejo|2026-01,Ixtapa - Zihuatanejo,2026-01,2026,1,68.49,224657,153867.5793,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_01:3a9a4a4aae:16
@@ -2819,6 +2842,7 @@ serie|Ixtapa - Zihuatanejo|2026-06,Ixtapa - Zihuatanejo,2026-06,2026,6,48.08,239
 serie|Ixtapa - Zihuatanejo|2026-07,Ixtapa - Zihuatanejo,2026-07,2026,7,57.63,248062,142958.1306,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_07:f7dd18d517:16
 serie|Ixtapa - Zihuatanejo|2026-08,Ixtapa - Zihuatanejo,2026-08,2026,8,61.6,247969,152748.904,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_08:d5feaa9433:16
 serie|Ixtapa - Zihuatanejo|2026-09,Ixtapa - Zihuatanejo,2026-09,2026,9,39.74,240090,95411.766,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_09:c896a77a72:16
+serie|Ixtapa - Zihuatanejo|2026-10,Ixtapa - Zihuatanejo,2026-10,2026,10,44.15,247969,109478.3135,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_10:ec16df382a:16
 serie|La Paz|2016-01,La Paz,2016-01,2016,1,34.814,82805,28828,DataTur Base70centros (datos abiertos),La Paz|2016-01
 serie|La Paz|2016-02,La Paz,2016-02,2016,2,44.028,77518,34130,DataTur Base70centros (datos abiertos),La Paz|2016-02
 serie|La Paz|2016-03,La Paz,2016-03,2016,3,47.597,82831,39425,DataTur Base70centros (datos abiertos),La Paz|2016-03
@@ -2936,7 +2960,7 @@ serie|La Paz|2025-06,La Paz,2025-06,2025,6,62.16,82170,51076.871999999996,DataTu
 serie|La Paz|2025-07,La Paz,2025-07,2025,7,66.7,84940,56654.98,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_07:f7dd18d517:25
 serie|La Paz|2025-08,La Paz,2025-08,2025,8,65.13,84940,55321.422,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_08:d5feaa9433:25
 serie|La Paz|2025-09,La Paz,2025-09,2025,9,55.52,82170,45620.784,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_09:c896a77a72:25
-serie|La Paz|2025-10,La Paz,2025-10,2025,10,68.21,84909,57916.42889999999,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_10:202bd00d21:25
+serie|La Paz|2025-10,La Paz,2025-10,2025,10,67.48,84909,57296.59320000001,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_10:ec16df382a:25
 serie|La Paz|2025-11,La Paz,2025-11,2025,11,64.17,82200,52747.74,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_11:bea713872d:25
 serie|La Paz|2025-12,La Paz,2025-12,2025,12,58.42,84909,49603.8378,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_12:bfe04c2592:25
 serie|La Paz|2026-01,La Paz,2026-01,2026,1,58.75,84940,49902.25,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_01:3a9a4a4aae:25
@@ -2948,6 +2972,7 @@ serie|La Paz|2026-06,La Paz,2026-06,2026,6,63.01,82170,51775.317,DataTur Monitor
 serie|La Paz|2026-07,La Paz,2026-07,2026,7,65.38,84940,55533.772,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_07:f7dd18d517:25
 serie|La Paz|2026-08,La Paz,2026-08,2026,8,62.04,84754,52581.38159999999,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_08:d5feaa9433:25
 serie|La Paz|2026-09,La Paz,2026-09,2026,9,49.05,82050,40245.524999999994,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_09:c896a77a72:25
+serie|La Paz|2026-10,La Paz,2026-10,2026,10,63.12,84909,53594.5608,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_10:ec16df382a:25
 serie|León|2016-01,León,2016-01,2016,1,51.319,170217,87353,DataTur Base70centros (datos abiertos),León|2016-01
 serie|León|2016-02,León,2016-02,2016,2,49.678,159234,79104,DataTur Base70centros (datos abiertos),León|2016-02
 serie|León|2016-03,León,2016-03,2016,3,59.417,173805,103269,DataTur Base70centros (datos abiertos),León|2016-03
@@ -3065,7 +3090,7 @@ serie|León|2025-06,León,2025-06,2025,6,35.84,209520,75091.96800000001,DataTur 
 serie|León|2025-07,León,2025-07,2025,7,52.11,214644,111850.9884,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_07:f7dd18d517:61
 serie|León|2025-08,León,2025-08,2025,8,37.53,216721,81335.39130000002,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_08:d5feaa9433:61
 serie|León|2025-09,León,2025-09,2025,9,48.46,209730,101635.158,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_09:c896a77a72:61
-serie|León|2025-10,León,2025-10,2025,10,42.78,216721,92713.2438,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_10:202bd00d21:61
+serie|León|2025-10,León,2025-10,2025,10,42.78,216721,92713.2438,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_10:ec16df382a:61
 serie|León|2025-11,León,2025-11,2025,11,52.73,209520,110479.896,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_11:bea713872d:61
 serie|León|2025-12,León,2025-12,2025,12,30.52,216721,66143.24919999999,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_12:bfe04c2592:63
 serie|León|2026-01,León,2026-01,2026,1,41.05,216721,88963.9705,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_01:3a9a4a4aae:61
@@ -3077,6 +3102,7 @@ serie|León|2026-06,León,2026-06,2026,6,31.16,209250,65202.299999999996,DataTur
 serie|León|2026-07,León,2026-07,2026,7,43.45,216721,94165.27450000001,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_07:f7dd18d517:61
 serie|León|2026-08,León,2026-08,2026,8,38.26,216225,82727.685,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_08:d5feaa9433:61
 serie|León|2026-09,León,2026-09,2026,9,48.81,209730,102369.21300000002,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_09:c896a77a72:61
+serie|León|2026-10,León,2026-10,2026,10,39.12,216690,84769.128,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_10:ec16df382a:61
 serie|Loreto|2016-01,Loreto,2016-01,2016,1,22.827,27240,6218,DataTur Base70centros (datos abiertos),Loreto|2016-01
 serie|Loreto|2016-02,Loreto,2016-02,2016,2,36.969,25635,9477,DataTur Base70centros (datos abiertos),Loreto|2016-02
 serie|Loreto|2016-03,Loreto,2016-03,2016,3,49.814,27422,13660,DataTur Base70centros (datos abiertos),Loreto|2016-03
@@ -3193,8 +3219,10 @@ serie|Loreto|2025-06,Loreto,2025-06,2025,6,42.87,27420,11754.954,DataTur Monitor
 serie|Loreto|2025-07,Loreto,2025-07,2025,7,53.85,28334,15257.858999999999,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_07:f7dd18d517:17
 serie|Loreto|2025-08,Loreto,2025-08,2025,8,44.57,28334,12628.4638,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_08:d5feaa9433:17
 serie|Loreto|2025-09,Loreto,2025-09,2025,9,59.13,27420,16213.446000000002,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_09:c896a77a72:17
+serie|Loreto|2025-10,Loreto,2025-10,2025,10,62.34,28334,17663.415600000004,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_10:ec16df382a:17
 serie|Loreto|2026-01,Loreto,2026-01,2026,1,47.37,28334,13421.8158,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_01:3a9a4a4aae:17
 serie|Loreto|2026-02,Loreto,2026-02,2026,2,51.62,25592,13210.590400000001,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_02:27f9948870:17
+serie|Loreto|2026-10,Loreto,2026-10,2026,10,62.85,28334,17807.919,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_10:ec16df382a:17
 serie|Los Cabos|2016-01,Los Cabos,2016-01,2016,1,68.7,418708,287653,DataTur Base70centros (datos abiertos),Los Cabos|2016-01
 serie|Los Cabos|2016-02,Los Cabos,2016-02,2016,2,76.751,391388,300395,DataTur Base70centros (datos abiertos),Los Cabos|2016-02
 serie|Los Cabos|2016-03,Los Cabos,2016-03,2016,3,78.931,418802,330564,DataTur Base70centros (datos abiertos),Los Cabos|2016-03
@@ -3312,7 +3340,7 @@ serie|Los Cabos|2025-06,Los Cabos,2025-06,2025,6,76.64,674640,517044.09599999996
 serie|Los Cabos|2025-07,Los Cabos,2025-07,2025,7,75.85,702615,532933.4775,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_07:f7dd18d517:18
 serie|Los Cabos|2025-08,Los Cabos,2025-08,2025,8,61.01,702770,428759.97699999996,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_08:d5feaa9433:18
 serie|Los Cabos|2025-09,Los Cabos,2025-09,2025,9,50.99,681300,347394.87,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_09:c896a77a72:18
-serie|Los Cabos|2025-10,Los Cabos,2025-10,2025,10,66.91,684635,458089.27849999996,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_10:202bd00d21:18
+serie|Los Cabos|2025-10,Los Cabos,2025-10,2025,10,66.35,702677,466226.1895,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_10:ec16df382a:18
 serie|Los Cabos|2025-11,Los Cabos,2025-11,2025,11,76.65,664500,509339.25000000006,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_11:bea713872d:18
 serie|Los Cabos|2025-12,Los Cabos,2025-12,2025,12,76.03,697996,530686.3587999999,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_12:bfe04c2592:18
 serie|Los Cabos|2026-01,Los Cabos,2026-01,2026,1,74.53,698151,520331.9402999999,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_01:3a9a4a4aae:18
@@ -3324,6 +3352,7 @@ serie|Los Cabos|2026-06,Los Cabos,2026-06,2026,6,70.41,675570,475668.837,DataTur
 serie|Los Cabos|2026-07,Los Cabos,2026-07,2026,7,71.93,698089,502135.41770000005,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_07:f7dd18d517:18
 serie|Los Cabos|2026-08,Los Cabos,2026-08,2026,8,61.22,698089,427370.0858,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_08:d5feaa9433:18
 serie|Los Cabos|2026-09,Los Cabos,2026-09,2026,9,49.1,675570,331704.87,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_09:c896a77a72:18
+serie|Los Cabos|2026-10,Los Cabos,2026-10,2026,10,66.7,698027,465584.009,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_10:ec16df382a:18
 serie|Los Mochis|2016-01,Los Mochis,2016-01,2016,1,40.731,40269,16402,DataTur Base70centros (datos abiertos),Los Mochis|2016-01
 serie|Los Mochis|2016-02,Los Mochis,2016-02,2016,2,47.616,37672,17938,DataTur Base70centros (datos abiertos),Los Mochis|2016-02
 serie|Los Mochis|2016-03,Los Mochis,2016-03,2016,3,48.151,40300,19405,DataTur Base70centros (datos abiertos),Los Mochis|2016-03
@@ -3441,6 +3470,7 @@ serie|Los Mochis|2025-06,Los Mochis,2025-06,2025,6,45.41,40260,18282.06599999999
 serie|Los Mochis|2025-07,Los Mochis,2025-07,2025,7,53,41602,22049.06,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_07:f7dd18d517:62
 serie|Los Mochis|2025-08,Los Mochis,2025-08,2025,8,49.88,42005,20952.094,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_08:d5feaa9433:62
 serie|Los Mochis|2025-09,Los Mochis,2025-09,2025,9,51.81,40260,20858.706000000002,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_09:c896a77a72:62
+serie|Los Mochis|2025-10,Los Mochis,2025-10,2025,10,58.56,41602,24362.131200000003,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_10:ec16df382a:62
 serie|Los Mochis|2025-11,Los Mochis,2025-11,2025,11,76.43,40650,31068.795000000002,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_11:bea713872d:62
 serie|Los Mochis|2025-12,Los Mochis,2025-12,2025,12,56.2,42005,23606.810000000005,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_12:bfe04c2592:64
 serie|Los Mochis|2026-01,Los Mochis,2026-01,2026,1,51.32,42005,21556.966,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_01:3a9a4a4aae:62
@@ -3452,6 +3482,7 @@ serie|Los Mochis|2026-06,Los Mochis,2026-06,2026,6,44.19,40620,17949.978,DataTur
 serie|Los Mochis|2026-07,Los Mochis,2026-07,2026,7,46.62,41974,19568.2788,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_07:f7dd18d517:62
 serie|Los Mochis|2026-08,Los Mochis,2026-08,2026,8,36.17,50375,18220.6375,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_08:d5feaa9433:62
 serie|Los Mochis|2026-09,Los Mochis,2026-09,2026,9,35.72,48750,17413.499999999996,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_09:c896a77a72:62
+serie|Los Mochis|2026-10,Los Mochis,2026-10,2026,10,60.57,50375,30512.1375,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_10:ec16df382a:62
 serie|Manzanillo|2016-01,Manzanillo,2016-01,2016,1,47.3,110093,52074,DataTur Base70centros (datos abiertos),Manzanillo|2016-01
 serie|Manzanillo|2016-02,Manzanillo,2016-02,2016,2,44.58,103472,46128,DataTur Base70centros (datos abiertos),Manzanillo|2016-02
 serie|Manzanillo|2016-03,Manzanillo,2016-03,2016,3,54.082,110639,59836,DataTur Base70centros (datos abiertos),Manzanillo|2016-03
@@ -3569,7 +3600,7 @@ serie|Manzanillo|2025-06,Manzanillo,2025-06,2025,6,62.14,116460,72368.2439999999
 serie|Manzanillo|2025-07,Manzanillo,2025-07,2025,7,53.43,130696,69830.8728,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_07:f7dd18d517:26
 serie|Manzanillo|2025-08,Manzanillo,2025-08,2025,8,55.53,130665,72558.2745,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_08:d5feaa9433:26
 serie|Manzanillo|2025-09,Manzanillo,2025-09,2025,9,45.1,129330,58327.83,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_09:c896a77a72:26
-serie|Manzanillo|2025-10,Manzanillo,2025-10,2025,10,45.12,130169,58732.2528,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_10:202bd00d21:26
+serie|Manzanillo|2025-10,Manzanillo,2025-10,2025,10,45.12,130169,58732.2528,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_10:ec16df382a:26
 serie|Manzanillo|2025-11,Manzanillo,2025-11,2025,11,54.13,129900,70314.87000000001,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_11:bea713872d:26
 serie|Manzanillo|2026-01,Manzanillo,2026-01,2026,1,51.83,123814,64172.796200000004,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_01:3a9a4a4aae:26
 serie|Manzanillo|2026-02,Manzanillo,2026-02,2026,2,51.34,105504,54165.75360000001,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_02:27f9948870:26
@@ -3580,6 +3611,7 @@ serie|Manzanillo|2026-06,Manzanillo,2026-06,2026,6,58.01,141990,82368.399,DataTu
 serie|Manzanillo|2026-07,Manzanillo,2026-07,2026,7,67.39,147219,99210.88410000001,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_07:f7dd18d517:26
 serie|Manzanillo|2026-08,Manzanillo,2026-08,2026,8,64.54,148025,95535.335,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_08:d5feaa9433:26
 serie|Manzanillo|2026-09,Manzanillo,2026-09,2026,9,47.5,142590,67730.24999999999,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_09:c896a77a72:26
+serie|Manzanillo|2026-10,Manzanillo,2026-10,2026,10,52.02,146227,76067.2854,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_10:ec16df382a:26
 serie|Mazatlán|2016-01,Mazatlán,2016-01,2016,1,53.809,286567,154199,DataTur Base70centros (datos abiertos),Mazatlán|2016-01
 serie|Mazatlán|2016-02,Mazatlán,2016-02,2016,2,59.522,268525,159831,DataTur Base70centros (datos abiertos),Mazatlán|2016-02
 serie|Mazatlán|2016-03,Mazatlán,2016-03,2016,3,66.638,289000,192585,DataTur Base70centros (datos abiertos),Mazatlán|2016-03
@@ -3697,7 +3729,7 @@ serie|Mazatlán|2025-06,Mazatlán,2025-06,2025,6,59.68,302370,180454.416,DataTur
 serie|Mazatlán|2025-07,Mazatlán,2025-07,2025,7,69.02,312480,215673.696,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_07:f7dd18d517:27
 serie|Mazatlán|2025-08,Mazatlán,2025-08,2025,8,72.01,409820,295111.38200000004,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_08:d5feaa9433:27
 serie|Mazatlán|2025-09,Mazatlán,2025-09,2025,9,56.39,390780,220360.842,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_09:c896a77a72:27
-serie|Mazatlán|2025-10,Mazatlán,2025-10,2025,10,60.19,403806,243050.8314,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_10:202bd00d21:27
+serie|Mazatlán|2025-10,Mazatlán,2025-10,2025,10,60.19,403806,243050.8314,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_10:ec16df382a:27
 serie|Mazatlán|2025-11,Mazatlán,2025-11,2025,11,65.01,390780,254046.078,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_11:bea713872d:27
 serie|Mazatlán|2025-12,Mazatlán,2025-12,2025,12,60.01,403837,242342.5837,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_12:bfe04c2592:27
 serie|Mazatlán|2026-01,Mazatlán,2026-01,2026,1,51.79,411587,213160.9073,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_01:3a9a4a4aae:27
@@ -3709,6 +3741,7 @@ serie|Mazatlán|2026-06,Mazatlán,2026-06,2026,6,61.39,403770,247874.40300000002
 serie|Mazatlán|2026-07,Mazatlán,2026-07,2026,7,70.54,417229,294313.33660000004,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_07:f7dd18d517:27
 serie|Mazatlán|2026-08,Mazatlán,2026-08,2026,8,68.19,431365,294147.79349999997,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_08:d5feaa9433:27
 serie|Mazatlán|2026-09,Mazatlán,2026-09,2026,9,47.25,420990,198917.775,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_09:c896a77a72:27
+serie|Mazatlán|2026-10,Mazatlán,2026-10,2026,10,52.62,439208,231111.2496,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_10:ec16df382a:27
 serie|Mexicali|2016-01,Mexicali,2016-01,2016,1,53.818,70525,37955,DataTur Base70centros (datos abiertos),Mexicali|2016-01
 serie|Mexicali|2016-02,Mexicali,2016-02,2016,2,60.293,65975,39778,DataTur Base70centros (datos abiertos),Mexicali|2016-02
 serie|Mexicali|2016-03,Mexicali,2016-03,2016,3,67.4,70524,47533,DataTur Base70centros (datos abiertos),Mexicali|2016-03
@@ -3826,7 +3859,7 @@ serie|Mexicali|2025-06,Mexicali,2025-06,2025,6,49.73,88680,44100.564,DataTur Mon
 serie|Mexicali|2025-07,Mexicali,2025-07,2025,7,52.48,91636,48090.572799999994,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_07:f7dd18d517:87
 serie|Mexicali|2025-08,Mexicali,2025-08,2025,8,54.2,91636,49666.712,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_08:d5feaa9433:87
 serie|Mexicali|2025-09,Mexicali,2025-09,2025,9,53.88,88680,47780.78400000001,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_09:c896a77a72:87
-serie|Mexicali|2025-10,Mexicali,2025-10,2025,10,65.14,88009,57329.0626,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_10:202bd00d21:87
+serie|Mexicali|2025-10,Mexicali,2025-10,2025,10,64.3,91636,58921.948000000004,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_10:ec16df382a:87
 serie|Mexicali|2025-11,Mexicali,2025-11,2025,11,61.94,85170,52754.297999999995,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_11:bea713872d:87
 serie|Mexicali|2025-12,Mexicali,2025-12,2025,12,47.47,91636,43499.609200000006,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_12:bfe04c2592:89
 serie|Mexicali|2026-01,Mexicali,2026-01,2026,1,44.1,91636,40411.476,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_01:3a9a4a4aae:87
@@ -3838,6 +3871,7 @@ serie|Mexicali|2026-06,Mexicali,2026-06,2026,6,48.33,85170,41162.661,DataTur Mon
 serie|Mexicali|2026-07,Mexicali,2026-07,2026,7,52,87978,45748.56,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_07:f7dd18d517:87
 serie|Mexicali|2026-08,Mexicali,2026-08,2026,8,49.04,91636,44938.2944,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_08:d5feaa9433:87
 serie|Mexicali|2026-09,Mexicali,2026-09,2026,9,53.42,88680,47372.856,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_09:c896a77a72:87
+serie|Mexicali|2026-10,Mexicali,2026-10,2026,10,62.83,91636,57574.898799999995,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_10:ec16df382a:87
 serie|Monterrey|2016-01,Monterrey,2016-01,2016,1,54.179,392539,212673,DataTur Base70centros (datos abiertos),Monterrey|2016-01
 serie|Monterrey|2016-02,Monterrey,2016-02,2016,2,65.198,372940,243150,DataTur Base70centros (datos abiertos),Monterrey|2016-02
 serie|Monterrey|2016-03,Monterrey,2016-03,2016,3,65.355,397731,259938,DataTur Base70centros (datos abiertos),Monterrey|2016-03
@@ -3955,7 +3989,7 @@ serie|Monterrey|2025-06,Monterrey,2025-06,2025,6,59.68,540030,322289.90400000004
 serie|Monterrey|2025-07,Monterrey,2025-07,2025,7,62.64,571299,357861.69359999994,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_07:f7dd18d517:46
 serie|Monterrey|2025-08,Monterrey,2025-08,2025,8,63.93,571640,365449.452,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_08:d5feaa9433:46
 serie|Monterrey|2025-09,Monterrey,2025-09,2025,9,62.35,555420,346304.37000000005,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_09:c896a77a72:46
-serie|Monterrey|2025-10,Monterrey,2025-10,2025,10,66.01,556853,367578.6653,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_10:202bd00d21:46
+serie|Monterrey|2025-10,Monterrey,2025-10,2025,10,66.73,572322,381910.4706,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_10:ec16df382a:46
 serie|Monterrey|2025-11,Monterrey,2025-11,2025,11,66.57,542610,361215.47699999996,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_11:bea713872d:46
 serie|Monterrey|2025-12,Monterrey,2025-12,2025,12,53.79,560232,301348.79280000005,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_12:bfe04c2592:48
 serie|Monterrey|2026-01,Monterrey,2026-01,2026,1,49.48,552947,273598.17559999996,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_01:3a9a4a4aae:46
@@ -3967,6 +4001,7 @@ serie|Monterrey|2026-06,Monterrey,2026-06,2026,6,65.86,539850,355545.20999999996
 serie|Monterrey|2026-07,Monterrey,2026-07,2026,7,58.79,563425,331237.5575,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_07:f7dd18d517:46
 serie|Monterrey|2026-08,Monterrey,2026-08,2026,8,62.3,562092,350183.31600000005,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_08:d5feaa9433:46
 serie|Monterrey|2026-09,Monterrey,2026-09,2026,9,58.96,544140,320824.944,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_09:c896a77a72:46
+serie|Monterrey|2026-10,Monterrey,2026-10,2026,10,64.69,563146,364299.1474,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_10:ec16df382a:46
 serie|Morelia|2016-01,Morelia,2016-01,2016,1,36.811,122264,45006,DataTur Base70centros (datos abiertos),Morelia|2016-01
 serie|Morelia|2016-02,Morelia,2016-02,2016,2,39.007,114370,44612,DataTur Base70centros (datos abiertos),Morelia|2016-02
 serie|Morelia|2016-03,Morelia,2016-03,2016,3,40.913,122259,50020,DataTur Base70centros (datos abiertos),Morelia|2016-03
@@ -4084,7 +4119,7 @@ serie|Morelia|2025-06,Morelia,2025-06,2025,6,50.33,134400,67643.51999999999,Data
 serie|Morelia|2025-07,Morelia,2025-07,2025,7,54.64,146630,80118.63200000001,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_07:f7dd18d517:64
 serie|Morelia|2025-08,Morelia,2025-08,2025,8,60.95,146506,89295.407,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_08:d5feaa9433:64
 serie|Morelia|2025-09,Morelia,2025-09,2025,9,56.16,147030,82572.04800000001,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_09:c896a77a72:64
-serie|Morelia|2025-10,Morelia,2025-10,2025,10,67.62,151931,102735.7422,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_10:202bd00d21:64
+serie|Morelia|2025-10,Morelia,2025-10,2025,10,67.62,151931,102735.7422,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_10:ec16df382a:64
 serie|Morelia|2025-11,Morelia,2025-11,2025,11,64.17,147090,94387.653,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_11:bea713872d:64
 serie|Morelia|2025-12,Morelia,2025-12,2025,12,54.71,151993,83155.37030000001,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_12:bfe04c2592:66
 serie|Morelia|2026-01,Morelia,2026-01,2026,1,48.73,147467,71860.6691,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_01:3a9a4a4aae:64
@@ -4096,6 +4131,7 @@ serie|Morelia|2026-06,Morelia,2026-06,2026,6,55.74,131250,73158.75,DataTur Monit
 serie|Morelia|2026-07,Morelia,2026-07,2026,7,62.97,152458,96002.80260000001,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_07:f7dd18d517:64
 serie|Morelia|2026-08,Morelia,2026-08,2026,8,64.07,151993,97381.91509999998,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_08:d5feaa9433:64
 serie|Morelia|2026-09,Morelia,2026-09,2026,9,48.22,147540,71143.78799999999,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_09:c896a77a72:64
+serie|Morelia|2026-10,Morelia,2026-10,2026,10,68.57,152706,104710.5042,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_10:ec16df382a:64
 serie|Mérida|2016-01,Mérida,2016-01,2016,1,57.936,190650,110455,DataTur Base70centros (datos abiertos),Mérida|2016-01
 serie|Mérida|2016-02,Mérida,2016-02,2016,2,56.025,194470,108951,DataTur Base70centros (datos abiertos),Mérida|2016-02
 serie|Mérida|2016-03,Mérida,2016-03,2016,3,69.405,207851,144258,DataTur Base70centros (datos abiertos),Mérida|2016-03
@@ -4213,7 +4249,7 @@ serie|Mérida|2025-06,Mérida,2025-06,2025,6,56.32,253020,142500.864,DataTur Mon
 serie|Mérida|2025-07,Mérida,2025-07,2025,7,59.89,259780,155582.242,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_07:f7dd18d517:63
 serie|Mérida|2025-08,Mérida,2025-08,2025,8,57.38,259191,148723.7958,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_08:d5feaa9433:63
 serie|Mérida|2025-09,Mérida,2025-09,2025,9,55.35,249960,138352.86,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_09:c896a77a72:63
-serie|Mérida|2025-10,Mérida,2025-10,2025,10,56.46,260803,147249.3738,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_10:202bd00d21:63
+serie|Mérida|2025-10,Mérida,2025-10,2025,10,56.46,260803,147249.3738,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_10:ec16df382a:63
 serie|Mérida|2025-11,Mérida,2025-11,2025,11,64.87,252270,163647.549,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_11:bea713872d:63
 serie|Mérida|2025-12,Mérida,2025-12,2025,12,56.44,259625,146532.35,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_12:bfe04c2592:65
 serie|Mérida|2026-01,Mérida,2026-01,2026,1,56.42,263438,148631.7196,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_01:3a9a4a4aae:63
@@ -4225,6 +4261,7 @@ serie|Mérida|2026-06,Mérida,2026-06,2026,6,43.88,262260,115079.68800000001,Dat
 serie|Mérida|2026-07,Mérida,2026-07,2026,7,49.18,294655,144911.329,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_07:f7dd18d517:63
 serie|Mérida|2026-08,Mérida,2026-08,2026,8,51.87,294159,152580.27329999997,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_08:d5feaa9433:63
 serie|Mérida|2026-09,Mérida,2026-09,2026,9,49.49,284550,140823.795,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_09:c896a77a72:63
+serie|Mérida|2026-10,Mérida,2026-10,2026,10,56.76,293601,166647.9276,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_10:ec16df382a:63
 serie|Nuevo Nayarit|2016-01,Nuevo Nayarit,2016-01,2016,1,85.41,265515,226776,DataTur Base70centros (datos abiertos),Nuevo Nayarit|2016-01
 serie|Nuevo Nayarit|2016-02,Nuevo Nayarit,2016-02,2016,2,89.327,242845,216927,DataTur Base70centros (datos abiertos),Nuevo Nayarit|2016-02
 serie|Nuevo Nayarit|2016-03,Nuevo Nayarit,2016-03,2016,3,85.657,256661,219849,DataTur Base70centros (datos abiertos),Nuevo Nayarit|2016-03
@@ -4342,7 +4379,7 @@ serie|Nuevo Nayarit|2025-06,Nuevo Nayarit,2025-06,2025,6,68.67,454020,311775.534
 serie|Nuevo Nayarit|2025-07,Nuevo Nayarit,2025-07,2025,7,73.6,474982,349586.752,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_07:f7dd18d517:32
 serie|Nuevo Nayarit|2025-08,Nuevo Nayarit,2025-08,2025,8,63.4,474889,301079.62600000005,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_08:d5feaa9433:32
 serie|Nuevo Nayarit|2025-09,Nuevo Nayarit,2025-09,2025,9,48.14,459600,221251.44,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_09:c896a77a72:32
-serie|Nuevo Nayarit|2025-10,Nuevo Nayarit,2025-10,2025,10,59.91,475075,284617.43249999994,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_10:202bd00d21:32
+serie|Nuevo Nayarit|2025-10,Nuevo Nayarit,2025-10,2025,10,59.91,475075,284617.43249999994,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_10:ec16df382a:32
 serie|Nuevo Nayarit|2025-11,Nuevo Nayarit,2025-11,2025,11,77.69,457170,355175.37299999996,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_11:bea713872d:32
 serie|Nuevo Nayarit|2025-12,Nuevo Nayarit,2025-12,2025,12,79.42,474858,377132.22359999997,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_12:bfe04c2592:32
 serie|Nuevo Nayarit|2026-01,Nuevo Nayarit,2026-01,2026,1,82.88,474858,393562.3104,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_01:3a9a4a4aae:32
@@ -4354,6 +4391,7 @@ serie|Nuevo Nayarit|2026-06,Nuevo Nayarit,2026-06,2026,6,67.5,459630,310250.2500
 serie|Nuevo Nayarit|2026-07,Nuevo Nayarit,2026-07,2026,7,71.66,478919,343193.3554,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_07:f7dd18d517:32
 serie|Nuevo Nayarit|2026-08,Nuevo Nayarit,2026-08,2026,8,64.73,475199,307596.3127,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_08:d5feaa9433:32
 serie|Nuevo Nayarit|2026-09,Nuevo Nayarit,2026-09,2026,9,53.72,459150,246655.37999999998,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_09:c896a77a72:32
+serie|Nuevo Nayarit|2026-10,Nuevo Nayarit,2026-10,2026,10,59.38,478857,284345.2866,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_10:ec16df382a:32
 serie|Oaxaca|2016-01,Oaxaca,2016-01,2016,1,46.118,175436,80908,DataTur Base70centros (datos abiertos),Oaxaca|2016-01
 serie|Oaxaca|2016-02,Oaxaca,2016-02,2016,2,41.746,164301,68589,DataTur Base70centros (datos abiertos),Oaxaca|2016-02
 serie|Oaxaca|2016-03,Oaxaca,2016-03,2016,3,56.207,175643,98723,DataTur Base70centros (datos abiertos),Oaxaca|2016-03
@@ -4471,7 +4509,7 @@ serie|Oaxaca|2025-06,Oaxaca,2025-06,2025,6,45.76,175980,80528.448,DataTur Monito
 serie|Oaxaca|2025-07,Oaxaca,2025-07,2025,7,61.67,184295,113654.7265,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_07:f7dd18d517:65
 serie|Oaxaca|2025-08,Oaxaca,2025-08,2025,8,52.78,191115,100870.497,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_08:d5feaa9433:65
 serie|Oaxaca|2025-09,Oaxaca,2025-09,2025,9,43.25,184980,80003.85,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_09:c896a77a72:65
-serie|Oaxaca|2025-10,Oaxaca,2025-10,2025,10,55.21,188542,104094.03820000001,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_10:202bd00d21:65
+serie|Oaxaca|2025-10,Oaxaca,2025-10,2025,10,55.21,188542,104094.03820000001,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_10:ec16df382a:65
 serie|Oaxaca|2025-11,Oaxaca,2025-11,2025,11,62.16,184980,114983.56799999998,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_11:bea713872d:65
 serie|Oaxaca|2025-12,Oaxaca,2025-12,2025,12,55.84,190960,106632.064,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_12:bfe04c2592:67
 serie|Oaxaca|2026-01,Oaxaca,2026-01,2026,1,52.34,191146,100045.81640000001,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_01:3a9a4a4aae:65
@@ -4483,6 +4521,7 @@ serie|Oaxaca|2026-06,Oaxaca,2026-06,2026,6,41.73,186180,77692.91399999999,DataTu
 serie|Oaxaca|2026-07,Oaxaca,2026-07,2026,7,58.89,192665,113460.4185,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_07:f7dd18d517:65
 serie|Oaxaca|2026-08,Oaxaca,2026-08,2026,8,54.98,192510,105841.99799999999,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_08:d5feaa9433:65
 serie|Oaxaca|2026-09,Oaxaca,2026-09,2026,9,45.46,186420,84746.53199999999,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_09:c896a77a72:65
+serie|Oaxaca|2026-10,Oaxaca,2026-10,2026,10,55.82,192665,107545.603,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_10:ec16df382a:65
 serie|Pachuca|2016-01,Pachuca,2016-01,2016,1,56.679,48143,27287,DataTur Base70centros (datos abiertos),Pachuca|2016-01
 serie|Pachuca|2016-02,Pachuca,2016-02,2016,2,41.142,45037,18529,DataTur Base70centros (datos abiertos),Pachuca|2016-02
 serie|Pachuca|2016-03,Pachuca,2016-03,2016,3,51.013,48143,24559,DataTur Base70centros (datos abiertos),Pachuca|2016-03
@@ -4600,7 +4639,7 @@ serie|Pachuca|2025-06,Pachuca,2025-06,2025,6,65.36,50460,32980.656,DataTur Monit
 serie|Pachuca|2025-07,Pachuca,2025-07,2025,7,68.52,52142,35727.698399999994,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_07:f7dd18d517:66
 serie|Pachuca|2025-08,Pachuca,2025-08,2025,8,60.04,52514,31529.405600000002,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_08:d5feaa9433:66
 serie|Pachuca|2025-09,Pachuca,2025-09,2025,9,53.29,50820,27081.978000000003,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_09:c896a77a72:66
-serie|Pachuca|2025-10,Pachuca,2025-10,2025,10,62.15,52173,32425.519499999995,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_10:202bd00d21:66
+serie|Pachuca|2025-10,Pachuca,2025-10,2025,10,62.14,52173,32420.3022,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_10:ec16df382a:66
 serie|Pachuca|2025-11,Pachuca,2025-11,2025,11,65.91,50790,33475.689,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_11:bea713872d:66
 serie|Pachuca|2025-12,Pachuca,2025-12,2025,12,61.54,52142,32088.186799999996,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_12:bfe04c2592:68
 serie|Pachuca|2026-01,Pachuca,2026-01,2026,1,58.62,52080,30529.296,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_01:3a9a4a4aae:66
@@ -4612,6 +4651,7 @@ serie|Pachuca|2026-06,Pachuca,2026-06,2026,6,62.37,50460,31471.901999999995,Data
 serie|Pachuca|2026-07,Pachuca,2026-07,2026,7,66.21,52080,34482.16799999999,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_07:f7dd18d517:66
 serie|Pachuca|2026-08,Pachuca,2026-08,2026,8,64.49,52111,33606.38389999999,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_08:d5feaa9433:66
 serie|Pachuca|2026-09,Pachuca,2026-09,2026,9,66.24,50340,33345.216,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_09:c896a77a72:66
+serie|Pachuca|2026-10,Pachuca,2026-10,2026,10,62.36,52018,32438.424800000004,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_10:ec16df382a:66
 serie|Palenque|2016-01,Palenque,2016-01,2016,1,33.807,72431,24487,DataTur Base70centros (datos abiertos),Palenque|2016-01
 serie|Palenque|2016-02,Palenque,2016-02,2016,2,28.879,68005,19639,DataTur Base70centros (datos abiertos),Palenque|2016-02
 serie|Palenque|2016-03,Palenque,2016-03,2016,3,45.903,72540,33298,DataTur Base70centros (datos abiertos),Palenque|2016-03
@@ -4729,7 +4769,7 @@ serie|Palenque|2025-06,Palenque,2025-06,2025,6,28.74,62250,17890.65,DataTur Moni
 serie|Palenque|2025-07,Palenque,2025-07,2025,7,45.36,64325,29177.82,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_07:f7dd18d517:67
 serie|Palenque|2025-08,Palenque,2025-08,2025,8,43.8,64325,28174.35,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_08:d5feaa9433:67
 serie|Palenque|2025-09,Palenque,2025-09,2025,9,31.52,62250,19621.199999999997,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_09:c896a77a72:67
-serie|Palenque|2025-10,Palenque,2025-10,2025,10,33.93,64325,21825.4725,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_10:202bd00d21:67
+serie|Palenque|2025-10,Palenque,2025-10,2025,10,33.93,64325,21825.4725,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_10:ec16df382a:67
 serie|Palenque|2025-11,Palenque,2025-11,2025,11,47.11,62250,29325.975000000002,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_11:bea713872d:67
 serie|Palenque|2025-12,Palenque,2025-12,2025,12,46.35,64325,29814.6375,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_12:bfe04c2592:69
 serie|Palenque|2026-01,Palenque,2026-01,2026,1,42.22,64759,27341.249799999998,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_01:3a9a4a4aae:67
@@ -4741,6 +4781,7 @@ serie|Palenque|2026-06,Palenque,2026-06,2026,6,31.51,62670,19747.317,DataTur Mon
 serie|Palenque|2026-07,Palenque,2026-07,2026,7,45.57,64759,29510.6763,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_07:f7dd18d517:67
 serie|Palenque|2026-08,Palenque,2026-08,2026,8,43.63,64728,28240.8264,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_08:d5feaa9433:67
 serie|Palenque|2026-09,Palenque,2026-09,2026,9,30.44,86790,26418.876,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_09:c896a77a72:67
+serie|Palenque|2026-10,Palenque,2026-10,2026,10,32.07,89683,28761.338099999997,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_10:ec16df382a:67
 serie|Piedras Negras|2016-01,Piedras Negras,2016-01,2016,1,42,27605,11594,DataTur Base70centros (datos abiertos),Piedras Negras|2016-01
 serie|Piedras Negras|2016-02,Piedras Negras,2016-02,2016,2,46.588,25839,12038,DataTur Base70centros (datos abiertos),Piedras Negras|2016-02
 serie|Piedras Negras|2016-03,Piedras Negras,2016-03,2016,3,48.011,27621,13261,DataTur Base70centros (datos abiertos),Piedras Negras|2016-03
@@ -4858,7 +4899,7 @@ serie|Piedras Negras|2025-06,Piedras Negras,2025-06,2025,6,44.54,37740,16809.396
 serie|Piedras Negras|2025-07,Piedras Negras,2025-07,2025,7,38.14,38998,14873.8372,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_07:f7dd18d517:88
 serie|Piedras Negras|2025-08,Piedras Negras,2025-08,2025,8,46.03,38998,17950.7794,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_08:d5feaa9433:88
 serie|Piedras Negras|2025-09,Piedras Negras,2025-09,2025,9,44.73,37740,16881.102,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_09:c896a77a72:88
-serie|Piedras Negras|2025-10,Piedras Negras,2025-10,2025,10,46.82,38998,18258.8636,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_10:202bd00d21:88
+serie|Piedras Negras|2025-10,Piedras Negras,2025-10,2025,10,46.82,38998,18258.8636,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_10:ec16df382a:88
 serie|Piedras Negras|2025-11,Piedras Negras,2025-11,2025,11,44.89,37740,16941.486,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_11:bea713872d:88
 serie|Piedras Negras|2025-12,Piedras Negras,2025-12,2025,12,48.36,38998,18859.4328,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_12:bfe04c2592:90
 serie|Piedras Negras|2026-01,Piedras Negras,2026-01,2026,1,49.12,38998,19155.8176,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_01:3a9a4a4aae:88
@@ -4870,6 +4911,7 @@ serie|Piedras Negras|2026-06,Piedras Negras,2026-06,2026,6,45.07,37740,17009.417
 serie|Piedras Negras|2026-07,Piedras Negras,2026-07,2026,7,38.07,38998,14846.5386,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_07:f7dd18d517:88
 serie|Piedras Negras|2026-08,Piedras Negras,2026-08,2026,8,39.4,42687,16818.677999999996,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_08:d5feaa9433:88
 serie|Piedras Negras|2026-09,Piedras Negras,2026-09,2026,9,42.44,41310,17531.964,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_09:c896a77a72:88
+serie|Piedras Negras|2026-10,Piedras Negras,2026-10,2026,10,45.48,38936,17708.0928,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_10:ec16df382a:88
 serie|Playas de Rosarito|2016-01,Playas de Rosarito,2016-01,2016,1,25.224,69843,17617,DataTur Base70centros (datos abiertos),Playas de Rosarito|2016-01
 serie|Playas de Rosarito|2016-02,Playas de Rosarito,2016-02,2016,2,28.971,64902,18803,DataTur Base70centros (datos abiertos),Playas de Rosarito|2016-02
 serie|Playas de Rosarito|2016-03,Playas de Rosarito,2016-03,2016,3,35.786,69533,24883,DataTur Base70centros (datos abiertos),Playas de Rosarito|2016-03
@@ -4987,7 +5029,7 @@ serie|Playas de Rosarito|2025-06,Playas de Rosarito,2025-06,2025,6,36.86,74580,2
 serie|Playas de Rosarito|2025-07,Playas de Rosarito,2025-07,2025,7,50.87,77159,39250.783299999996,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_07:f7dd18d517:38
 serie|Playas de Rosarito|2025-08,Playas de Rosarito,2025-08,2025,8,55.1,77159,42514.609000000004,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_08:d5feaa9433:38
 serie|Playas de Rosarito|2025-09,Playas de Rosarito,2025-09,2025,9,38.6,74670,28822.62,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_09:c896a77a72:38
-serie|Playas de Rosarito|2025-10,Playas de Rosarito,2025-10,2025,10,32.93,73780,24295.753999999997,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_10:202bd00d21:38
+serie|Playas de Rosarito|2025-10,Playas de Rosarito,2025-10,2025,10,30.95,76973,23823.143500000002,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_10:ec16df382a:38
 serie|Playas de Rosarito|2025-11,Playas de Rosarito,2025-11,2025,11,34.85,71580,24945.63,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_11:bea713872d:38
 serie|Playas de Rosarito|2025-12,Playas de Rosarito,2025-12,2025,12,26.82,76322,20469.5604,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_12:bfe04c2592:38
 serie|Playas de Rosarito|2026-01,Playas de Rosarito,2026-01,2026,1,25.19,77159,19436.3521,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_01:3a9a4a4aae:38
@@ -4999,6 +5041,7 @@ serie|Playas de Rosarito|2026-06,Playas de Rosarito,2026-06,2026,6,34.25,74580,2
 serie|Playas de Rosarito|2026-07,Playas de Rosarito,2026-07,2026,7,52.75,73966,39017.065,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_07:f7dd18d517:38
 serie|Playas de Rosarito|2026-08,Playas de Rosarito,2026-08,2026,8,50.49,77159,38957.5791,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_08:d5feaa9433:38
 serie|Playas de Rosarito|2026-09,Playas de Rosarito,2026-09,2026,9,35.88,74670,26791.596,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_09:c896a77a72:38
+serie|Playas de Rosarito|2026-10,Playas de Rosarito,2026-10,2026,10,29.42,77159,22700.1778,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_10:ec16df382a:38
 serie|Puebla|2016-01,Puebla,2016-01,2016,1,59.444,243905,144986,DataTur Base70centros (datos abiertos),Puebla|2016-01
 serie|Puebla|2016-02,Puebla,2016-02,2016,2,64.746,227876,147540,DataTur Base70centros (datos abiertos),Puebla|2016-02
 serie|Puebla|2016-03,Puebla,2016-03,2016,3,71.53,243598,174245,DataTur Base70centros (datos abiertos),Puebla|2016-03
@@ -5116,7 +5159,7 @@ serie|Puebla|2025-06,Puebla,2025-06,2025,6,62.39,317580,198138.162,DataTur Monit
 serie|Puebla|2025-07,Puebla,2025-07,2025,7,63.86,328166,209566.80759999997,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_07:f7dd18d517:68
 serie|Puebla|2025-08,Puebla,2025-08,2025,8,62.32,328166,204513.05120000002,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_08:d5feaa9433:68
 serie|Puebla|2025-09,Puebla,2025-09,2025,9,60.18,321420,193430.55599999998,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_09:c896a77a72:68
-serie|Puebla|2025-10,Puebla,2025-10,2025,10,60.05,332444,199632.62199999997,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_10:202bd00d21:68
+serie|Puebla|2025-10,Puebla,2025-10,2025,10,60.05,332444,199632.62199999997,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_10:ec16df382a:68
 serie|Puebla|2025-11,Puebla,2025-11,2025,11,66.42,321720,213686.424,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_11:bea713872d:68
 serie|Puebla|2025-12,Puebla,2025-12,2025,12,60.12,332444,199865.3328,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_12:bfe04c2592:70
 serie|Puebla|2026-01,Puebla,2026-01,2026,1,49.89,332413,165840.8457,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_01:3a9a4a4aae:68
@@ -5128,6 +5171,7 @@ serie|Puebla|2026-06,Puebla,2026-06,2026,6,60.2,321720,193675.44,DataTur Monitor
 serie|Puebla|2026-07,Puebla,2026-07,2026,7,63.98,335544,214681.0512,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_07:f7dd18d517:68
 serie|Puebla|2026-08,Puebla,2026-08,2026,8,61.95,336133,208234.3935,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_08:d5feaa9433:68
 serie|Puebla|2026-09,Puebla,2026-09,2026,9,58.86,323940,190671.084,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_09:c896a77a72:68
+serie|Puebla|2026-10,Puebla,2026-10,2026,10,59.46,335358,199403.86680000002,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_10:ec16df382a:68
 serie|Puerto Escondido|2016-01,Puerto Escondido,2016-01,2016,1,38.788,69161,26826,DataTur Base70centros (datos abiertos),Puerto Escondido|2016-01
 serie|Puerto Escondido|2016-02,Puerto Escondido,2016-02,2016,2,31.948,64235,20522,DataTur Base70centros (datos abiertos),Puerto Escondido|2016-02
 serie|Puerto Escondido|2016-03,Puerto Escondido,2016-03,2016,3,41.926,68664,28788,DataTur Base70centros (datos abiertos),Puerto Escondido|2016-03
@@ -5245,7 +5289,7 @@ serie|Puerto Escondido|2025-06,Puerto Escondido,2025-06,2025,6,35.34,76620,27077
 serie|Puerto Escondido|2025-07,Puerto Escondido,2025-07,2025,7,48.79,75671,36919.8809,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_07:f7dd18d517:37
 serie|Puerto Escondido|2025-08,Puerto Escondido,2025-08,2025,8,46.12,86335,39817.702,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_08:d5feaa9433:37
 serie|Puerto Escondido|2025-09,Puerto Escondido,2025-09,2025,9,30.66,83820,25699.212,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_09:c896a77a72:37
-serie|Puerto Escondido|2025-10,Puerto Escondido,2025-10,2025,10,37.32,86614,32324.344799999995,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_10:202bd00d21:37
+serie|Puerto Escondido|2025-10,Puerto Escondido,2025-10,2025,10,37.32,86614,32324.344799999995,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_10:ec16df382a:37
 serie|Puerto Escondido|2025-11,Puerto Escondido,2025-11,2025,11,49.26,83730,41245.397999999994,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_11:bea713872d:37
 serie|Puerto Escondido|2025-12,Puerto Escondido,2025-12,2025,12,51.64,86614,44727.4696,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_12:bfe04c2592:37
 serie|Puerto Escondido|2026-01,Puerto Escondido,2026-01,2026,1,59.84,86614,51829.8176,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_01:3a9a4a4aae:37
@@ -5257,6 +5301,7 @@ serie|Puerto Escondido|2026-06,Puerto Escondido,2026-06,2026,6,38.06,83820,31901
 serie|Puerto Escondido|2026-07,Puerto Escondido,2026-07,2026,7,47.76,86614,41366.846399999995,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_07:f7dd18d517:37
 serie|Puerto Escondido|2026-08,Puerto Escondido,2026-08,2026,8,45.93,86614,39781.8102,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_08:d5feaa9433:37
 serie|Puerto Escondido|2026-09,Puerto Escondido,2026-09,2026,9,31.63,83820,26512.265999999996,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_09:c896a77a72:37
+serie|Puerto Escondido|2026-10,Puerto Escondido,2026-10,2026,10,37.82,86614,32757.414799999995,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_10:ec16df382a:37
 serie|Puerto Vallarta|2016-01,Puerto Vallarta,2016-01,2016,1,80.564,381389,307261,DataTur Base70centros (datos abiertos),Puerto Vallarta|2016-01
 serie|Puerto Vallarta|2016-02,Puerto Vallarta,2016-02,2016,2,84.635,356808,301985,DataTur Base70centros (datos abiertos),Puerto Vallarta|2016-02
 serie|Puerto Vallarta|2016-03,Puerto Vallarta,2016-03,2016,3,82.318,381379,313944,DataTur Base70centros (datos abiertos),Puerto Vallarta|2016-03
@@ -5374,7 +5419,7 @@ serie|Puerto Vallarta|2025-06,Puerto Vallarta,2025-06,2025,6,62.41,401550,250607
 serie|Puerto Vallarta|2025-07,Puerto Vallarta,2025-07,2025,7,66.04,415245,274227.798,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_07:f7dd18d517:28
 serie|Puerto Vallarta|2025-08,Puerto Vallarta,2025-08,2025,8,64.97,415431,269905.5207,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_08:d5feaa9433:28
 serie|Puerto Vallarta|2025-09,Puerto Vallarta,2025-09,2025,9,54.38,401070,218101.86600000004,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_09:c896a77a72:28
-serie|Puerto Vallarta|2025-10,Puerto Vallarta,2025-10,2025,10,57.63,415524,239466.48120000004,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_10:202bd00d21:28
+serie|Puerto Vallarta|2025-10,Puerto Vallarta,2025-10,2025,10,57.63,415524,239466.48120000004,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_10:ec16df382a:28
 serie|Puerto Vallarta|2025-11,Puerto Vallarta,2025-11,2025,11,75.61,402030,303974.88300000003,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_11:bea713872d:28
 serie|Puerto Vallarta|2025-12,Puerto Vallarta,2025-12,2025,12,77.08,415555,320309.79399999994,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_12:bfe04c2592:28
 serie|Puerto Vallarta|2026-01,Puerto Vallarta,2026-01,2026,1,81.46,415524,338485.8504,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_01:3a9a4a4aae:28
@@ -5497,7 +5542,7 @@ serie|Querétaro|2025-06,Querétaro,2025-06,2025,6,57.78,222810,128739.618,DataT
 serie|Querétaro|2025-07,Querétaro,2025-07,2025,7,61.17,230237,140835.9729,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_07:f7dd18d517:69
 serie|Querétaro|2025-08,Querétaro,2025-08,2025,8,55.21,230237,127113.84770000001,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_08:d5feaa9433:69
 serie|Querétaro|2025-09,Querétaro,2025-09,2025,9,57.16,222810,127358.196,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_09:c896a77a72:69
-serie|Querétaro|2025-10,Querétaro,2025-10,2025,10,67.67,230237,155801.3779,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_10:202bd00d21:69
+serie|Querétaro|2025-10,Querétaro,2025-10,2025,10,67.67,230237,155801.3779,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_10:ec16df382a:69
 serie|Querétaro|2025-11,Querétaro,2025-11,2025,11,60.89,222810,135669.009,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_11:bea713872d:69
 serie|Querétaro|2025-12,Querétaro,2025-12,2025,12,50.69,230237,116707.13530000001,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_12:bfe04c2592:71
 serie|Querétaro|2026-01,Querétaro,2026-01,2026,1,45.83,230237,105517.6171,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_01:3a9a4a4aae:69
@@ -5509,6 +5554,7 @@ serie|Querétaro|2026-06,Querétaro,2026-06,2026,6,55.18,222810,122946.557999999
 serie|Querétaro|2026-07,Querétaro,2026-07,2026,7,55.73,230237,128311.0801,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_07:f7dd18d517:69
 serie|Querétaro|2026-08,Querétaro,2026-08,2026,8,55.16,241707,133325.58120000002,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_08:d5feaa9433:69
 serie|Querétaro|2026-09,Querétaro,2026-09,2026,9,54.58,233910,127668.07799999998,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_09:c896a77a72:69
+serie|Querétaro|2026-10,Querétaro,2026-10,2026,10,64.85,241707,156746.9895,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_10:ec16df382a:69
 serie|Riviera Maya|2016-01,Riviera Maya,2016-01,2016,1,81.499,1149580,936892,DataTur Base70centros (datos abiertos),Riviera Maya|2016-01
 serie|Riviera Maya|2016-02,Riviera Maya,2016-02,2016,2,83.467,1076205,898276,DataTur Base70centros (datos abiertos),Riviera Maya|2016-02
 serie|Riviera Maya|2016-03,Riviera Maya,2016-03,2016,3,83.048,1165544,967962,DataTur Base70centros (datos abiertos),Riviera Maya|2016-03
@@ -5626,7 +5672,7 @@ serie|Riviera Maya|2025-06,Riviera Maya,2025-06,2025,6,65.67,1574220,1033790.274
 serie|Riviera Maya|2025-07,Riviera Maya,2025-07,2025,7,66.35,1620525,1075218.3375000001,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_07:f7dd18d517:33
 serie|Riviera Maya|2025-08,Riviera Maya,2025-08,2025,8,60.48,1621176,980487.2448,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_08:d5feaa9433:33
 serie|Riviera Maya|2025-09,Riviera Maya,2025-09,2025,9,49.43,1579620,780806.1660000001,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_09:c896a77a72:33
-serie|Riviera Maya|2025-10,Riviera Maya,2025-10,2025,10,57.7,1598515,922343.1550000001,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_10:202bd00d21:33
+serie|Riviera Maya|2025-10,Riviera Maya,2025-10,2025,10,57.37,1625919,932789.7302999999,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_10:ec16df382a:33
 serie|Riviera Maya|2025-11,Riviera Maya,2025-11,2025,11,76.38,1547760,1182179.088,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_11:bea713872d:33
 serie|Riviera Maya|2025-12,Riviera Maya,2025-12,2025,12,76.74,1622199,1244875.5126,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_12:bfe04c2592:33
 serie|Riviera Maya|2026-01,Riviera Maya,2026-01,2026,1,78.45,1612899,1265319.2655,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_01:3a9a4a4aae:33
@@ -5638,6 +5684,7 @@ serie|Riviera Maya|2026-06,Riviera Maya,2026-06,2026,6,53.72,1579230,848362.356,
 serie|Riviera Maya|2026-07,Riviera Maya,2026-07,2026,7,58.18,1632243,949638.9774,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_07:f7dd18d517:33
 serie|Riviera Maya|2026-08,Riviera Maya,2026-08,2026,8,57.48,1606544,923441.4912,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_08:d5feaa9433:33
 serie|Riviera Maya|2026-09,Riviera Maya,2026-09,2026,9,44.27,1540230,681859.821,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_09:c896a77a72:33
+serie|Riviera Maya|2026-10,Riviera Maya,2026-10,2026,10,54.42,1626725,885263.745,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_10:ec16df382a:33
 serie|Salamanca|2016-01,Salamanca,2016-01,2016,1,28.705,22010,6318,DataTur Base70centros (datos abiertos),Salamanca|2016-01
 serie|Salamanca|2016-02,Salamanca,2016-02,2016,2,35.821,20580,7372,DataTur Base70centros (datos abiertos),Salamanca|2016-02
 serie|Salamanca|2016-03,Salamanca,2016-03,2016,3,39.921,25513,10185,DataTur Base70centros (datos abiertos),Salamanca|2016-03
@@ -5755,7 +5802,7 @@ serie|Salamanca|2025-06,Salamanca,2025-06,2025,6,25.36,30930,7843.847999999999,D
 serie|Salamanca|2025-07,Salamanca,2025-07,2025,7,24.38,31961,7792.0918,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_07:f7dd18d517:70
 serie|Salamanca|2025-08,Salamanca,2025-08,2025,8,22.57,31961,7213.5977,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_08:d5feaa9433:70
 serie|Salamanca|2025-09,Salamanca,2025-09,2025,9,27.33,30930,8453.169,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_09:c896a77a72:70
-serie|Salamanca|2025-10,Salamanca,2025-10,2025,10,30.55,31961,9764.085500000001,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_10:202bd00d21:70
+serie|Salamanca|2025-10,Salamanca,2025-10,2025,10,30.55,31961,9764.085500000001,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_10:ec16df382a:70
 serie|Salamanca|2025-11,Salamanca,2025-11,2025,11,38.77,30930,11991.561000000002,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_11:bea713872d:70
 serie|Salamanca|2025-12,Salamanca,2025-12,2025,12,28.04,31961,8961.8644,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_12:bfe04c2592:72
 serie|Salamanca|2026-01,Salamanca,2026-01,2026,1,22.78,31465,7167.727000000001,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_01:3a9a4a4aae:70
@@ -5877,7 +5924,7 @@ serie|San Cristóbal de las Casas|2025-06,San Cristóbal de las Casas,2025-06,20
 serie|San Cristóbal de las Casas|2025-07,San Cristóbal de las Casas,2025-07,2025,7,23.91,101773,24333.924300000002,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_07:f7dd18d517:71
 serie|San Cristóbal de las Casas|2025-08,San Cristóbal de las Casas,2025-08,2025,8,30.11,101773,30643.8503,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_08:d5feaa9433:71
 serie|San Cristóbal de las Casas|2025-09,San Cristóbal de las Casas,2025-09,2025,9,20.87,98430,20542.341,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_09:c896a77a72:71
-serie|San Cristóbal de las Casas|2025-10,San Cristóbal de las Casas,2025-10,2025,10,26.51,101804,26988.2404,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_10:202bd00d21:71
+serie|San Cristóbal de las Casas|2025-10,San Cristóbal de las Casas,2025-10,2025,10,26.51,101804,26988.2404,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_10:ec16df382a:71
 serie|San Cristóbal de las Casas|2025-11,San Cristóbal de las Casas,2025-11,2025,11,36.43,98520,35890.836,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_11:bea713872d:71
 serie|San Cristóbal de las Casas|2025-12,San Cristóbal de las Casas,2025-12,2025,12,35.26,101556,35808.645599999996,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_12:bfe04c2592:73
 serie|San Cristóbal de las Casas|2026-01,San Cristóbal de las Casas,2026-01,2026,1,28.05,101804,28556.022,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_01:3a9a4a4aae:71
@@ -5889,6 +5936,7 @@ serie|San Cristóbal de las Casas|2026-06,San Cristóbal de las Casas,2026-06,20
 serie|San Cristóbal de las Casas|2026-07,San Cristóbal de las Casas,2026-07,2026,7,29.42,101742,29932.496400000004,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_07:f7dd18d517:71
 serie|San Cristóbal de las Casas|2026-08,San Cristóbal de las Casas,2026-08,2026,8,31.52,101773,32078.8496,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_08:d5feaa9433:71
 serie|San Cristóbal de las Casas|2026-09,San Cristóbal de las Casas,2026-09,2026,9,20.53,121440,24931.631999999998,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_09:c896a77a72:71
+serie|San Cristóbal de las Casas|2026-10,San Cristóbal de las Casas,2026-10,2026,10,26.03,124279,32349.823700000004,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_10:ec16df382a:71
 serie|San Felipe|2016-01,San Felipe,2016-01,2016,1,7.499,20602,1545,DataTur Base70centros (datos abiertos),San Felipe|2016-01
 serie|San Felipe|2016-02,San Felipe,2016-02,2016,2,23.848,19134,4563,DataTur Base70centros (datos abiertos),San Felipe|2016-02
 serie|San Felipe|2016-03,San Felipe,2016-03,2016,3,33.022,20665,6824,DataTur Base70centros (datos abiertos),San Felipe|2016-03
@@ -6006,6 +6054,7 @@ serie|San Felipe|2025-06,San Felipe,2025-06,2025,6,28.3,24810,7021.2300000000005
 serie|San Felipe|2025-07,San Felipe,2025-07,2025,7,28.3,25637,7255.271000000001,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_07:f7dd18d517:39
 serie|San Felipe|2025-08,San Felipe,2025-08,2025,8,23.62,25637,6055.459400000001,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_08:d5feaa9433:39
 serie|San Felipe|2025-09,San Felipe,2025-09,2025,9,21.48,24810,5329.188,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_09:c896a77a72:39
+serie|San Felipe|2025-10,San Felipe,2025-10,2025,10,17.38,25637,4455.710599999999,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_10:ec16df382a:39
 serie|San Felipe|2025-11,San Felipe,2025-11,2025,11,19.93,24810,4944.633,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_11:bea713872d:39
 serie|San Felipe|2025-12,San Felipe,2025-12,2025,12,16.02,25637,4107.0474,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_12:bfe04c2592:39
 serie|San Felipe|2026-01,San Felipe,2026-01,2026,1,14.3,25637,3666.0910000000003,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_01:3a9a4a4aae:39
@@ -6128,7 +6177,7 @@ serie|San Juan de los Lagos|2025-06,San Juan de los Lagos,2025-06,2025,6,33.98,1
 serie|San Juan de los Lagos|2025-07,San Juan de los Lagos,2025-07,2025,7,33.58,113863,38235.1954,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_07:f7dd18d517:72
 serie|San Juan de los Lagos|2025-08,San Juan de los Lagos,2025-08,2025,8,44.21,113925,50366.2425,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_08:d5feaa9433:72
 serie|San Juan de los Lagos|2025-09,San Juan de los Lagos,2025-09,2025,9,37.77,110280,41652.756,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_09:c896a77a72:72
-serie|San Juan de los Lagos|2025-10,San Juan de los Lagos,2025-10,2025,10,35.54,113956,40499.9624,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_10:202bd00d21:72
+serie|San Juan de los Lagos|2025-10,San Juan de los Lagos,2025-10,2025,10,35.54,113956,40499.9624,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_10:ec16df382a:72
 serie|San Juan de los Lagos|2025-11,San Juan de los Lagos,2025-11,2025,11,36.48,110280,40230.144,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_11:bea713872d:72
 serie|San Juan de los Lagos|2025-12,San Juan de los Lagos,2025-12,2025,12,24.93,113925,28401.5025,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_12:bfe04c2592:74
 serie|San Juan de los Lagos|2026-01,San Juan de los Lagos,2026-01,2026,1,42.5,113956,48431.299999999996,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_01:3a9a4a4aae:72
@@ -6140,6 +6189,7 @@ serie|San Juan de los Lagos|2026-06,San Juan de los Lagos,2026-06,2026,6,40.61,1
 serie|San Juan de los Lagos|2026-07,San Juan de los Lagos,2026-07,2026,7,39.59,113956,45115.180400000005,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_07:f7dd18d517:72
 serie|San Juan de los Lagos|2026-08,San Juan de los Lagos,2026-08,2026,8,39.01,113894,44430.049399999996,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_08:d5feaa9433:72
 serie|San Juan de los Lagos|2026-09,San Juan de los Lagos,2026-09,2026,9,38.28,110280,42215.184,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_09:c896a77a72:72
+serie|San Juan de los Lagos|2026-10,San Juan de los Lagos,2026-10,2026,10,42,113956,47861.52,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_10:ec16df382a:72
 serie|San Juan del Río|2016-01,San Juan del Río,2016-01,2016,1,40.994,33295,13649,DataTur Base70centros (datos abiertos),San Juan del Río|2016-01
 serie|San Juan del Río|2016-02,San Juan del Río,2016-02,2016,2,38.113,31918,12165,DataTur Base70centros (datos abiertos),San Juan del Río|2016-02
 serie|San Juan del Río|2016-03,San Juan del Río,2016-03,2016,3,51.451,34227,17610,DataTur Base70centros (datos abiertos),San Juan del Río|2016-03
@@ -6257,6 +6307,7 @@ serie|San Juan del Río|2025-06,San Juan del Río,2025-06,2025,6,37.62,21690,815
 serie|San Juan del Río|2025-07,San Juan del Río,2025-07,2025,7,51.25,25699,13170.7375,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_07:f7dd18d517:73
 serie|San Juan del Río|2025-08,San Juan del Río,2025-08,2025,8,54.1,25699,13903.159000000001,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_08:d5feaa9433:73
 serie|San Juan del Río|2025-09,San Juan del Río,2025-09,2025,9,46.47,24870,11557.089,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_09:c896a77a72:73
+serie|San Juan del Río|2025-10,San Juan del Río,2025-10,2025,10,32.49,25699,8349.6051,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_10:ec16df382a:73
 serie|San Juan del Río|2025-11,San Juan del Río,2025-11,2025,11,51.76,24990,12934.823999999999,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_11:bea713872d:73
 serie|San Juan del Río|2026-02,San Juan del Río,2026-02,2026,2,36.04,23212,8365.6048,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_02:27f9948870:73
 serie|San Juan del Río|2026-03,San Juan del Río,2026-03,2026,3,38.48,25699,9888.975199999999,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_03:81a3fa44e2:73
@@ -6266,6 +6317,7 @@ serie|San Juan del Río|2026-06,San Juan del Río,2026-06,2026,6,39.94,24870,993
 serie|San Juan del Río|2026-07,San Juan del Río,2026-07,2026,7,50.93,25699,13088.5007,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_07:f7dd18d517:73
 serie|San Juan del Río|2026-08,San Juan del Río,2026-08,2026,8,33.58,39525,13272.494999999999,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_08:d5feaa9433:73
 serie|San Juan del Río|2026-09,San Juan del Río,2026-09,2026,9,26.18,38250,10013.849999999999,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_09:c896a77a72:73
+serie|San Juan del Río|2026-10,San Juan del Río,2026-10,2026,10,20.3,39525,8023.575000000002,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_10:ec16df382a:73
 serie|San Luis Potosí|2016-01,San Luis Potosí,2016-01,2016,1,56.602,136798,77430,DataTur Base70centros (datos abiertos),San Luis Potosí|2016-01
 serie|San Luis Potosí|2016-02,San Luis Potosí,2016-02,2016,2,63.496,133097,84511,DataTur Base70centros (datos abiertos),San Luis Potosí|2016-02
 serie|San Luis Potosí|2016-03,San Luis Potosí,2016-03,2016,3,70.558,141937,100148,DataTur Base70centros (datos abiertos),San Luis Potosí|2016-03
@@ -6383,7 +6435,7 @@ serie|San Luis Potosí|2025-06,San Luis Potosí,2025-06,2025,6,49.74,183870,9145
 serie|San Luis Potosí|2025-07,San Luis Potosí,2025-07,2025,7,59.97,189689,113756.4933,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_07:f7dd18d517:74
 serie|San Luis Potosí|2025-08,San Luis Potosí,2025-08,2025,8,61.16,191022,116829.05519999999,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_08:d5feaa9433:74
 serie|San Luis Potosí|2025-09,San Luis Potosí,2025-09,2025,9,52.21,184470,96311.787,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_09:c896a77a72:74
-serie|San Luis Potosí|2025-10,San Luis Potosí,2025-10,2025,10,57.74,190185,109812.819,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_10:202bd00d21:74
+serie|San Luis Potosí|2025-10,San Luis Potosí,2025-10,2025,10,57.74,190185,109812.819,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_10:ec16df382a:74
 serie|San Luis Potosí|2025-11,San Luis Potosí,2025-11,2025,11,58.36,184320,107569.152,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_11:bea713872d:74
 serie|San Luis Potosí|2025-12,San Luis Potosí,2025-12,2025,12,49.07,190371,93415.0497,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_12:bfe04c2592:76
 serie|San Luis Potosí|2026-01,San Luis Potosí,2026-01,2026,1,47.84,190278,91028.9952,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_01:3a9a4a4aae:74
@@ -6395,6 +6447,7 @@ serie|San Luis Potosí|2026-06,San Luis Potosí,2026-06,2026,6,48.07,184740,8880
 serie|San Luis Potosí|2026-07,San Luis Potosí,2026-07,2026,7,56.73,191022,108366.78059999998,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_07:f7dd18d517:74
 serie|San Luis Potosí|2026-08,San Luis Potosí,2026-08,2026,8,53.96,191084,103108.9264,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_08:d5feaa9433:74
 serie|San Luis Potosí|2026-09,San Luis Potosí,2026-09,2026,9,45.19,184770,83497.563,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_09:c896a77a72:74
+serie|San Luis Potosí|2026-10,San Luis Potosí,2026-10,2026,10,60.6,191053,115778.11799999999,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_10:ec16df382a:74
 serie|San Miguel de Allende|2016-01,San Miguel de Allende,2016-01,2016,1,43.028,58901,25344,DataTur Base70centros (datos abiertos),San Miguel de Allende|2016-01
 serie|San Miguel de Allende|2016-02,San Miguel de Allende,2016-02,2016,2,44.563,55066,24539,DataTur Base70centros (datos abiertos),San Miguel de Allende|2016-02
 serie|San Miguel de Allende|2016-03,San Miguel de Allende,2016-03,2016,3,52.589,58718,30879,DataTur Base70centros (datos abiertos),San Miguel de Allende|2016-03
@@ -6512,7 +6565,7 @@ serie|San Miguel de Allende|2025-06,San Miguel de Allende,2025-06,2025,6,31.55,9
 serie|San Miguel de Allende|2025-07,San Miguel de Allende,2025-07,2025,7,34.46,98704,34013.3984,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_07:f7dd18d517:75
 serie|San Miguel de Allende|2025-08,San Miguel de Allende,2025-08,2025,8,40.33,97743,39419.7519,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_08:d5feaa9433:75
 serie|San Miguel de Allende|2025-09,San Miguel de Allende,2025-09,2025,9,39.96,94590,37798.164000000004,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_09:c896a77a72:75
-serie|San Miguel de Allende|2025-10,San Miguel de Allende,2025-10,2025,10,50.13,97743,48998.56590000001,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_10:202bd00d21:75
+serie|San Miguel de Allende|2025-10,San Miguel de Allende,2025-10,2025,10,50.13,97743,48998.56590000001,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_10:ec16df382a:75
 serie|San Miguel de Allende|2025-11,San Miguel de Allende,2025-11,2025,11,46.09,94590,43596.531,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_11:bea713872d:75
 serie|San Miguel de Allende|2025-12,San Miguel de Allende,2025-12,2025,12,47.88,93403,44721.3564,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_12:bfe04c2592:77
 serie|San Miguel de Allende|2026-01,San Miguel de Allende,2026-01,2026,1,39.41,94953,37420.9773,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_01:3a9a4a4aae:75
@@ -6524,6 +6577,7 @@ serie|San Miguel de Allende|2026-06,San Miguel de Allende,2026-06,2026,6,27.12,9
 serie|San Miguel de Allende|2026-07,San Miguel de Allende,2026-07,2026,7,30.19,97743,29508.6117,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_07:f7dd18d517:75
 serie|San Miguel de Allende|2026-08,San Miguel de Allende,2026-08,2026,8,37.61,97712,36749.4832,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_08:d5feaa9433:75
 serie|San Miguel de Allende|2026-09,San Miguel de Allende,2026-09,2026,9,35.94,94350,33909.39,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_09:c896a77a72:75
+serie|San Miguel de Allende|2026-10,San Miguel de Allende,2026-10,2026,10,53.29,97433,51922.0457,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_10:ec16df382a:75
 serie|Taxco|2016-01,Taxco,2016-01,2016,1,37.374,25748,9623,DataTur Base70centros (datos abiertos),Taxco|2016-01
 serie|Taxco|2016-02,Taxco,2016-02,2016,2,33.394,24085,8043,DataTur Base70centros (datos abiertos),Taxco|2016-02
 serie|Taxco|2016-03,Taxco,2016-03,2016,3,35.855,27257,9773,DataTur Base70centros (datos abiertos),Taxco|2016-03
@@ -6641,7 +6695,7 @@ serie|Taxco|2025-06,Taxco,2025-06,2025,6,20.92,26460,5535.432000000001,DataTur M
 serie|Taxco|2025-07,Taxco,2025-07,2025,7,28.61,27311,7813.6771,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_07:f7dd18d517:76
 serie|Taxco|2025-08,Taxco,2025-08,2025,8,36.14,27187,9825.3818,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_08:d5feaa9433:76
 serie|Taxco|2025-09,Taxco,2025-09,2025,9,24.35,26730,6508.755,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_09:c896a77a72:76
-serie|Taxco|2025-10,Taxco,2025-10,2025,10,20.14,26877,5413.0278,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_10:202bd00d21:76
+serie|Taxco|2025-10,Taxco,2025-10,2025,10,20.14,26877,5413.0278,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_10:ec16df382a:76
 serie|Taxco|2025-11,Taxco,2025-11,2025,11,33.79,25710,8687.409,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_11:bea713872d:76
 serie|Taxco|2025-12,Taxco,2025-12,2025,12,34.3,26660,9144.38,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_12:bfe04c2592:78
 serie|Taxco|2026-01,Taxco,2026-01,2026,1,30.79,42315,13028.7885,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_01:3a9a4a4aae:76
@@ -6653,6 +6707,7 @@ serie|Taxco|2026-06,Taxco,2026-06,2026,6,17.55,40260,7065.63,DataTur Monitoreo H
 serie|Taxco|2026-07,Taxco,2026-07,2026,7,26,42625,11082.5,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_07:f7dd18d517:76
 serie|Taxco|2026-08,Taxco,2026-08,2026,8,32.32,43245,13976.784,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_08:d5feaa9433:76
 serie|Taxco|2026-09,Taxco,2026-09,2026,9,18.88,40470,7640.735999999999,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_09:c896a77a72:76
+serie|Taxco|2026-10,Taxco,2026-10,2026,10,21.58,42129,9091.4382,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_10:ec16df382a:76
 serie|Tecate|2016-01,Tecate,2016-01,2016,1,33.423,8928,2984,DataTur Base70centros (datos abiertos),Tecate|2016-01
 serie|Tecate|2016-02,Tecate,2016-02,2016,2,39.14,8352,3269,DataTur Base70centros (datos abiertos),Tecate|2016-02
 serie|Tecate|2016-03,Tecate,2016-03,2016,3,42.496,8928,3794,DataTur Base70centros (datos abiertos),Tecate|2016-03
@@ -6770,7 +6825,7 @@ serie|Tecate|2025-06,Tecate,2025-06,2025,6,71.77,20340,14598.018,DataTur Monitor
 serie|Tecate|2025-07,Tecate,2025-07,2025,7,66.02,21018,13876.083600000002,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_07:f7dd18d517:89
 serie|Tecate|2025-08,Tecate,2025-08,2025,8,69.72,21018,14653.749600000001,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_08:d5feaa9433:89
 serie|Tecate|2025-09,Tecate,2025-09,2025,9,59.39,20340,12079.926,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_09:c896a77a72:89
-serie|Tecate|2025-10,Tecate,2025-10,2025,10,56.77,21018,11931.918599999999,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_10:202bd00d21:89
+serie|Tecate|2025-10,Tecate,2025-10,2025,10,56.77,21018,11931.918599999999,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_10:ec16df382a:89
 serie|Tecate|2025-11,Tecate,2025-11,2025,11,55.34,20340,11256.155999999999,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_11:bea713872d:89
 serie|Tecate|2025-12,Tecate,2025-12,2025,12,50.64,21018,10643.515199999998,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_12:bfe04c2592:91
 serie|Tecate|2026-01,Tecate,2026-01,2026,1,47.45,21018,9973.041000000001,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_01:3a9a4a4aae:89
@@ -6782,6 +6837,7 @@ serie|Tecate|2026-06,Tecate,2026-06,2026,6,71.61,20340,14565.473999999998,DataTu
 serie|Tecate|2026-07,Tecate,2026-07,2026,7,57.08,21018,11997.0744,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_07:f7dd18d517:89
 serie|Tecate|2026-08,Tecate,2026-08,2026,8,49.17,21018,10334.5506,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_08:d5feaa9433:89
 serie|Tecate|2026-09,Tecate,2026-09,2026,9,53.86,20340,10955.124,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_09:c896a77a72:89
+serie|Tecate|2026-10,Tecate,2026-10,2026,10,55.75,21018,11717.535,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_10:ec16df382a:89
 serie|Tequisquiapan|2016-01,Tequisquiapan,2016-01,2016,1,17.452,25544,4458,DataTur Base70centros (datos abiertos),Tequisquiapan|2016-01
 serie|Tequisquiapan|2016-02,Tequisquiapan,2016-02,2016,2,13.181,24687,3254,DataTur Base70centros (datos abiertos),Tequisquiapan|2016-02
 serie|Tequisquiapan|2016-03,Tequisquiapan,2016-03,2016,3,31.33,28765,9012,DataTur Base70centros (datos abiertos),Tequisquiapan|2016-03
@@ -6899,7 +6955,7 @@ serie|Tequisquiapan|2025-06,Tequisquiapan,2025-06,2025,6,29.39,17190,5052.141,Da
 serie|Tequisquiapan|2025-07,Tequisquiapan,2025-07,2025,7,31.27,17763,5554.4901,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_07:f7dd18d517:77
 serie|Tequisquiapan|2025-08,Tequisquiapan,2025-08,2025,8,43.6,17763,7744.668,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_08:d5feaa9433:77
 serie|Tequisquiapan|2025-09,Tequisquiapan,2025-09,2025,9,21.94,17190,3771.486,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_09:c896a77a72:77
-serie|Tequisquiapan|2025-10,Tequisquiapan,2025-10,2025,10,24.98,22227,5552.3045999999995,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_10:202bd00d21:77
+serie|Tequisquiapan|2025-10,Tequisquiapan,2025-10,2025,10,29.67,17763,5270.2821,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_10:ec16df382a:77
 serie|Tequisquiapan|2025-11,Tequisquiapan,2025-11,2025,11,23.9,21510,5140.89,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_11:bea713872d:77
 serie|Tequisquiapan|2025-12,Tequisquiapan,2025-12,2025,12,14.95,22227,3322.9365,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_12:bfe04c2592:79
 serie|Tequisquiapan|2026-01,Tequisquiapan,2026-01,2026,1,29.29,22227,6510.2883,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_01:3a9a4a4aae:77
@@ -6911,6 +6967,7 @@ serie|Tequisquiapan|2026-06,Tequisquiapan,2026-06,2026,6,14.53,29100,4228.23,Dat
 serie|Tequisquiapan|2026-07,Tequisquiapan,2026-07,2026,7,24.03,32643,7844.112900000001,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_07:f7dd18d517:77
 serie|Tequisquiapan|2026-08,Tequisquiapan,2026-08,2026,8,25.14,32705,8222.037,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_08:d5feaa9433:77
 serie|Tequisquiapan|2026-09,Tequisquiapan,2026-09,2026,9,15.03,31650,4756.995,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_09:c896a77a72:77
+serie|Tequisquiapan|2026-10,Tequisquiapan,2026-10,2026,10,16.16,32612,5270.0992,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_10:ec16df382a:77
 serie|Tijuana|2016-01,Tijuana,2016-01,2016,1,47.379,145894,69123,DataTur Base70centros (datos abiertos),Tijuana|2016-01
 serie|Tijuana|2016-02,Tijuana,2016-02,2016,2,53.409,136525,72916,DataTur Base70centros (datos abiertos),Tijuana|2016-02
 serie|Tijuana|2016-03,Tijuana,2016-03,2016,3,54.79,145928,79954,DataTur Base70centros (datos abiertos),Tijuana|2016-03
@@ -7028,7 +7085,7 @@ serie|Tijuana|2025-06,Tijuana,2025-06,2025,6,68.07,195270,132920.289,DataTur Mon
 serie|Tijuana|2025-07,Tijuana,2025-07,2025,7,65.83,201779,132831.11570000002,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_07:f7dd18d517:90
 serie|Tijuana|2025-08,Tijuana,2025-08,2025,8,73.46,201779,148226.8534,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_08:d5feaa9433:90
 serie|Tijuana|2025-09,Tijuana,2025-09,2025,9,63.17,195270,123352.05900000001,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_09:c896a77a72:90
-serie|Tijuana|2025-10,Tijuana,2025-10,2025,10,69.21,201779,139651.24589999998,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_10:202bd00d21:90
+serie|Tijuana|2025-10,Tijuana,2025-10,2025,10,69.21,201779,139651.24589999998,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_10:ec16df382a:90
 serie|Tijuana|2025-11,Tijuana,2025-11,2025,11,67.73,195270,132256.37099999998,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_11:bea713872d:90
 serie|Tijuana|2025-12,Tijuana,2025-12,2025,12,56.64,201779,114287.6256,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_12:bfe04c2592:92
 serie|Tijuana|2026-01,Tijuana,2026-01,2026,1,56.39,201779,113783.1781,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_01:3a9a4a4aae:90
@@ -7040,6 +7097,7 @@ serie|Tijuana|2026-06,Tijuana,2026-06,2026,6,68.39,195270,133545.153,DataTur Mon
 serie|Tijuana|2026-07,Tijuana,2026-07,2026,7,75.46,201779,152262.43339999998,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_07:f7dd18d517:90
 serie|Tijuana|2026-08,Tijuana,2026-08,2026,8,71.63,203174,145533.53619999997,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_08:d5feaa9433:90
 serie|Tijuana|2026-09,Tijuana,2026-09,2026,9,72.03,196590,141603.777,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_09:c896a77a72:90
+serie|Tijuana|2026-10,Tijuana,2026-10,2026,10,70.43,203174,143095.4482,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_10:ec16df382a:90
 serie|Tlaxcala|2016-01,Tlaxcala,2016-01,2016,1,21.649,18786,4067,DataTur Base70centros (datos abiertos),Tlaxcala|2016-01
 serie|Tlaxcala|2016-02,Tlaxcala,2016-02,2016,2,23.93,17961,4298,DataTur Base70centros (datos abiertos),Tlaxcala|2016-02
 serie|Tlaxcala|2016-03,Tlaxcala,2016-03,2016,3,30.589,19239,5885,DataTur Base70centros (datos abiertos),Tlaxcala|2016-03
@@ -7157,7 +7215,7 @@ serie|Tlaxcala|2025-06,Tlaxcala,2025-06,2025,6,57.49,20550,11814.195,DataTur Mon
 serie|Tlaxcala|2025-07,Tlaxcala,2025-07,2025,7,39.11,20305,7941.2855,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_07:f7dd18d517:78
 serie|Tlaxcala|2025-08,Tlaxcala,2025-08,2025,8,40.3,21204,8545.212,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_08:d5feaa9433:78
 serie|Tlaxcala|2025-09,Tlaxcala,2025-09,2025,9,39.26,20550,8067.929999999999,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_09:c896a77a72:78
-serie|Tlaxcala|2025-10,Tlaxcala,2025-10,2025,10,40.43,21204,8572.7772,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_10:202bd00d21:78
+serie|Tlaxcala|2025-10,Tlaxcala,2025-10,2025,10,42.19,21483,9063.677699999998,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_10:ec16df382a:78
 serie|Tlaxcala|2025-11,Tlaxcala,2025-11,2025,11,40.3,20640,8317.919999999998,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_11:bea713872d:78
 serie|Tlaxcala|2025-12,Tlaxcala,2025-12,2025,12,34.74,21390,7430.886,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_12:bfe04c2592:80
 serie|Tlaxcala|2026-01,Tlaxcala,2026-01,2026,1,27.38,20801,5695.3138,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_01:3a9a4a4aae:78
@@ -7169,6 +7227,7 @@ serie|Tlaxcala|2026-06,Tlaxcala,2026-06,2026,6,35.67,20430,7287.381,DataTur Moni
 serie|Tlaxcala|2026-07,Tlaxcala,2026-07,2026,7,45.05,21421,9650.160499999998,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_07:f7dd18d517:78
 serie|Tlaxcala|2026-08,Tlaxcala,2026-08,2026,8,39.86,21576,8600.1936,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_08:d5feaa9433:78
 serie|Tlaxcala|2026-09,Tlaxcala,2026-09,2026,9,35.45,20610,7306.245000000001,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_09:c896a77a72:78
+serie|Tlaxcala|2026-10,Tlaxcala,2026-10,2026,10,40.91,21390,8750.649,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_10:ec16df382a:78
 serie|Toluca|2016-01,Toluca,2016-01,2016,1,37.507,108419,40665,DataTur Base70centros (datos abiertos),Toluca|2016-01
 serie|Toluca|2016-02,Toluca,2016-02,2016,2,52.534,101869,53516,DataTur Base70centros (datos abiertos),Toluca|2016-02
 serie|Toluca|2016-03,Toluca,2016-03,2016,3,54.585,109868,59971,DataTur Base70centros (datos abiertos),Toluca|2016-03
@@ -7286,7 +7345,7 @@ serie|Toluca|2025-06,Toluca,2025-06,2025,6,57.16,111660,63824.85599999999,DataTu
 serie|Toluca|2025-07,Toluca,2025-07,2025,7,57.65,115382,66517.723,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_07:f7dd18d517:79
 serie|Toluca|2025-08,Toluca,2025-08,2025,8,52.2,115382,60229.404,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_08:d5feaa9433:79
 serie|Toluca|2025-09,Toluca,2025-09,2025,9,49.68,111660,55472.688,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_09:c896a77a72:79
-serie|Toluca|2025-10,Toluca,2025-10,2025,10,44.48,133734,59484.8832,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_10:202bd00d21:79
+serie|Toluca|2025-10,Toluca,2025-10,2025,10,56.03,115382,64648.5346,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_10:ec16df382a:79
 serie|Toluca|2025-11,Toluca,2025-11,2025,11,45.69,129420,59131.998,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_11:bea713872d:79
 serie|Toluca|2025-12,Toluca,2025-12,2025,12,36.3,133734,48545.441999999995,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_12:bfe04c2592:81
 serie|Toluca|2026-01,Toluca,2026-01,2026,1,42.75,115382,49325.805,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_01:3a9a4a4aae:79
@@ -7298,6 +7357,7 @@ serie|Toluca|2026-06,Toluca,2026-06,2026,6,46.41,103830,48187.50299999999,DataTu
 serie|Toluca|2026-07,Toluca,2026-07,2026,7,51.09,107291,54814.971900000004,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_07:f7dd18d517:79
 serie|Toluca|2026-08,Toluca,2026-08,2026,8,47.21,107291,50652.0811,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_08:d5feaa9433:79
 serie|Toluca|2026-09,Toluca,2026-09,2026,9,44.21,103830,45903.242999999995,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_09:c896a77a72:79
+serie|Toluca|2026-10,Toluca,2026-10,2026,10,52.16,107291,55962.9856,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_10:ec16df382a:79
 serie|Tonalá Puerto Arista|2016-01,Tonalá Puerto Arista,2016-01,2016,1,32.628,20026,6534,DataTur Base70centros (datos abiertos),Tonalá Puerto Arista|2016-01
 serie|Tonalá Puerto Arista|2016-02,Tonalá Puerto Arista,2016-02,2016,2,24.281,18879,4584,DataTur Base70centros (datos abiertos),Tonalá Puerto Arista|2016-02
 serie|Tonalá Puerto Arista|2016-03,Tonalá Puerto Arista,2016-03,2016,3,44.439,20158,8958,DataTur Base70centros (datos abiertos),Tonalá Puerto Arista|2016-03
@@ -7415,7 +7475,7 @@ serie|Tonalá Puerto Arista|2025-06,Tonalá Puerto Arista,2025-06,2025,6,23.82,2
 serie|Tonalá Puerto Arista|2025-07,Tonalá Puerto Arista,2025-07,2025,7,30.73,22227,6830.3571,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_07:f7dd18d517:40
 serie|Tonalá Puerto Arista|2025-08,Tonalá Puerto Arista,2025-08,2025,8,37.37,22444,8387.322799999998,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_08:d5feaa9433:40
 serie|Tonalá Puerto Arista|2025-09,Tonalá Puerto Arista,2025-09,2025,9,26.41,21720,5736.252,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_09:c896a77a72:40
-serie|Tonalá Puerto Arista|2025-10,Tonalá Puerto Arista,2025-10,2025,10,28.46,22010,6264.046,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_10:202bd00d21:40
+serie|Tonalá Puerto Arista|2025-10,Tonalá Puerto Arista,2025-10,2025,10,28.46,22010,6264.046,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_10:ec16df382a:40
 serie|Tonalá Puerto Arista|2025-11,Tonalá Puerto Arista,2025-11,2025,11,32.1,21720,6972.12,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_11:bea713872d:40
 serie|Tonalá Puerto Arista|2025-12,Tonalá Puerto Arista,2025-12,2025,12,44.44,22196,9863.902399999999,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_12:bfe04c2592:40
 serie|Tonalá Puerto Arista|2026-01,Tonalá Puerto Arista,2026-01,2026,1,34.55,21886,7561.612999999999,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_01:3a9a4a4aae:40
@@ -7427,6 +7487,7 @@ serie|Tonalá Puerto Arista|2026-06,Tonalá Puerto Arista,2026-06,2026,6,24.56,2
 serie|Tonalá Puerto Arista|2026-07,Tonalá Puerto Arista,2026-07,2026,7,30.69,21669,6650.2161,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_07:f7dd18d517:40
 serie|Tonalá Puerto Arista|2026-08,Tonalá Puerto Arista,2026-08,2026,8,33.54,34286,11499.524399999998,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_08:d5feaa9433:40
 serie|Tonalá Puerto Arista|2026-09,Tonalá Puerto Arista,2026-09,2026,9,37.09,33150,12295.335,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_09:c896a77a72:40
+serie|Tonalá Puerto Arista|2026-10,Tonalá Puerto Arista,2026-10,2026,10,33.76,34286,11574.953599999999,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_10:ec16df382a:40
 serie|Tuxtla Gutiérrez|2016-01,Tuxtla Gutiérrez,2016-01,2016,1,34.768,115105,40020,DataTur Base70centros (datos abiertos),Tuxtla Gutiérrez|2016-01
 serie|Tuxtla Gutiérrez|2016-02,Tuxtla Gutiérrez,2016-02,2016,2,39.209,103226,40474,DataTur Base70centros (datos abiertos),Tuxtla Gutiérrez|2016-02
 serie|Tuxtla Gutiérrez|2016-03,Tuxtla Gutiérrez,2016-03,2016,3,44.034,107911,47517,DataTur Base70centros (datos abiertos),Tuxtla Gutiérrez|2016-03
@@ -7544,7 +7605,7 @@ serie|Tuxtla Gutiérrez|2025-06,Tuxtla Gutiérrez,2025-06,2025,6,42.94,128700,55
 serie|Tuxtla Gutiérrez|2025-07,Tuxtla Gutiérrez,2025-07,2025,7,48.06,132835,63840.501000000004,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_07:f7dd18d517:80
 serie|Tuxtla Gutiérrez|2025-08,Tuxtla Gutiérrez,2025-08,2025,8,45.34,137051,62138.92340000001,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_08:d5feaa9433:80
 serie|Tuxtla Gutiérrez|2025-09,Tuxtla Gutiérrez,2025-09,2025,9,42.28,132540,56037.912,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_09:c896a77a72:80
-serie|Tuxtla Gutiérrez|2025-10,Tuxtla Gutiérrez,2025-10,2025,10,44.31,137392,60878.395200000006,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_10:202bd00d21:80
+serie|Tuxtla Gutiérrez|2025-10,Tuxtla Gutiérrez,2025-10,2025,10,44.31,137392,60878.395200000006,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_10:ec16df382a:80
 serie|Tuxtla Gutiérrez|2025-11,Tuxtla Gutiérrez,2025-11,2025,11,47.59,132810,63204.27900000001,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_11:bea713872d:80
 serie|Tuxtla Gutiérrez|2025-12,Tuxtla Gutiérrez,2025-12,2025,12,46.47,137051,63687.599700000006,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_12:bfe04c2592:82
 serie|Tuxtla Gutiérrez|2026-01,Tuxtla Gutiérrez,2026-01,2026,1,39.53,136524,53967.9372,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_01:3a9a4a4aae:80
@@ -7556,6 +7617,7 @@ serie|Tuxtla Gutiérrez|2026-06,Tuxtla Gutiérrez,2026-06,2026,6,44.9,132180,593
 serie|Tuxtla Gutiérrez|2026-07,Tuxtla Gutiérrez,2026-07,2026,7,47.16,136369,64311.62039999999,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_07:f7dd18d517:80
 serie|Tuxtla Gutiérrez|2026-08,Tuxtla Gutiérrez,2026-08,2026,8,50.5,136648,69007.24,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_08:d5feaa9433:80
 serie|Tuxtla Gutiérrez|2026-09,Tuxtla Gutiérrez,2026-09,2026,9,49.68,154290,76651.27200000001,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_09:c896a77a72:80
+serie|Tuxtla Gutiérrez|2026-10,Tuxtla Gutiérrez,2026-10,2026,10,52.17,158999,82949.7783,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_10:ec16df382a:80
 serie|Valle de Bravo|2016-01,Valle de Bravo,2016-01,2016,1,27.379,19716,5398,DataTur Base70centros (datos abiertos),Valle de Bravo|2016-01
 serie|Valle de Bravo|2016-02,Valle de Bravo,2016-02,2016,2,23.865,18705,4464,DataTur Base70centros (datos abiertos),Valle de Bravo|2016-02
 serie|Valle de Bravo|2016-03,Valle de Bravo,2016-03,2016,3,29.607,19995,5920,DataTur Base70centros (datos abiertos),Valle de Bravo|2016-03
@@ -7673,7 +7735,7 @@ serie|Valle de Bravo|2025-06,Valle de Bravo,2025-06,2025,6,17.48,38730,6770.0040
 serie|Valle de Bravo|2025-07,Valle de Bravo,2025-07,2025,7,15.41,40021,6167.2361,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_07:f7dd18d517:81
 serie|Valle de Bravo|2025-08,Valle de Bravo,2025-08,2025,8,17.2,40021,6883.612,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_08:d5feaa9433:81
 serie|Valle de Bravo|2025-09,Valle de Bravo,2025-09,2025,9,14.76,38730,5716.548000000001,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_09:c896a77a72:81
-serie|Valle de Bravo|2025-10,Valle de Bravo,2025-10,2025,10,20.31,40021,8128.265099999999,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_10:202bd00d21:81
+serie|Valle de Bravo|2025-10,Valle de Bravo,2025-10,2025,10,20.83,40021,8336.3743,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_10:ec16df382a:81
 serie|Valle de Bravo|2025-11,Valle de Bravo,2025-11,2025,11,24.23,38730,9384.279,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_11:bea713872d:81
 serie|Valle de Bravo|2025-12,Valle de Bravo,2025-12,2025,12,18.93,40052,7581.8436,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_12:bfe04c2592:83
 serie|Valle de Bravo|2026-01,Valle de Bravo,2026-01,2026,1,19.56,40052,7834.1712,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_01:3a9a4a4aae:81
@@ -7799,6 +7861,7 @@ serie|Veracruz-Boca del Río|2025-06,Veracruz-Boca del Río,2025-06,2025,6,47.37
 serie|Veracruz-Boca del Río|2025-07,Veracruz-Boca del Río,2025-07,2025,7,46.58,327112,152368.76959999997,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_07:f7dd18d517:29
 serie|Veracruz-Boca del Río|2025-08,Veracruz-Boca del Río,2025-08,2025,8,53.61,327112,175364.7432,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_08:d5feaa9433:29
 serie|Veracruz-Boca del Río|2025-09,Veracruz-Boca del Río,2025-09,2025,9,38.51,316560,121907.256,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_09:c896a77a72:29
+serie|Veracruz-Boca del Río|2025-10,Veracruz-Boca del Río,2025-10,2025,10,45.3,327112,148181.73599999998,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_10:ec16df382a:29
 serie|Veracruz-Boca del Río|2026-01,Veracruz-Boca del Río,2026-01,2026,1,43.02,278380,119759.07600000002,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_01:3a9a4a4aae:29
 serie|Veracruz-Boca del Río|2026-02,Veracruz-Boca del Río,2026-02,2026,2,39.51,251440,99343.944,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_02:27f9948870:29
 serie|Veracruz-Boca del Río|2026-03,Veracruz-Boca del Río,2026-03,2026,3,49.54,278380,137909.452,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_03:81a3fa44e2:29
@@ -7808,6 +7871,7 @@ serie|Veracruz-Boca del Río|2026-06,Veracruz-Boca del Río,2026-06,2026,6,40.08
 serie|Veracruz-Boca del Río|2026-07,Veracruz-Boca del Río,2026-07,2026,7,53.3,326988,174284.60399999996,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_07:f7dd18d517:29
 serie|Veracruz-Boca del Río|2026-08,Veracruz-Boca del Río,2026-08,2026,8,41.13,326895,134451.9135,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_08:d5feaa9433:29
 serie|Veracruz-Boca del Río|2026-09,Veracruz-Boca del Río,2026-09,2026,9,40.62,316530,128574.48599999998,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_09:c896a77a72:29
+serie|Veracruz-Boca del Río|2026-10,Veracruz-Boca del Río,2026-10,2026,10,51.69,327112,169084.19280000002,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_10:ec16df382a:29
 serie|Villahermosa|2016-01,Villahermosa,2016-01,2016,1,39.197,125589,49227,DataTur Base70centros (datos abiertos),Villahermosa|2016-01
 serie|Villahermosa|2016-02,Villahermosa,2016-02,2016,2,40.339,121411,48976,DataTur Base70centros (datos abiertos),Villahermosa|2016-02
 serie|Villahermosa|2016-03,Villahermosa,2016-03,2016,3,44.334,129809,57549,DataTur Base70centros (datos abiertos),Villahermosa|2016-03
@@ -7925,7 +7989,7 @@ serie|Villahermosa|2025-06,Villahermosa,2025-06,2025,6,43.53,152940,66574.782,Da
 serie|Villahermosa|2025-07,Villahermosa,2025-07,2025,7,46.87,159743,74871.54409999998,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_07:f7dd18d517:82
 serie|Villahermosa|2025-08,Villahermosa,2025-08,2025,8,43.42,161324,70046.88080000001,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_08:d5feaa9433:82
 serie|Villahermosa|2025-09,Villahermosa,2025-09,2025,9,39.18,156510,61320.617999999995,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_09:c896a77a72:82
-serie|Villahermosa|2025-10,Villahermosa,2025-10,2025,10,42.95,161665,69435.11750000001,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_10:202bd00d21:82
+serie|Villahermosa|2025-10,Villahermosa,2025-10,2025,10,42.95,161665,69435.11750000001,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_10:ec16df382a:82
 serie|Villahermosa|2025-11,Villahermosa,2025-11,2025,11,42.12,156420,65884.10399999999,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_11:bea713872d:82
 serie|Villahermosa|2025-12,Villahermosa,2025-12,2025,12,40.44,161727,65402.39879999999,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_12:bfe04c2592:84
 serie|Villahermosa|2026-01,Villahermosa,2026-01,2026,1,39.2,155899,61112.408,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_01:3a9a4a4aae:82
@@ -7937,6 +8001,7 @@ serie|Villahermosa|2026-06,Villahermosa,2026-06,2026,6,50.19,151350,75962.565,Da
 serie|Villahermosa|2026-07,Villahermosa,2026-07,2026,7,52.53,159216,83636.1648,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_07:f7dd18d517:82
 serie|Villahermosa|2026-08,Villahermosa,2026-08,2026,8,52.4,156395,81950.98,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_08:d5feaa9433:82
 serie|Villahermosa|2026-09,Villahermosa,2026-09,2026,9,47.25,142140,67161.15,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_09:c896a77a72:82
+serie|Villahermosa|2026-10,Villahermosa,2026-10,2026,10,48.95,149668,73262.486,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_10:ec16df382a:82
 serie|Xalapa|2016-01,Xalapa,2016-01,2016,1,37.197,72871,27106,DataTur Base70centros (datos abiertos),Xalapa|2016-01
 serie|Xalapa|2016-02,Xalapa,2016-02,2016,2,33.736,67811,22877,DataTur Base70centros (datos abiertos),Xalapa|2016-02
 serie|Xalapa|2016-03,Xalapa,2016-03,2016,3,41.248,73031,30124,DataTur Base70centros (datos abiertos),Xalapa|2016-03
@@ -8054,7 +8119,7 @@ serie|Xalapa|2025-06,Xalapa,2025-06,2025,6,53.82,95880,51602.615999999995,DataTu
 serie|Xalapa|2025-07,Xalapa,2025-07,2025,7,32.75,99076,32447.390000000003,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_07:f7dd18d517:83
 serie|Xalapa|2025-08,Xalapa,2025-08,2025,8,60.98,99076,60416.5448,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_08:d5feaa9433:83
 serie|Xalapa|2025-09,Xalapa,2025-09,2025,9,49.7,95880,47652.36000000001,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_09:c896a77a72:83
-serie|Xalapa|2025-10,Xalapa,2025-10,2025,10,38.78,107787,41799.79860000001,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_10:202bd00d21:83
+serie|Xalapa|2025-10,Xalapa,2025-10,2025,10,42.2,99076,41810.07200000001,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_10:ec16df382a:83
 serie|Xalapa|2025-11,Xalapa,2025-11,2025,11,44.37,95910,42555.267,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_11:bea713872d:83
 serie|Xalapa|2025-12,Xalapa,2025-12,2025,12,47.15,98549,46465.8535,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_12:bfe04c2592:85
 serie|Xalapa|2026-01,Xalapa,2026-01,2026,1,37.72,107105,40400.005999999994,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_01:3a9a4a4aae:83
@@ -8066,6 +8131,7 @@ serie|Xalapa|2026-06,Xalapa,2026-06,2026,6,40.01,104310,41734.43099999999,DataTu
 serie|Xalapa|2026-07,Xalapa,2026-07,2026,7,48.28,99076,47833.8928,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_07:f7dd18d517:83
 serie|Xalapa|2026-08,Xalapa,2026-08,2026,8,40.69,107787,43858.5303,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_08:d5feaa9433:83
 serie|Xalapa|2026-09,Xalapa,2026-09,2026,9,38.57,104310,40232.367,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_09:c896a77a72:83
+serie|Xalapa|2026-10,Xalapa,2026-10,2026,10,44.91,107787,48407.14169999999,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_10:ec16df382a:83
 serie|Zacatecas|2016-01,Zacatecas,2016-01,2016,1,40.873,93757,38321,DataTur Base70centros (datos abiertos),Zacatecas|2016-01
 serie|Zacatecas|2016-02,Zacatecas,2016-02,2016,2,38.68,87942,34016,DataTur Base70centros (datos abiertos),Zacatecas|2016-02
 serie|Zacatecas|2016-03,Zacatecas,2016-03,2016,3,57.601,95098,54777,DataTur Base70centros (datos abiertos),Zacatecas|2016-03
@@ -8183,7 +8249,7 @@ serie|Zacatecas|2025-06,Zacatecas,2025-06,2025,6,34.94,94230,32923.962,DataTur M
 serie|Zacatecas|2025-07,Zacatecas,2025-07,2025,7,37.06,100099,37096.6894,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_07:f7dd18d517:84
 serie|Zacatecas|2025-08,Zacatecas,2025-08,2025,8,38.1,96007,36578.667,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_08:d5feaa9433:84
 serie|Zacatecas|2025-09,Zacatecas,2025-09,2025,9,41.25,97140,40070.25,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_09:c896a77a72:84
-serie|Zacatecas|2025-10,Zacatecas,2025-10,2025,10,36.35,94240,34256.24,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_10:202bd00d21:84
+serie|Zacatecas|2025-10,Zacatecas,2025-10,2025,10,36.08,100254,36171.6432,DataTur Monitoreo Hotelero (revisado),datatur_monitoreo_2026_10:ec16df382a:84
 serie|Zacatecas|2025-11,Zacatecas,2025-11,2025,11,34.88,88710,30942.048,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_11:bea713872d:84
 serie|Zacatecas|2025-12,Zacatecas,2025-12,2025,12,34.98,94209,32954.3082,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2025_12:bfe04c2592:86
 serie|Zacatecas|2026-01,Zacatecas,2026-01,2026,1,25.01,94240,23569.424,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_01:3a9a4a4aae:84
@@ -8195,3 +8261,4 @@ serie|Zacatecas|2026-06,Zacatecas,2026-06,2026,6,39.95,98670,39418.665,DataTur M
 serie|Zacatecas|2026-07,Zacatecas,2026-07,2026,7,40.24,104718,42138.5232,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_07:f7dd18d517:84
 serie|Zacatecas|2026-08,Zacatecas,2026-08,2026,8,40.43,102083,41272.156899999994,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_08:d5feaa9433:84
 serie|Zacatecas|2026-09,Zacatecas,2026-09,2026,9,44.29,98790,43754.091,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_09:c896a77a72:84
+serie|Zacatecas|2026-10,Zacatecas,2026-10,2026,10,38.77,104780,40623.206000000006,DataTur Monitoreo Hotelero (preliminar),datatur_monitoreo_2026_10:ec16df382a:84

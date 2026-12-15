@@ -1,9 +1,9 @@
 {
-  "fecha_utc": "2026-12-14T04:44:08Z",
-  "duracion_s": 4.0,
+  "fecha_utc": "2026-12-15T11:04:33Z",
+  "duracion_s": 5.3,
   "fuentes": {
     "datatur": "data/bronze/datatur/Base70centros_2026-11-10_manual.csv",
-    "banxico_tipo_cambio": "data/bronze/banxico_tipo_cambio_fix/SF43718_tipo_cambio_fix_2026-12-12T065123Z.json",
+    "banxico_tipo_cambio": "data/bronze/banxico_tipo_cambio_fix/SF43718_tipo_cambio_fix_2026-12-15T110419Z.json",
     "banxico_inpc": "data/bronze/banxico_inpc/SP1_inpc_2026-12-10T044907Z.json",
     "inegi_denue_colima": "data/bronze/inegi_denue_colima/denue_06_csv_2026-11-27T214923Z.zip",
     "inegi_mg_municipios": "data/bronze/inegi_mg_municipios/mgem_06_colima_2026-11-23T022329Z.geojson"
@@ -26,8 +26,8 @@
       "fuente": "banxico_tipo_cambio",
       "etapa": "1_entrada",
       "esquema": "banxico_tipo_cambio",
-      "registros_entrada": 3004,
-      "registros_validos": 3004,
+      "registros_entrada": 3005,
+      "registros_validos": 3005,
       "registros_cuarentena": 0,
       "registros_por_regla": {}
     },
@@ -80,16 +80,16 @@
       "fuente": "datatur_monitoreo",
       "etapa": "M_entrada",
       "esquema": "datatur_monitoreo",
-      "registros_entrada": 4032,
-      "registros_validos": 3902,
-      "registros_cuarentena": 130,
+      "registros_entrada": 4224,
+      "registros_validos": 4089,
+      "registros_cuarentena": 135,
       "registros_por_regla": {
-        "not_nullable": 127,
+        "not_nullable": 132,
         "sin cuartos disponibles": 3
       }
     }
   ],
-  "cuarentena_total": 138,
+  "cuarentena_total": 143,
   "salidas": {
     "plata_datatur": 31265,
     "oro_destino_mes": 6900,
@@ -98,6 +98,6 @@
     "plata_denue_hospedaje": 295,
     "oro_establecimientos_hospedaje": 295,
     "oro_municipio_hospedaje": 10,
-    "linaje_registros": 35767
+    "linaje_registros": 35834
   }
 }

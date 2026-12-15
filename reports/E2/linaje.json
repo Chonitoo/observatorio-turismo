@@ -1,6 +1,6 @@
 {
-  "registros_linaje": 35767,
-  "ids_oro": 8609,
+  "registros_linaje": 35834,
+  "ids_oro": 8676,
   "archivos_bronce": 17,
   "problemas": [],
   "integro": true,
@@ -11,6 +11,6 @@
     "establecimientos_hospedaje": 295,
     "indicadores_mes": 108,
     "municipio_hospedaje": 10,
-    "serie_ocupacion_destino": 1296
+    "serie_ocupacion_destino": 1363
   }
 }

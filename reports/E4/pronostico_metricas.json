@@ -1,191 +1,191 @@
 {
-  "fecha_utc": "2026-12-14T04:44:31Z",
+  "fecha_utc": "2026-12-15T11:05:11Z",
   "destinos": 64,
   "horizonte_meses": 12,
   "metodo_elegido_por_destinos": {
-    "ensamble": 20,
-    "modelo": 19,
-    "holt_winters": 15,
-    "ingenuo": 10
+    "ensamble": 18,
+    "holt_winters": 17,
+    "modelo": 17,
+    "ingenuo": 12
   },
-  "mae_mediano_publicado_pts": 3.41,
-  "mae_mediano_ingenuo_pts": 4.33,
+  "mae_mediano_publicado_pts": 3.3,
+  "mae_mediano_ingenuo_pts": 4.34,
   "por_destino": {
     "Acapulco": {
       "ingenuo": {
-        "mae": 3.31,
-        "mape": 6.96
+        "mae": 3.58,
+        "mape": 7.85
       },
       "modelo": {
-        "mae": 6.08,
-        "mape": 12.16
+        "mae": 6.51,
+        "mape": 12.65
       },
       "ensamble": {
-        "mae": 4.41,
-        "mape": 8.88
+        "mae": 4.67,
+        "mape": 9.31
       },
       "holt_winters": {
-        "mae": 7.21,
-        "mape": 14.59
+        "mae": 9.45,
+        "mape": 19.32
       },
       "elegido": "ingenuo",
       "metodo_publicado": "Ingenuo estacional (mismo mes del año anterior)",
-      "mae_publicado": 3.31,
-      "meses_entrenamiento": 129
+      "mae_publicado": 3.58,
+      "meses_entrenamiento": 130
     },
     "Aguascalientes": {
       "ingenuo": {
-        "mae": 4.55,
-        "mape": 8.92
+        "mae": 4.17,
+        "mape": 8.43
       },
       "modelo": {
-        "mae": 4.2,
-        "mape": 8.49
+        "mae": 5.53,
+        "mape": 12.54
       },
       "ensamble": {
-        "mae": 4.1,
-        "mape": 8.2
+        "mae": 4.54,
+        "mape": 9.97
       },
       "holt_winters": {
-        "mae": 4.93,
-        "mape": 9.93
-      },
-      "elegido": "ensamble",
-      "metodo_publicado": "Ensamble: promedio de SARIMAX e ingenuo estacional",
-      "mae_publicado": 4.1,
-      "meses_entrenamiento": 129
-    },
-    "Bahías de Huatulco": {
-      "ingenuo": {
-        "mae": 2.89,
-        "mape": 4.51
-      },
-      "modelo": {
-        "mae": 6.99,
-        "mape": 10.44
-      },
-      "ensamble": {
-        "mae": 4.81,
-        "mape": 7.31
-      },
-      "holt_winters": {
-        "mae": 3.46,
-        "mape": 5.0
+        "mae": 6.72,
+        "mape": 14.52
       },
       "elegido": "ingenuo",
       "metodo_publicado": "Ingenuo estacional (mismo mes del año anterior)",
-      "mae_publicado": 2.89,
-      "meses_entrenamiento": 129
+      "mae_publicado": 4.17,
+      "meses_entrenamiento": 130
+    },
+    "Bahías de Huatulco": {
+      "ingenuo": {
+        "mae": 2.76,
+        "mape": 4.24
+      },
+      "modelo": {
+        "mae": 7.1,
+        "mape": 10.82
+      },
+      "ensamble": {
+        "mae": 4.8,
+        "mape": 7.36
+      },
+      "holt_winters": {
+        "mae": 3.7,
+        "mape": 5.42
+      },
+      "elegido": "ingenuo",
+      "metodo_publicado": "Ingenuo estacional (mismo mes del año anterior)",
+      "mae_publicado": 2.76,
+      "meses_entrenamiento": 130
     },
     "Campeche": {
       "ingenuo": {
-        "mae": 7.35,
-        "mape": 20.18
+        "mae": 6.74,
+        "mape": 18.68
       },
       "modelo": {
-        "mae": 7.14,
-        "mape": 18.79
+        "mae": 7.39,
+        "mape": 19.44
       },
       "ensamble": {
-        "mae": 7.21,
-        "mape": 19.4
+        "mae": 7.04,
+        "mape": 19.0
       },
       "holt_winters": {
-        "mae": 6.55,
-        "mape": 16.6
+        "mae": 6.88,
+        "mape": 17.91
       },
-      "elegido": "holt_winters",
-      "metodo_publicado": "Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",
-      "mae_publicado": 6.55,
-      "meses_entrenamiento": 129
+      "elegido": "ingenuo",
+      "metodo_publicado": "Ingenuo estacional (mismo mes del año anterior)",
+      "mae_publicado": 6.74,
+      "meses_entrenamiento": 130
     },
     "Cancún": {
       "ingenuo": {
-        "mae": 3.07,
-        "mape": 4.7
+        "mae": 3.31,
+        "mape": 5.09
       },
       "modelo": {
-        "mae": 3.24,
-        "mape": 4.98
+        "mae": 3.51,
+        "mape": 5.38
       },
       "ensamble": {
-        "mae": 3.02,
-        "mape": 4.67
+        "mae": 3.26,
+        "mape": 5.03
       },
       "holt_winters": {
-        "mae": 3.28,
-        "mape": 5.0
+        "mae": 3.98,
+        "mape": 6.19
       },
       "elegido": "ensamble",
       "metodo_publicado": "Ensamble: promedio de SARIMAX e ingenuo estacional",
-      "mae_publicado": 3.02,
-      "meses_entrenamiento": 129
+      "mae_publicado": 3.26,
+      "meses_entrenamiento": 130
     },
     "Celaya": {
       "ingenuo": {
-        "mae": 2.65,
-        "mape": 7.17
+        "mae": 2.95,
+        "mape": 7.85
       },
       "modelo": {
-        "mae": 2.68,
-        "mape": 7.59
+        "mae": 2.86,
+        "mape": 8.03
       },
       "ensamble": {
-        "mae": 2.54,
-        "mape": 7.02
+        "mae": 2.81,
+        "mape": 7.67
       },
       "holt_winters": {
-        "mae": 2.06,
-        "mape": 5.9
+        "mae": 2.23,
+        "mape": 6.31
       },
       "elegido": "holt_winters",
       "metodo_publicado": "Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",
-      "mae_publicado": 2.06,
-      "meses_entrenamiento": 129
+      "mae_publicado": 2.23,
+      "meses_entrenamiento": 130
     },
     "Chihuahua": {
       "ingenuo": {
-        "mae": 3.53,
-        "mape": 5.99
+        "mae": 3.54,
+        "mape": 5.98
       },
       "modelo": {
-        "mae": 3.43,
-        "mape": 5.86
+        "mae": 3.87,
+        "mape": 6.56
       },
       "ensamble": {
-        "mae": 2.45,
-        "mape": 4.25
+        "mae": 3.09,
+        "mape": 5.26
       },
       "holt_winters": {
-        "mae": 3.28,
-        "mape": 5.71
+        "mae": 2.86,
+        "mape": 4.92
       },
-      "elegido": "ensamble",
-      "metodo_publicado": "Ensamble: promedio de SARIMAX e ingenuo estacional",
-      "mae_publicado": 2.45,
-      "meses_entrenamiento": 129
+      "elegido": "holt_winters",
+      "metodo_publicado": "Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",
+      "mae_publicado": 2.86,
+      "meses_entrenamiento": 130
     },
     "Ciudad Juárez": {
       "ingenuo": {
-        "mae": 3.93,
-        "mape": 6.82
+        "mae": 5.48,
+        "mape": 9.97
       },
       "modelo": {
-        "mae": 4.61,
-        "mape": 7.6
+        "mae": 5.51,
+        "mape": 9.79
       },
       "ensamble": {
-        "mae": 3.84,
-        "mape": 6.56
+        "mae": 5.2,
+        "mape": 9.45
       },
       "holt_winters": {
-        "mae": 4.11,
-        "mape": 7.03
+        "mae": 5.66,
+        "mape": 10.17
       },
       "elegido": "ensamble",
       "metodo_publicado": "Ensamble: promedio de SARIMAX e ingenuo estacional",
-      "mae_publicado": 3.84,
-      "meses_entrenamiento": 129
+      "mae_publicado": 5.2,
+      "meses_entrenamiento": 130
     },
     "Ciudad de México": {
       "ingenuo": {
@@ -193,725 +193,725 @@
         "mape": 4.42
       },
       "modelo": {
-        "mae": 4.66,
-        "mape": 7.79
+        "mae": 1.96,
+        "mape": 3.31
       },
       "ensamble": {
-        "mae": 3.36,
-        "mape": 5.65
+        "mae": 1.89,
+        "mape": 3.23
       },
       "holt_winters": {
-        "mae": 4.44,
-        "mape": 7.52
+        "mae": 2.2,
+        "mape": 3.81
       },
-      "elegido": "ingenuo",
-      "metodo_publicado": "Ingenuo estacional (mismo mes del año anterior)",
-      "mae_publicado": 2.58,
-      "meses_entrenamiento": 129
+      "elegido": "ensamble",
+      "metodo_publicado": "Ensamble: promedio de SARIMAX e ingenuo estacional",
+      "mae_publicado": 1.89,
+      "meses_entrenamiento": 130
     },
     "Coatzacoalcos": {
       "ingenuo": {
-        "mae": 6.07,
-        "mape": 14.63
+        "mae": 6.41,
+        "mape": 15.46
       },
       "modelo": {
-        "mae": 4.28,
-        "mape": 10.62
-      },
-      "ensamble": {
-        "mae": 4.68,
-        "mape": 11.66
-      },
-      "holt_winters": {
-        "mae": 5.88,
-        "mape": 14.74
-      },
-      "elegido": "modelo",
-      "metodo_publicado": "SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",
-      "mae_publicado": 4.28,
-      "meses_entrenamiento": 129
-    },
-    "Colima": {
-      "ingenuo": {
-        "mae": 11.66,
-        "mape": 21.41
-      },
-      "modelo": {
-        "mae": 10.49,
-        "mape": 18.74
-      },
-      "ensamble": {
-        "mae": 10.72,
-        "mape": 19.35
-      },
-      "holt_winters": {
-        "mae": 10.92,
-        "mape": 19.67
-      },
-      "elegido": "modelo",
-      "metodo_publicado": "SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",
-      "mae_publicado": 10.49,
-      "meses_entrenamiento": 129
-    },
-    "Comitán de Domínguez": {
-      "ingenuo": {
-        "mae": 4.99,
-        "mape": 18.47
-      },
-      "modelo": {
-        "mae": 1.7,
-        "mape": 6.19
-      },
-      "ensamble": {
-        "mae": 3.28,
-        "mape": 12.05
-      },
-      "holt_winters": {
-        "mae": 2.42,
-        "mape": 8.81
-      },
-      "elegido": "modelo",
-      "metodo_publicado": "SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",
-      "mae_publicado": 1.7,
-      "meses_entrenamiento": 129
-    },
-    "Cozumel": {
-      "ingenuo": {
-        "mae": 3.15,
-        "mape": 5.89
-      },
-      "modelo": {
-        "mae": 2.71,
-        "mape": 4.53
-      },
-      "ensamble": {
-        "mae": 2.8,
-        "mape": 4.92
-      },
-      "holt_winters": {
-        "mae": 2.73,
-        "mape": 5.04
-      },
-      "elegido": "modelo",
-      "metodo_publicado": "SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",
-      "mae_publicado": 2.71,
-      "meses_entrenamiento": 129
-    },
-    "Culiacán": {
-      "ingenuo": {
-        "mae": 7.23,
-        "mape": 20.56
-      },
-      "modelo": {
-        "mae": 6.33,
-        "mape": 18.6
-      },
-      "ensamble": {
-        "mae": 5.41,
-        "mape": 15.51
-      },
-      "holt_winters": {
-        "mae": 4.14,
-        "mape": 11.81
-      },
-      "elegido": "holt_winters",
-      "metodo_publicado": "Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",
-      "mae_publicado": 4.14,
-      "meses_entrenamiento": 129
-    },
-    "Durango": {
-      "ingenuo": {
-        "mae": 3.29,
-        "mape": 6.53
-      },
-      "modelo": {
-        "mae": 3.17,
-        "mape": 6.13
-      },
-      "ensamble": {
-        "mae": 3.15,
-        "mape": 6.14
-      },
-      "holt_winters": {
-        "mae": 3.83,
-        "mape": 7.51
-      },
-      "elegido": "ensamble",
-      "metodo_publicado": "Ensamble: promedio de SARIMAX e ingenuo estacional",
-      "mae_publicado": 3.15,
-      "meses_entrenamiento": 129
-    },
-    "El Fuerte": {
-      "ingenuo": {
-        "mae": 7.09,
-        "mape": 29.22
-      },
-      "modelo": {
-        "mae": 6.88,
-        "mape": 28.37
-      },
-      "ensamble": {
-        "mae": 6.53,
-        "mape": 27.14
-      },
-      "holt_winters": {
-        "mae": 7.15,
-        "mape": 29.87
-      },
-      "elegido": "ensamble",
-      "metodo_publicado": "Ensamble: promedio de SARIMAX e ingenuo estacional",
-      "mae_publicado": 6.53,
-      "meses_entrenamiento": 129
-    },
-    "Guadalajara": {
-      "ingenuo": {
-        "mae": 2.96,
-        "mape": 6.15
-      },
-      "modelo": {
-        "mae": 2.87,
-        "mape": 5.66
-      },
-      "ensamble": {
-        "mae": 2.46,
-        "mape": 5.06
-      },
-      "holt_winters": {
-        "mae": 2.7,
-        "mape": 5.72
-      },
-      "elegido": "ensamble",
-      "metodo_publicado": "Ensamble: promedio de SARIMAX e ingenuo estacional",
-      "mae_publicado": 2.46,
-      "meses_entrenamiento": 129
-    },
-    "Guanajuato": {
-      "ingenuo": {
-        "mae": 4.07,
-        "mape": 9.97
-      },
-      "modelo": {
-        "mae": 3.19,
-        "mape": 7.81
-      },
-      "ensamble": {
-        "mae": 3.43,
-        "mape": 8.26
-      },
-      "holt_winters": {
-        "mae": 4.05,
-        "mape": 10.17
-      },
-      "elegido": "modelo",
-      "metodo_publicado": "SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",
-      "mae_publicado": 3.19,
-      "meses_entrenamiento": 129
-    },
-    "Hermosillo": {
-      "ingenuo": {
-        "mae": 7.08,
-        "mape": 13.7
-      },
-      "modelo": {
-        "mae": 5.14,
-        "mape": 9.8
-      },
-      "ensamble": {
-        "mae": 5.11,
-        "mape": 10.02
-      },
-      "holt_winters": {
-        "mae": 5.7,
-        "mape": 11.2
-      },
-      "elegido": "ensamble",
-      "metodo_publicado": "Ensamble: promedio de SARIMAX e ingenuo estacional",
-      "mae_publicado": 5.11,
-      "meses_entrenamiento": 129
-    },
-    "Irapuato": {
-      "ingenuo": {
-        "mae": 2.15,
-        "mape": 6.66
-      },
-      "modelo": {
-        "mae": 1.96,
-        "mape": 5.97
-      },
-      "ensamble": {
-        "mae": 1.92,
-        "mape": 5.88
-      },
-      "holt_winters": {
-        "mae": 1.95,
-        "mape": 5.94
-      },
-      "elegido": "ensamble",
-      "metodo_publicado": "Ensamble: promedio de SARIMAX e ingenuo estacional",
-      "mae_publicado": 1.92,
-      "meses_entrenamiento": 129
-    },
-    "Isla Mujeres": {
-      "ingenuo": {
-        "mae": 7.55,
-        "mape": 24.47
-      },
-      "modelo": {
-        "mae": 8.28,
-        "mape": 25.36
-      },
-      "ensamble": {
-        "mae": 7.88,
-        "mape": 24.86
-      },
-      "holt_winters": {
-        "mae": 8.87,
-        "mape": 24.36
-      },
-      "elegido": "ingenuo",
-      "metodo_publicado": "Ingenuo estacional (mismo mes del año anterior)",
-      "mae_publicado": 7.55,
-      "meses_entrenamiento": 129
-    },
-    "Ixtapa - Zihuatanejo": {
-      "ingenuo": {
-        "mae": 4.66,
-        "mape": 8.58
-      },
-      "modelo": {
-        "mae": 3.74,
-        "mape": 6.58
-      },
-      "ensamble": {
-        "mae": 3.53,
-        "mape": 6.49
-      },
-      "holt_winters": {
-        "mae": 4.61,
-        "mape": 8.51
-      },
-      "elegido": "ensamble",
-      "metodo_publicado": "Ensamble: promedio de SARIMAX e ingenuo estacional",
-      "mae_publicado": 3.53,
-      "meses_entrenamiento": 129
-    },
-    "La Paz": {
-      "ingenuo": {
-        "mae": 2.97,
-        "mape": 4.83
-      },
-      "modelo": {
-        "mae": 6.12,
-        "mape": 9.23
-      },
-      "ensamble": {
-        "mae": 3.83,
-        "mape": 5.9
-      },
-      "holt_winters": {
-        "mae": 2.94,
-        "mape": 4.73
-      },
-      "elegido": "holt_winters",
-      "metodo_publicado": "Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",
-      "mae_publicado": 2.94,
-      "meses_entrenamiento": 129
-    },
-    "León": {
-      "ingenuo": {
-        "mae": 4.55,
-        "mape": 12.93
-      },
-      "modelo": {
-        "mae": 3.98,
+        "mae": 4.57,
         "mape": 11.34
       },
       "ensamble": {
-        "mae": 3.88,
-        "mape": 11.29
+        "mae": 5.01,
+        "mape": 12.48
       },
       "holt_winters": {
-        "mae": 3.73,
-        "mape": 10.58
+        "mae": 6.31,
+        "mape": 15.73
       },
-      "elegido": "holt_winters",
-      "metodo_publicado": "Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",
-      "mae_publicado": 3.73,
-      "meses_entrenamiento": 129
+      "elegido": "modelo",
+      "metodo_publicado": "SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",
+      "mae_publicado": 4.57,
+      "meses_entrenamiento": 130
     },
-    "Loreto": {
+    "Colima": {
       "ingenuo": {
-        "mae": 9.08,
-        "mape": 15.6
+        "mae": 13.36,
+        "mape": 24.14
       },
       "modelo": {
-        "mae": 9.59,
-        "mape": 17.05
+        "mae": 11.9,
+        "mape": 20.84
       },
       "ensamble": {
-        "mae": 8.57,
-        "mape": 14.76
+        "mae": 12.4,
+        "mape": 22.05
       },
       "holt_winters": {
-        "mae": 6.67,
-        "mape": 11.95
+        "mae": 12.94,
+        "mape": 22.68
+      },
+      "elegido": "modelo",
+      "metodo_publicado": "SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",
+      "mae_publicado": 11.9,
+      "meses_entrenamiento": 130
+    },
+    "Comitán de Domínguez": {
+      "ingenuo": {
+        "mae": 4.89,
+        "mape": 18.31
+      },
+      "modelo": {
+        "mae": 1.38,
+        "mape": 5.17
+      },
+      "ensamble": {
+        "mae": 2.99,
+        "mape": 11.09
+      },
+      "holt_winters": {
+        "mae": 1.5,
+        "mape": 5.48
+      },
+      "elegido": "modelo",
+      "metodo_publicado": "SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",
+      "mae_publicado": 1.38,
+      "meses_entrenamiento": 130
+    },
+    "Cozumel": {
+      "ingenuo": {
+        "mae": 2.85,
+        "mape": 5.18
+      },
+      "modelo": {
+        "mae": 2.6,
+        "mape": 4.45
+      },
+      "ensamble": {
+        "mae": 2.55,
+        "mape": 4.47
+      },
+      "holt_winters": {
+        "mae": 2.68,
+        "mape": 5.03
+      },
+      "elegido": "ensamble",
+      "metodo_publicado": "Ensamble: promedio de SARIMAX e ingenuo estacional",
+      "mae_publicado": 2.55,
+      "meses_entrenamiento": 130
+    },
+    "Culiacán": {
+      "ingenuo": {
+        "mae": 6.28,
+        "mape": 18.07
+      },
+      "modelo": {
+        "mae": 5.89,
+        "mape": 17.41
+      },
+      "ensamble": {
+        "mae": 5.39,
+        "mape": 15.54
+      },
+      "holt_winters": {
+        "mae": 3.44,
+        "mape": 9.22
       },
       "elegido": "holt_winters",
       "metodo_publicado": "Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",
-      "mae_publicado": 6.67,
-      "meses_entrenamiento": 122
+      "mae_publicado": 3.44,
+      "meses_entrenamiento": 130
     },
-    "Los Cabos": {
+    "Durango": {
       "ingenuo": {
-        "mae": 2.53,
-        "mape": 3.66
+        "mae": 2.8,
+        "mape": 5.54
       },
       "modelo": {
         "mae": 2.66,
-        "mape": 3.72
+        "mape": 5.05
       },
       "ensamble": {
-        "mae": 1.28,
-        "mape": 1.89
+        "mae": 2.66,
+        "mape": 5.15
       },
       "holt_winters": {
-        "mae": 3.32,
-        "mape": 4.58
+        "mae": 3.71,
+        "mape": 7.26
+      },
+      "elegido": "modelo",
+      "metodo_publicado": "SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",
+      "mae_publicado": 2.66,
+      "meses_entrenamiento": 130
+    },
+    "El Fuerte": {
+      "ingenuo": {
+        "mae": 5.84,
+        "mape": 21.58
+      },
+      "modelo": {
+        "mae": 5.85,
+        "mape": 21.52
+      },
+      "ensamble": {
+        "mae": 5.32,
+        "mape": 19.63
+      },
+      "holt_winters": {
+        "mae": 5.21,
+        "mape": 19.23
+      },
+      "elegido": "holt_winters",
+      "metodo_publicado": "Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",
+      "mae_publicado": 5.21,
+      "meses_entrenamiento": 130
+    },
+    "Guadalajara": {
+      "ingenuo": {
+        "mae": 2.77,
+        "mape": 5.82
+      },
+      "modelo": {
+        "mae": 2.93,
+        "mape": 6.03
+      },
+      "ensamble": {
+        "mae": 2.44,
+        "mape": 5.1
+      },
+      "holt_winters": {
+        "mae": 3.11,
+        "mape": 6.6
       },
       "elegido": "ensamble",
       "metodo_publicado": "Ensamble: promedio de SARIMAX e ingenuo estacional",
-      "mae_publicado": 1.28,
-      "meses_entrenamiento": 129
+      "mae_publicado": 2.44,
+      "meses_entrenamiento": 130
+    },
+    "Guanajuato": {
+      "ingenuo": {
+        "mae": 3.37,
+        "mape": 8.59
+      },
+      "modelo": {
+        "mae": 2.93,
+        "mape": 7.77
+      },
+      "ensamble": {
+        "mae": 2.81,
+        "mape": 7.17
+      },
+      "holt_winters": {
+        "mae": 3.33,
+        "mape": 8.33
+      },
+      "elegido": "ensamble",
+      "metodo_publicado": "Ensamble: promedio de SARIMAX e ingenuo estacional",
+      "mae_publicado": 2.81,
+      "meses_entrenamiento": 130
+    },
+    "Hermosillo": {
+      "ingenuo": {
+        "mae": 7.05,
+        "mape": 13.83
+      },
+      "modelo": {
+        "mae": 4.62,
+        "mape": 9.07
+      },
+      "ensamble": {
+        "mae": 5.34,
+        "mape": 10.6
+      },
+      "holt_winters": {
+        "mae": 6.38,
+        "mape": 12.97
+      },
+      "elegido": "modelo",
+      "metodo_publicado": "SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",
+      "mae_publicado": 4.62,
+      "meses_entrenamiento": 130
+    },
+    "Irapuato": {
+      "ingenuo": {
+        "mae": 2.28,
+        "mape": 7.02
+      },
+      "modelo": {
+        "mae": 1.92,
+        "mape": 5.7
+      },
+      "ensamble": {
+        "mae": 1.99,
+        "mape": 6.05
+      },
+      "holt_winters": {
+        "mae": 2.04,
+        "mape": 6.15
+      },
+      "elegido": "modelo",
+      "metodo_publicado": "SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",
+      "mae_publicado": 1.92,
+      "meses_entrenamiento": 130
+    },
+    "Isla Mujeres": {
+      "ingenuo": {
+        "mae": 7.6,
+        "mape": 24.7
+      },
+      "modelo": {
+        "mae": 8.63,
+        "mape": 27.51
+      },
+      "ensamble": {
+        "mae": 8.08,
+        "mape": 26.05
+      },
+      "holt_winters": {
+        "mae": 8.26,
+        "mape": 24.96
+      },
+      "elegido": "ingenuo",
+      "metodo_publicado": "Ingenuo estacional (mismo mes del año anterior)",
+      "mae_publicado": 7.6,
+      "meses_entrenamiento": 130
+    },
+    "Ixtapa - Zihuatanejo": {
+      "ingenuo": {
+        "mae": 4.85,
+        "mape": 9.15
+      },
+      "modelo": {
+        "mae": 3.35,
+        "mape": 6.18
+      },
+      "ensamble": {
+        "mae": 3.53,
+        "mape": 6.73
+      },
+      "holt_winters": {
+        "mae": 5.01,
+        "mape": 9.47
+      },
+      "elegido": "modelo",
+      "metodo_publicado": "SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",
+      "mae_publicado": 3.35,
+      "meses_entrenamiento": 130
+    },
+    "La Paz": {
+      "ingenuo": {
+        "mae": 3.24,
+        "mape": 5.26
+      },
+      "modelo": {
+        "mae": 4.64,
+        "mape": 7.13
+      },
+      "ensamble": {
+        "mae": 3.29,
+        "mape": 5.18
+      },
+      "holt_winters": {
+        "mae": 3.23,
+        "mape": 5.21
+      },
+      "elegido": "holt_winters",
+      "metodo_publicado": "Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",
+      "mae_publicado": 3.23,
+      "meses_entrenamiento": 130
+    },
+    "León": {
+      "ingenuo": {
+        "mae": 4.71,
+        "mape": 13.37
+      },
+      "modelo": {
+        "mae": 4.02,
+        "mape": 11.29
+      },
+      "ensamble": {
+        "mae": 3.97,
+        "mape": 11.49
+      },
+      "holt_winters": {
+        "mae": 3.86,
+        "mape": 10.85
+      },
+      "elegido": "holt_winters",
+      "metodo_publicado": "Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",
+      "mae_publicado": 3.86,
+      "meses_entrenamiento": 130
+    },
+    "Loreto": {
+      "ingenuo": {
+        "mae": 7.69,
+        "mape": 14.03
+      },
+      "modelo": {
+        "mae": 10.27,
+        "mape": 17.86
+      },
+      "ensamble": {
+        "mae": 8.55,
+        "mape": 15.14
+      },
+      "holt_winters": {
+        "mae": 8.87,
+        "mape": 16.4
+      },
+      "elegido": "ingenuo",
+      "metodo_publicado": "Ingenuo estacional (mismo mes del año anterior)",
+      "mae_publicado": 7.69,
+      "meses_entrenamiento": 130
+    },
+    "Los Cabos": {
+      "ingenuo": {
+        "mae": 2.19,
+        "mape": 3.15
+      },
+      "modelo": {
+        "mae": 2.56,
+        "mape": 3.58
+      },
+      "ensamble": {
+        "mae": 1.14,
+        "mape": 1.67
+      },
+      "holt_winters": {
+        "mae": 2.71,
+        "mape": 3.86
+      },
+      "elegido": "ensamble",
+      "metodo_publicado": "Ensamble: promedio de SARIMAX e ingenuo estacional",
+      "mae_publicado": 1.14,
+      "meses_entrenamiento": 130
     },
     "Los Mochis": {
       "ingenuo": {
-        "mae": 4.45,
-        "mape": 10.81
+        "mae": 4.46,
+        "mape": 10.84
       },
       "modelo": {
-        "mae": 6.31,
-        "mape": 13.33
+        "mae": 6.05,
+        "mape": 13.08
       },
       "ensamble": {
-        "mae": 5.12,
-        "mape": 11.61
+        "mae": 5.15,
+        "mape": 11.75
       },
       "holt_winters": {
-        "mae": 6.99,
-        "mape": 15.19
+        "mae": 7.19,
+        "mape": 16.17
       },
       "elegido": "ingenuo",
       "metodo_publicado": "Ingenuo estacional (mismo mes del año anterior)",
-      "mae_publicado": 4.45,
-      "meses_entrenamiento": 129
+      "mae_publicado": 4.46,
+      "meses_entrenamiento": 130
     },
     "Manzanillo": {
       "ingenuo": {
-        "mae": 5.31,
-        "mape": 9.34
+        "mae": 5.53,
+        "mape": 9.68
       },
       "modelo": {
-        "mae": 5.32,
-        "mape": 9.03
+        "mae": 5.85,
+        "mape": 9.83
       },
       "ensamble": {
-        "mae": 4.76,
-        "mape": 8.28
+        "mae": 4.79,
+        "mape": 8.19
       },
       "holt_winters": {
-        "mae": 3.93,
-        "mape": 6.76
+        "mae": 4.87,
+        "mape": 8.21
       },
-      "elegido": "holt_winters",
-      "metodo_publicado": "Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",
-      "mae_publicado": 3.93,
-      "meses_entrenamiento": 129
+      "elegido": "ensamble",
+      "metodo_publicado": "Ensamble: promedio de SARIMAX e ingenuo estacional",
+      "mae_publicado": 4.79,
+      "meses_entrenamiento": 130
     },
     "Mazatlán": {
       "ingenuo": {
-        "mae": 6.83,
-        "mape": 11.69
+        "mae": 6.13,
+        "mape": 10.68
       },
       "modelo": {
-        "mae": 2.97,
-        "mape": 5.38
+        "mae": 3.24,
+        "mape": 5.97
       },
       "ensamble": {
-        "mae": 3.71,
-        "mape": 6.47
+        "mae": 3.3,
+        "mape": 5.92
       },
       "holt_winters": {
-        "mae": 4.86,
-        "mape": 8.5
+        "mae": 7.02,
+        "mape": 12.37
       },
       "elegido": "modelo",
       "metodo_publicado": "SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",
-      "mae_publicado": 2.97,
-      "meses_entrenamiento": 129
+      "mae_publicado": 3.24,
+      "meses_entrenamiento": 130
     },
     "Mexicali": {
       "ingenuo": {
-        "mae": 2.76,
-        "mape": 5.2
+        "mae": 2.75,
+        "mape": 5.19
       },
       "modelo": {
-        "mae": 5.44,
-        "mape": 10.68
+        "mae": 5.87,
+        "mape": 11.49
       },
       "ensamble": {
-        "mae": 3.85,
-        "mape": 7.48
+        "mae": 4.03,
+        "mape": 7.83
       },
       "holt_winters": {
-        "mae": 3.48,
-        "mape": 6.56
+        "mae": 5.86,
+        "mape": 11.54
       },
       "elegido": "ingenuo",
       "metodo_publicado": "Ingenuo estacional (mismo mes del año anterior)",
-      "mae_publicado": 2.76,
-      "meses_entrenamiento": 129
+      "mae_publicado": 2.75,
+      "meses_entrenamiento": 130
     },
     "Monterrey": {
       "ingenuo": {
-        "mae": 3.83,
-        "mape": 6.23
+        "mae": 3.79,
+        "mape": 6.17
       },
       "modelo": {
-        "mae": 2.15,
-        "mape": 3.53
+        "mae": 1.91,
+        "mape": 3.1
       },
       "ensamble": {
-        "mae": 2.65,
-        "mape": 4.34
+        "mae": 2.25,
+        "mape": 3.67
       },
       "holt_winters": {
-        "mae": 3.08,
-        "mape": 5.02
+        "mae": 2.36,
+        "mape": 3.84
       },
       "elegido": "modelo",
       "metodo_publicado": "SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",
-      "mae_publicado": 2.15,
-      "meses_entrenamiento": 129
+      "mae_publicado": 1.91,
+      "meses_entrenamiento": 130
     },
     "Morelia": {
       "ingenuo": {
-        "mae": 6.61,
-        "mape": 11.27
-      },
-      "modelo": {
-        "mae": 6.17,
-        "mape": 10.16
-      },
-      "ensamble": {
-        "mae": 6.24,
-        "mape": 10.44
-      },
-      "holt_winters": {
-        "mae": 4.0,
-        "mape": 6.74
-      },
-      "elegido": "holt_winters",
-      "metodo_publicado": "Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",
-      "mae_publicado": 4.0,
-      "meses_entrenamiento": 129
-    },
-    "Mérida": {
-      "ingenuo": {
-        "mae": 4.08,
-        "mape": 8.19
-      },
-      "modelo": {
-        "mae": 5.23,
-        "mape": 9.8
-      },
-      "ensamble": {
-        "mae": 4.34,
-        "mape": 8.44
-      },
-      "holt_winters": {
-        "mae": 6.46,
-        "mape": 12.49
-      },
-      "elegido": "ingenuo",
-      "metodo_publicado": "Ingenuo estacional (mismo mes del año anterior)",
-      "mae_publicado": 4.08,
-      "meses_entrenamiento": 129
-    },
-    "Nuevo Nayarit": {
-      "ingenuo": {
-        "mae": 3.27,
-        "mape": 4.83
-      },
-      "modelo": {
-        "mae": 2.47,
-        "mape": 3.42
-      },
-      "ensamble": {
-        "mae": 1.55,
-        "mape": 2.42
-      },
-      "holt_winters": {
-        "mae": 2.94,
-        "mape": 4.15
-      },
-      "elegido": "ensamble",
-      "metodo_publicado": "Ensamble: promedio de SARIMAX e ingenuo estacional",
-      "mae_publicado": 1.55,
-      "meses_entrenamiento": 129
-    },
-    "Oaxaca": {
-      "ingenuo": {
-        "mae": 3.1,
-        "mape": 6.1
-      },
-      "modelo": {
-        "mae": 2.91,
-        "mape": 5.61
-      },
-      "ensamble": {
-        "mae": 1.84,
-        "mape": 3.61
-      },
-      "holt_winters": {
-        "mae": 2.35,
-        "mape": 4.49
-      },
-      "elegido": "ensamble",
-      "metodo_publicado": "Ensamble: promedio de SARIMAX e ingenuo estacional",
-      "mae_publicado": 1.84,
-      "meses_entrenamiento": 129
-    },
-    "Pachuca": {
-      "ingenuo": {
-        "mae": 6.84,
-        "mape": 11.07
-      },
-      "modelo": {
-        "mae": 9.47,
-        "mape": 14.63
-      },
-      "ensamble": {
-        "mae": 5.17,
-        "mape": 8.03
-      },
-      "holt_winters": {
-        "mae": 5.08,
-        "mape": 8.02
-      },
-      "elegido": "holt_winters",
-      "metodo_publicado": "Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",
-      "mae_publicado": 5.08,
-      "meses_entrenamiento": 129
-    },
-    "Palenque": {
-      "ingenuo": {
-        "mae": 4.19,
+        "mae": 5.76,
         "mape": 10.01
       },
       "modelo": {
-        "mae": 5.31,
-        "mape": 12.86
+        "mae": 6.58,
+        "mape": 10.69
       },
       "ensamble": {
-        "mae": 4.65,
-        "mape": 11.1
+        "mae": 5.44,
+        "mape": 9.08
       },
       "holt_winters": {
-        "mae": 3.71,
-        "mape": 8.78
+        "mae": 4.34,
+        "mape": 7.87
       },
       "elegido": "holt_winters",
       "metodo_publicado": "Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",
-      "mae_publicado": 3.71,
-      "meses_entrenamiento": 129
+      "mae_publicado": 4.34,
+      "meses_entrenamiento": 130
     },
-    "Piedras Negras": {
+    "Mérida": {
       "ingenuo": {
-        "mae": 6.85,
-        "mape": 14.8
+        "mae": 4.01,
+        "mape": 8.08
       },
       "modelo": {
-        "mae": 6.44,
-        "mape": 14.95
+        "mae": 2.67,
+        "mape": 5.23
       },
       "ensamble": {
-        "mae": 5.5,
-        "mape": 12.53
+        "mae": 3.25,
+        "mape": 6.47
       },
       "holt_winters": {
-        "mae": 4.76,
-        "mape": 10.18
-      },
-      "elegido": "holt_winters",
-      "metodo_publicado": "Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",
-      "mae_publicado": 4.76,
-      "meses_entrenamiento": 129
-    },
-    "Playas de Rosarito": {
-      "ingenuo": {
-        "mae": 3.53,
-        "mape": 10.33
-      },
-      "modelo": {
-        "mae": 2.21,
-        "mape": 6.69
-      },
-      "ensamble": {
-        "mae": 2.48,
-        "mape": 7.52
-      },
-      "holt_winters": {
-        "mae": 2.72,
-        "mape": 8.22
+        "mae": 3.58,
+        "mape": 7.16
       },
       "elegido": "modelo",
       "metodo_publicado": "SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",
-      "mae_publicado": 2.21,
-      "meses_entrenamiento": 129
+      "mae_publicado": 2.67,
+      "meses_entrenamiento": 130
     },
-    "Puebla": {
+    "Nuevo Nayarit": {
       "ingenuo": {
-        "mae": 1.21,
-        "mape": 1.96
+        "mae": 2.57,
+        "mape": 3.67
       },
       "modelo": {
-        "mae": 3.07,
-        "mape": 5.03
+        "mae": 2.75,
+        "mape": 3.87
       },
       "ensamble": {
-        "mae": 1.82,
-        "mape": 2.96
+        "mae": 1.32,
+        "mape": 2.04
       },
       "holt_winters": {
-        "mae": 1.46,
-        "mape": 2.44
+        "mae": 2.83,
+        "mape": 3.99
       },
-      "elegido": "ingenuo",
-      "metodo_publicado": "Ingenuo estacional (mismo mes del año anterior)",
-      "mae_publicado": 1.21,
-      "meses_entrenamiento": 129
+      "elegido": "ensamble",
+      "metodo_publicado": "Ensamble: promedio de SARIMAX e ingenuo estacional",
+      "mae_publicado": 1.32,
+      "meses_entrenamiento": 130
     },
-    "Puerto Escondido": {
+    "Oaxaca": {
       "ingenuo": {
-        "mae": 3.12,
-        "mape": 6.55
+        "mae": 3.03,
+        "mape": 5.97
       },
       "modelo": {
-        "mae": 4.5,
-        "mape": 9.75
+        "mae": 2.58,
+        "mape": 4.92
       },
       "ensamble": {
-        "mae": 3.54,
-        "mape": 7.62
+        "mae": 2.12,
+        "mape": 4.14
       },
       "holt_winters": {
-        "mae": 2.07,
-        "mape": 4.2
+        "mae": 2.25,
+        "mape": 4.44
+      },
+      "elegido": "ensamble",
+      "metodo_publicado": "Ensamble: promedio de SARIMAX e ingenuo estacional",
+      "mae_publicado": 2.12,
+      "meses_entrenamiento": 130
+    },
+    "Pachuca": {
+      "ingenuo": {
+        "mae": 6.42,
+        "mape": 10.41
+      },
+      "modelo": {
+        "mae": 7.59,
+        "mape": 11.71
+      },
+      "ensamble": {
+        "mae": 5.35,
+        "mape": 8.39
+      },
+      "holt_winters": {
+        "mae": 5.09,
+        "mape": 8.04
       },
       "elegido": "holt_winters",
       "metodo_publicado": "Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",
-      "mae_publicado": 2.07,
-      "meses_entrenamiento": 129
+      "mae_publicado": 5.09,
+      "meses_entrenamiento": 130
+    },
+    "Palenque": {
+      "ingenuo": {
+        "mae": 4.05,
+        "mape": 9.62
+      },
+      "modelo": {
+        "mae": 4.98,
+        "mape": 12.06
+      },
+      "ensamble": {
+        "mae": 4.27,
+        "mape": 10.09
+      },
+      "holt_winters": {
+        "mae": 4.06,
+        "mape": 9.71
+      },
+      "elegido": "ingenuo",
+      "metodo_publicado": "Ingenuo estacional (mismo mes del año anterior)",
+      "mae_publicado": 4.05,
+      "meses_entrenamiento": 130
+    },
+    "Piedras Negras": {
+      "ingenuo": {
+        "mae": 5.72,
+        "mape": 12.41
+      },
+      "modelo": {
+        "mae": 7.0,
+        "mape": 16.19
+      },
+      "ensamble": {
+        "mae": 5.24,
+        "mape": 11.99
+      },
+      "holt_winters": {
+        "mae": 3.72,
+        "mape": 8.35
+      },
+      "elegido": "holt_winters",
+      "metodo_publicado": "Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",
+      "mae_publicado": 3.72,
+      "meses_entrenamiento": 130
+    },
+    "Playas de Rosarito": {
+      "ingenuo": {
+        "mae": 3.48,
+        "mape": 10.22
+      },
+      "modelo": {
+        "mae": 2.78,
+        "mape": 8.63
+      },
+      "ensamble": {
+        "mae": 2.71,
+        "mape": 8.34
+      },
+      "holt_winters": {
+        "mae": 3.0,
+        "mape": 9.31
+      },
+      "elegido": "ensamble",
+      "metodo_publicado": "Ensamble: promedio de SARIMAX e ingenuo estacional",
+      "mae_publicado": 2.71,
+      "meses_entrenamiento": 130
+    },
+    "Puebla": {
+      "ingenuo": {
+        "mae": 1.14,
+        "mape": 1.85
+      },
+      "modelo": {
+        "mae": 4.62,
+        "mape": 7.53
+      },
+      "ensamble": {
+        "mae": 2.29,
+        "mape": 3.7
+      },
+      "holt_winters": {
+        "mae": 2.45,
+        "mape": 4.11
+      },
+      "elegido": "ingenuo",
+      "metodo_publicado": "Ingenuo estacional (mismo mes del año anterior)",
+      "mae_publicado": 1.14,
+      "meses_entrenamiento": 130
+    },
+    "Puerto Escondido": {
+      "ingenuo": {
+        "mae": 2.64,
+        "mape": 5.26
+      },
+      "modelo": {
+        "mae": 4.1,
+        "mape": 9.02
+      },
+      "ensamble": {
+        "mae": 3.11,
+        "mape": 6.6
+      },
+      "holt_winters": {
+        "mae": 1.72,
+        "mape": 3.39
+      },
+      "elegido": "holt_winters",
+      "metodo_publicado": "Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",
+      "mae_publicado": 1.72,
+      "meses_entrenamiento": 130
     },
     "Puerto Vallarta": {
       "ingenuo": {
@@ -937,47 +937,47 @@
     },
     "Querétaro": {
       "ingenuo": {
-        "mae": 4.17,
-        "mape": 7.46
+        "mae": 4.0,
+        "mape": 7.22
       },
       "modelo": {
-        "mae": 2.41,
-        "mape": 4.24
+        "mae": 5.93,
+        "mape": 10.91
       },
       "ensamble": {
-        "mae": 3.09,
-        "mape": 5.46
+        "mae": 4.67,
+        "mape": 8.54
       },
       "holt_winters": {
-        "mae": 3.07,
-        "mape": 5.47
+        "mae": 4.8,
+        "mape": 8.76
       },
-      "elegido": "modelo",
-      "metodo_publicado": "SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",
-      "mae_publicado": 2.41,
-      "meses_entrenamiento": 129
+      "elegido": "ingenuo",
+      "metodo_publicado": "Ingenuo estacional (mismo mes del año anterior)",
+      "mae_publicado": 4.0,
+      "meses_entrenamiento": 130
     },
     "Riviera Maya": {
       "ingenuo": {
-        "mae": 5.2,
-        "mape": 8.61
+        "mae": 4.89,
+        "mape": 8.1
       },
       "modelo": {
-        "mae": 7.59,
-        "mape": 11.9
+        "mae": 7.19,
+        "mape": 11.89
       },
       "ensamble": {
-        "mae": 4.58,
-        "mape": 7.81
+        "mae": 4.67,
+        "mape": 8.22
       },
       "holt_winters": {
-        "mae": 6.03,
-        "mape": 9.11
+        "mae": 6.05,
+        "mape": 9.4
       },
       "elegido": "ensamble",
       "metodo_publicado": "Ensamble: promedio de SARIMAX e ingenuo estacional",
-      "mae_publicado": 4.58,
-      "meses_entrenamiento": 129
+      "mae_publicado": 4.67,
+      "meses_entrenamiento": 130
     },
     "Salamanca": {
       "ingenuo": {
@@ -1003,421 +1003,421 @@
     },
     "San Cristóbal de las Casas": {
       "ingenuo": {
-        "mae": 3.31,
-        "mape": 11.23
+        "mae": 2.96,
+        "mape": 9.9
       },
       "modelo": {
-        "mae": 2.01,
-        "mape": 7.7
+        "mae": 2.08,
+        "mape": 8.05
       },
       "ensamble": {
-        "mae": 2.07,
-        "mape": 7.18
+        "mae": 1.83,
+        "mape": 6.37
       },
       "holt_winters": {
-        "mae": 2.28,
-        "mape": 7.63
+        "mae": 1.68,
+        "mape": 6.02
       },
-      "elegido": "modelo",
-      "metodo_publicado": "SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",
-      "mae_publicado": 2.01,
-      "meses_entrenamiento": 129
+      "elegido": "holt_winters",
+      "metodo_publicado": "Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",
+      "mae_publicado": 1.68,
+      "meses_entrenamiento": 130
     },
     "San Felipe": {
       "ingenuo": {
-        "mae": 4.7,
-        "mape": 17.03
+        "mae": 4.98,
+        "mape": 18.96
       },
       "modelo": {
-        "mae": 4.86,
-        "mape": 18.56
+        "mae": 5.14,
+        "mape": 20.46
       },
       "ensamble": {
-        "mae": 3.64,
-        "mape": 13.73
+        "mae": 3.91,
+        "mape": 15.65
       },
       "holt_winters": {
-        "mae": 5.67,
-        "mape": 26.45
+        "mae": 5.95,
+        "mape": 28.63
       },
       "elegido": "ensamble",
       "metodo_publicado": "Ensamble: promedio de SARIMAX e ingenuo estacional",
-      "mae_publicado": 3.64,
+      "mae_publicado": 3.91,
       "meses_entrenamiento": 123
     },
     "San Juan de los Lagos": {
       "ingenuo": {
-        "mae": 4.2,
-        "mape": 12.42
+        "mae": 4.35,
+        "mape": 12.6
       },
       "modelo": {
-        "mae": 4.47,
-        "mape": 14.67
+        "mae": 4.41,
+        "mape": 14.35
       },
       "ensamble": {
-        "mae": 3.79,
-        "mape": 12.09
+        "mae": 4.06,
+        "mape": 12.64
       },
       "holt_winters": {
-        "mae": 4.04,
-        "mape": 13.2
+        "mae": 4.51,
+        "mape": 14.26
       },
       "elegido": "ensamble",
       "metodo_publicado": "Ensamble: promedio de SARIMAX e ingenuo estacional",
-      "mae_publicado": 3.79,
-      "meses_entrenamiento": 129
+      "mae_publicado": 4.06,
+      "meses_entrenamiento": 130
     },
     "San Juan del Río": {
       "ingenuo": {
-        "mae": 12.21,
-        "mape": 37.13
+        "mae": 12.74,
+        "mape": 41.15
       },
       "modelo": {
-        "mae": 8.9,
-        "mape": 29.46
+        "mae": 9.17,
+        "mape": 33.27
       },
       "ensamble": {
-        "mae": 10.14,
-        "mape": 32.37
+        "mae": 10.16,
+        "mape": 35.42
       },
       "holt_winters": {
-        "mae": 9.23,
-        "mape": 29.65
+        "mae": 8.17,
+        "mape": 27.83
       },
-      "elegido": "modelo",
-      "metodo_publicado": "SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",
-      "mae_publicado": 8.9,
-      "meses_entrenamiento": 129
+      "elegido": "holt_winters",
+      "metodo_publicado": "Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",
+      "mae_publicado": 8.17,
+      "meses_entrenamiento": 130
     },
     "San Luis Potosí": {
       "ingenuo": {
-        "mae": 3.7,
-        "mape": 7.36
+        "mae": 3.81,
+        "mape": 7.53
       },
       "modelo": {
-        "mae": 2.91,
-        "mape": 5.89
+        "mae": 3.4,
+        "mape": 6.74
       },
       "ensamble": {
-        "mae": 3.01,
-        "mape": 6.05
+        "mae": 3.23,
+        "mape": 6.42
       },
       "holt_winters": {
-        "mae": 4.64,
-        "mape": 9.19
+        "mae": 4.75,
+        "mape": 9.34
       },
-      "elegido": "modelo",
-      "metodo_publicado": "SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",
-      "mae_publicado": 2.91,
-      "meses_entrenamiento": 129
+      "elegido": "ensamble",
+      "metodo_publicado": "Ensamble: promedio de SARIMAX e ingenuo estacional",
+      "mae_publicado": 3.23,
+      "meses_entrenamiento": 130
     },
     "San Miguel de Allende": {
       "ingenuo": {
-        "mae": 4.59,
-        "mape": 11.69
+        "mae": 4.45,
+        "mape": 11.38
       },
       "modelo": {
-        "mae": 3.46,
-        "mape": 9.04
+        "mae": 4.18,
+        "mape": 10.86
       },
       "ensamble": {
-        "mae": 3.96,
-        "mape": 10.21
+        "mae": 4.32,
+        "mape": 11.12
       },
       "holt_winters": {
-        "mae": 4.46,
-        "mape": 11.9
+        "mae": 5.14,
+        "mape": 13.81
       },
       "elegido": "modelo",
       "metodo_publicado": "SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",
-      "mae_publicado": 3.46,
-      "meses_entrenamiento": 129
+      "mae_publicado": 4.18,
+      "meses_entrenamiento": 130
     },
     "Taxco": {
       "ingenuo": {
-        "mae": 3.85,
-        "mape": 15.45
+        "mae": 3.96,
+        "mape": 15.97
       },
       "modelo": {
-        "mae": 4.1,
-        "mape": 18.24
+        "mae": 3.41,
+        "mape": 14.76
       },
       "ensamble": {
-        "mae": 3.54,
-        "mape": 15.53
+        "mae": 3.28,
+        "mape": 13.94
       },
       "holt_winters": {
-        "mae": 3.3,
-        "mape": 14.45
+        "mae": 2.59,
+        "mape": 10.85
       },
       "elegido": "holt_winters",
       "metodo_publicado": "Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",
-      "mae_publicado": 3.3,
-      "meses_entrenamiento": 129
+      "mae_publicado": 2.59,
+      "meses_entrenamiento": 130
     },
     "Tecate": {
       "ingenuo": {
-        "mae": 6.36,
-        "mape": 12.32
+        "mae": 6.37,
+        "mape": 12.34
       },
       "modelo": {
-        "mae": 5.66,
-        "mape": 10.46
+        "mae": 4.14,
+        "mape": 7.46
       },
       "ensamble": {
-        "mae": 6.0,
-        "mape": 11.37
+        "mae": 5.07,
+        "mape": 9.57
       },
       "holt_winters": {
-        "mae": 7.6,
-        "mape": 14.45
+        "mae": 5.86,
+        "mape": 11.03
       },
       "elegido": "modelo",
       "metodo_publicado": "SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",
-      "mae_publicado": 5.66,
-      "meses_entrenamiento": 129
+      "mae_publicado": 4.14,
+      "meses_entrenamiento": 130
     },
     "Tequisquiapan": {
       "ingenuo": {
-        "mae": 9.69,
-        "mape": 50.29
+        "mae": 10.64,
+        "mape": 56.56
       },
       "modelo": {
-        "mae": 8.57,
-        "mape": 45.89
+        "mae": 9.98,
+        "mape": 54.32
       },
       "ensamble": {
-        "mae": 9.13,
-        "mape": 48.09
+        "mae": 10.31,
+        "mape": 55.44
       },
       "holt_winters": {
-        "mae": 9.45,
-        "mape": 50.04
+        "mae": 11.59,
+        "mape": 62.48
       },
       "elegido": "modelo",
       "metodo_publicado": "SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",
-      "mae_publicado": 8.57,
-      "meses_entrenamiento": 129
+      "mae_publicado": 9.98,
+      "meses_entrenamiento": 130
     },
     "Tijuana": {
       "ingenuo": {
-        "mae": 3.35,
-        "mape": 4.85
+        "mae": 3.15,
+        "mape": 4.55
       },
       "modelo": {
-        "mae": 6.24,
-        "mape": 9.29
+        "mae": 4.35,
+        "mape": 6.32
       },
       "ensamble": {
-        "mae": 3.64,
-        "mape": 5.32
+        "mae": 2.92,
+        "mape": 4.2
       },
       "holt_winters": {
-        "mae": 3.5,
-        "mape": 5.1
+        "mae": 2.9,
+        "mape": 4.19
       },
-      "elegido": "ingenuo",
-      "metodo_publicado": "Ingenuo estacional (mismo mes del año anterior)",
-      "mae_publicado": 3.35,
-      "meses_entrenamiento": 129
+      "elegido": "holt_winters",
+      "metodo_publicado": "Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",
+      "mae_publicado": 2.9,
+      "meses_entrenamiento": 130
     },
     "Tlaxcala": {
       "ingenuo": {
-        "mae": 4.56,
-        "mape": 12.47
+        "mae": 4.34,
+        "mape": 11.91
       },
       "modelo": {
-        "mae": 3.14,
-        "mape": 8.31
+        "mae": 2.86,
+        "mape": 7.45
       },
       "ensamble": {
-        "mae": 2.82,
-        "mape": 7.46
+        "mae": 2.79,
+        "mape": 7.41
       },
       "holt_winters": {
-        "mae": 3.72,
-        "mape": 10.29
+        "mae": 2.77,
+        "mape": 7.51
       },
-      "elegido": "ensamble",
-      "metodo_publicado": "Ensamble: promedio de SARIMAX e ingenuo estacional",
-      "mae_publicado": 2.82,
-      "meses_entrenamiento": 129
+      "elegido": "holt_winters",
+      "metodo_publicado": "Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",
+      "mae_publicado": 2.77,
+      "meses_entrenamiento": 130
     },
     "Toluca": {
       "ingenuo": {
-        "mae": 6.82,
-        "mape": 15.42
+        "mae": 6.98,
+        "mape": 15.7
       },
       "modelo": {
-        "mae": 5.68,
-        "mape": 13.29
+        "mae": 5.13,
+        "mape": 12.01
       },
       "ensamble": {
-        "mae": 5.14,
-        "mape": 12.09
+        "mae": 4.75,
+        "mape": 11.21
       },
       "holt_winters": {
-        "mae": 9.15,
-        "mape": 21.28
+        "mae": 7.99,
+        "mape": 18.54
       },
       "elegido": "ensamble",
       "metodo_publicado": "Ensamble: promedio de SARIMAX e ingenuo estacional",
-      "mae_publicado": 5.14,
-      "meses_entrenamiento": 129
+      "mae_publicado": 4.75,
+      "meses_entrenamiento": 130
     },
     "Tonalá Puerto Arista": {
       "ingenuo": {
-        "mae": 5.12,
-        "mape": 14.68
+        "mae": 5.14,
+        "mape": 14.51
       },
       "modelo": {
-        "mae": 4.76,
-        "mape": 12.84
+        "mae": 5.21,
+        "mape": 14.18
       },
       "ensamble": {
-        "mae": 4.67,
-        "mape": 12.97
+        "mae": 4.95,
+        "mape": 13.68
       },
       "holt_winters": {
-        "mae": 4.1,
-        "mape": 11.56
+        "mae": 4.41,
+        "mape": 12.63
       },
       "elegido": "holt_winters",
       "metodo_publicado": "Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",
-      "mae_publicado": 4.1,
-      "meses_entrenamiento": 129
+      "mae_publicado": 4.41,
+      "meses_entrenamiento": 130
     },
     "Tuxtla Gutiérrez": {
       "ingenuo": {
-        "mae": 3.18,
-        "mape": 6.68
+        "mae": 3.83,
+        "mape": 7.91
       },
       "modelo": {
-        "mae": 5.14,
-        "mape": 10.94
+        "mae": 5.34,
+        "mape": 11.07
       },
       "ensamble": {
-        "mae": 3.9,
-        "mape": 8.25
+        "mae": 4.46,
+        "mape": 9.22
       },
       "holt_winters": {
-        "mae": 2.63,
-        "mape": 5.56
+        "mae": 2.82,
+        "mape": 5.77
       },
       "elegido": "holt_winters",
       "metodo_publicado": "Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",
-      "mae_publicado": 2.63,
-      "meses_entrenamiento": 129
+      "mae_publicado": 2.82,
+      "meses_entrenamiento": 130
     },
     "Valle de Bravo": {
       "ingenuo": {
-        "mae": 3.31,
-        "mape": 19.45
+        "mae": 3.36,
+        "mape": 19.64
       },
       "modelo": {
-        "mae": 3.59,
-        "mape": 22.54
+        "mae": 3.55,
+        "mape": 22.3
       },
       "ensamble": {
-        "mae": 3.0,
-        "mape": 18.68
+        "mae": 2.95,
+        "mape": 18.47
       },
       "holt_winters": {
-        "mae": 4.28,
-        "mape": 26.52
+        "mae": 4.24,
+        "mape": 26.27
       },
       "elegido": "ensamble",
       "metodo_publicado": "Ensamble: promedio de SARIMAX e ingenuo estacional",
-      "mae_publicado": 3.0,
+      "mae_publicado": 2.95,
       "meses_entrenamiento": 126
     },
     "Veracruz-Boca del Río": {
       "ingenuo": {
-        "mae": 5.46,
-        "mape": 12.7
+        "mae": 5.29,
+        "mape": 11.9
       },
       "modelo": {
-        "mae": 3.53,
-        "mape": 8.36
+        "mae": 3.85,
+        "mape": 8.77
       },
       "ensamble": {
-        "mae": 4.11,
-        "mape": 9.69
+        "mae": 4.1,
+        "mape": 9.3
       },
       "holt_winters": {
-        "mae": 4.45,
-        "mape": 10.37
+        "mae": 4.92,
+        "mape": 11.22
       },
       "elegido": "modelo",
       "metodo_publicado": "SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",
-      "mae_publicado": 3.53,
-      "meses_entrenamiento": 129
+      "mae_publicado": 3.85,
+      "meses_entrenamiento": 130
     },
     "Villahermosa": {
       "ingenuo": {
-        "mae": 5.22,
-        "mape": 11.21
+        "mae": 5.08,
+        "mape": 10.73
       },
       "modelo": {
-        "mae": 3.02,
-        "mape": 6.21
+        "mae": 2.97,
+        "mape": 6.15
       },
       "ensamble": {
-        "mae": 4.01,
+        "mae": 4.03,
         "mape": 8.44
       },
       "holt_winters": {
-        "mae": 5.49,
-        "mape": 11.52
+        "mae": 4.69,
+        "mape": 9.75
       },
       "elegido": "modelo",
       "metodo_publicado": "SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",
-      "mae_publicado": 3.02,
-      "meses_entrenamiento": 129
+      "mae_publicado": 2.97,
+      "meses_entrenamiento": 130
     },
     "Xalapa": {
       "ingenuo": {
-        "mae": 8.93,
-        "mape": 21.55
+        "mae": 7.86,
+        "mape": 18.73
       },
       "modelo": {
-        "mae": 4.82,
-        "mape": 11.81
+        "mae": 3.01,
+        "mape": 6.94
       },
       "ensamble": {
-        "mae": 6.5,
-        "mape": 15.83
+        "mae": 4.92,
+        "mape": 11.72
       },
       "holt_winters": {
-        "mae": 8.69,
-        "mape": 21.02
+        "mae": 5.75,
+        "mape": 13.88
       },
       "elegido": "modelo",
       "metodo_publicado": "SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",
-      "mae_publicado": 4.82,
-      "meses_entrenamiento": 129
+      "mae_publicado": 3.01,
+      "meses_entrenamiento": 130
     },
     "Zacatecas": {
       "ingenuo": {
-        "mae": 2.19,
-        "mape": 5.91
+        "mae": 2.03,
+        "mape": 5.43
       },
       "modelo": {
-        "mae": 1.96,
-        "mape": 5.65
+        "mae": 1.74,
+        "mape": 4.73
       },
       "ensamble": {
-        "mae": 1.45,
-        "mape": 3.94
+        "mae": 1.56,
+        "mape": 4.09
       },
       "holt_winters": {
-        "mae": 3.32,
-        "mape": 9.27
+        "mae": 3.18,
+        "mape": 8.88
       },
       "elegido": "ensamble",
       "metodo_publicado": "Ensamble: promedio de SARIMAX e ingenuo estacional",
-      "mae_publicado": 1.45,
-      "meses_entrenamiento": 129
+      "mae_publicado": 1.56,
+      "meses_entrenamiento": 130
     }
   }
 }

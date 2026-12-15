@@ -5,7 +5,7 @@
   "title": "Observatorio de Ocupación Hotelera de Colima — dataset curado",
   "description": "Ocupación hotelera mensual de 64 destinos turísticos de México (2016 al último mes publicado por SECTUR) y su pronóstico a 12 meses, con énfasis en Colima (Manzanillo y Colima capital), integrada con tipo de cambio e inflación, y oferta de hospedaje georreferenciada de Colima. Datos limpios, validados y trazables.",
   "homepage": "https://github.com/Chonitoo/observatorio-turismo",
-  "created": "2026-12-12T06:51:23Z",
+  "created": "2026-12-15T11:04:32Z",
   "contributors": [
     {
       "title": "Maximiliano Encarnación Velázquez Rodríguez",
@@ -570,8 +570,8 @@
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "description": "Tipo de cambio FIX e inflación anual (INPC) mensuales.",
-      "bytes": 5980,
-      "hash": "sha256:37031aed2274369735954f12cb079bce6ce9c30e7132c715ce9c550bcef69007",
+      "bytes": 5981,
+      "hash": "sha256:853cc51b5d43055db070408188225213d8ec8db30dd938782df416aa30af6688",
       "rows": 144,
       "schema": {
         "fields": [
@@ -625,9 +625,9 @@
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "description": "Serie continua de ocupación por destino: Base70centros 2016-2024 + Monitoreo Hotelero 2025 al último mes publicado (preliminar).",
-      "bytes": 927829,
-      "hash": "sha256:e74bc9dc0d7345ae71c3088b647c639f9adb280b0001a0caeed1b2670d4b6d63",
-      "rows": 8196,
+      "bytes": 935747,
+      "hash": "sha256:a51c316127f5dee8fde46ffbe0d7833db544900340c0f449eea536903057b4ef",
+      "rows": 8263,
       "schema": {
         "fields": [
           {
@@ -695,8 +695,8 @@
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "description": "Pronóstico de ocupación a 12 meses por destino con rangos de 80 % y 95 % y método publicado.",
-      "bytes": 84992,
-      "hash": "sha256:0db9d10fdd0c64e115386b998e37ab201bc41679a2d13de54fda2bffd29dd15f",
+      "bytes": 85345,
+      "hash": "sha256:e3ec76931a9967dfc41daa1828dc163351aa3a07610dae42c5589828d0e6a0c6",
       "rows": 768,
       "schema": {
         "fields": [

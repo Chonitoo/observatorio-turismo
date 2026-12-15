@@ -9,7 +9,7 @@
 | `hospedaje_establecimientos.csv` | 295 | 16 | Establecimientos de hospedaje de Colima (DENUE 2026) con ubicación, tipo y tamaño. Sin datos de contacto. |
 | `hospedaje_municipios.csv` | 10 | 17 | Oferta de hospedaje por municipio de Colima con densidades por población y superficie. |
 | `indicadores_macro_mes.csv` | 144 | 6 | Tipo de cambio FIX e inflación anual (INPC) mensuales. |
-| `ocupacion_serie_reciente.csv` | 8,196 | 9 | Serie continua de ocupación por destino: Base70centros 2016-2024 + Monitoreo Hotelero 2025 al último mes publicado (preliminar). |
+| `ocupacion_serie_reciente.csv` | 8,263 | 9 | Serie continua de ocupación por destino: Base70centros 2016-2024 + Monitoreo Hotelero 2025 al último mes publicado (preliminar). |
 | `pronostico_destino_mes.csv` | 768 | 9 | Pronóstico de ocupación a 12 meses por destino con rangos de 80 % y 95 % y método publicado. |
 
 - `parquet/`: las mismas tablas en formato Parquet (tipos preservados, más ligeras).

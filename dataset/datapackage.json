@@ -695,8 +695,8 @@
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "description": "Pronóstico de ocupación a 12 meses por destino con rangos de 80 % y 95 % y método publicado.",
-      "bytes": 85344,
-      "hash": "sha256:5e1e99017cd1aaba0c42906ce2e0c9880ac5aaebcd59b8e090b5110fb6170022",
+      "bytes": 85345,
+      "hash": "sha256:e3ec76931a9967dfc41daa1828dc163351aa3a07610dae42c5589828d0e6a0c6",
       "rows": 768,
       "schema": {
         "fields": [

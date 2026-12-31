@@ -155,10 +155,10 @@
   },
   "mardia": {
     "asimetria_b1p": 29.989,
-    "asimetria_p": 3.1927015416254546e-29,
+    "asimetria_p": 3.192701541625734e-29,
     "curtosis_b2p": 83.136,
     "curtosis_esperada": 63,
-    "curtosis_p": 7.204127495492851e-13,
+    "curtosis_p": 7.204127495493113e-13,
     "normal_multivariada": false
   },
   "mahalanobis_atipicos": [
@@ -270,12 +270,12 @@
     "Wilks' lambda": {
       "valor": 0.2756,
       "F": 7.109,
-      "p": 2.924376919357004e-10
+      "p": 2.924376919358209e-10
     },
     "Pillai's trace": {
       "valor": 0.8807,
       "F": 6.295,
-      "p": 3.932533215249239e-09
+      "p": 3.932533215250379e-09
     }
   },
   "pillai_permutacion_p": 0.001,
@@ -297,8 +297,8 @@
     },
     "densidad": {
       "F": 16.417,
-      "p": 1.9752741532055475e-06,
-      "p_bonferroni": 1.3826919072438832e-05
+      "p": 1.975274153205544e-06,
+      "p_bonferroni": 1.3826919072438808e-05
     },
     "estacionalidad": {
       "F": 8.077,

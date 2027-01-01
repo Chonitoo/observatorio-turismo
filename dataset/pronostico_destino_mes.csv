@@ -72,7 +72,7 @@ Celaya,2027-08,38.39,35.54,41.25,34.02,42.76,"Holt-Winters aditivo (régimen pos
 Celaya,2027-09,36.97,34.11,39.82,32.6,41.34,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-10
 Celaya,2027-10,41.38,38.52,44.23,37.01,45.75,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-10
 Chihuahua,2026-11,66.77,63.11,70.43,61.17,72.38,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-10
-Chihuahua,2026-12,56.55,52.89,60.21,50.95,62.16,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-10
+Chihuahua,2026-12,56.55,52.89,60.21,50.94,62.16,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-10
 Chihuahua,2027-01,49.57,45.9,53.23,43.96,55.17,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-10
 Chihuahua,2027-02,57.77,54.11,61.43,52.17,63.38,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-10
 Chihuahua,2027-03,62.8,59.14,66.46,57.19,68.4,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-10
@@ -238,7 +238,7 @@ Irapuato,2027-06,33.92,24.27,43.57,19.16,48.67,"SARIMAX(1,0,1)(0,1,1)12 + interv
 Irapuato,2027-07,35.47,25.5,45.43,20.23,50.7,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-10
 Irapuato,2027-08,34.0,23.75,44.24,18.33,49.66,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-10
 Irapuato,2027-09,32.43,21.93,42.93,16.37,48.48,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-10
-Irapuato,2027-10,33.45,22.73,44.18,17.05,49.85,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-10
+Irapuato,2027-10,33.45,22.73,44.18,17.05,49.86,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-10
 Isla Mujeres,2026-11,41.77,32.04,51.5,26.87,56.67,Ingenuo estacional (mismo mes del año anterior),2026-10
 Isla Mujeres,2026-12,55.2,45.47,64.93,40.3,70.1,Ingenuo estacional (mismo mes del año anterior),2026-10
 Isla Mujeres,2027-01,47.85,38.12,57.58,32.95,62.75,Ingenuo estacional (mismo mes del año anterior),2026-10
@@ -263,7 +263,7 @@ Ixtapa - Zihuatanejo,2027-07,62.46,50.54,74.38,44.23,80.69,"SARIMAX(1,0,1)(0,1,1
 Ixtapa - Zihuatanejo,2027-08,57.75,45.83,69.66,39.52,75.97,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-10
 Ixtapa - Zihuatanejo,2027-09,41.87,29.95,53.79,23.64,60.1,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-10
 Ixtapa - Zihuatanejo,2027-10,48.09,36.17,60.0,29.86,66.31,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-10
-La Paz,2026-11,64.61,60.47,68.74,58.28,70.94,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-10
+La Paz,2026-11,64.61,60.47,68.74,58.27,70.94,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-10
 La Paz,2026-12,58.58,54.44,62.71,52.25,64.91,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-10
 La Paz,2027-01,55.71,51.58,59.85,49.38,62.04,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-10
 La Paz,2027-02,68.74,64.61,72.88,62.41,75.07,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-10
@@ -277,15 +277,15 @@ La Paz,2027-09,51.75,47.61,55.88,45.42,58.08,"Holt-Winters aditivo (régimen pos
 La Paz,2027-10,63.7,59.57,67.84,57.37,70.03,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-10
 León,2026-11,47.44,42.5,52.38,39.88,55.01,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-10
 León,2026-12,29.4,24.46,34.34,21.84,36.97,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-10
-León,2027-01,34.29,29.35,39.23,26.72,41.86,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-10
+León,2027-01,34.29,29.35,39.23,26.73,41.86,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-10
 León,2027-02,36.67,31.73,41.61,29.11,44.24,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-10
 León,2027-03,35.37,30.42,40.31,27.8,42.93,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-10
 León,2027-04,33.39,28.45,38.33,25.83,40.96,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-10
 León,2027-05,32.87,27.93,37.81,25.31,40.44,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-10
-León,2027-06,34.15,29.21,39.09,26.58,41.72,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-10
+León,2027-06,34.15,29.21,39.09,26.59,41.72,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-10
 León,2027-07,42.27,37.33,47.21,34.71,49.84,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-10
 León,2027-08,39.63,34.69,44.57,32.06,47.19,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-10
-León,2027-09,46.81,41.86,51.75,39.24,54.37,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-10
+León,2027-09,46.8,41.86,51.75,39.24,54.37,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-10
 León,2027-10,40.11,35.17,45.05,32.54,47.67,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-10
 Loreto,2026-11,57.35,47.51,67.19,42.28,72.42,Ingenuo estacional (mismo mes del año anterior),2026-10
 Loreto,2026-12,52.36,42.52,62.2,37.29,67.43,Ingenuo estacional (mismo mes del año anterior),2026-10
@@ -423,9 +423,9 @@ Pachuca,2026-11,68.84,62.33,75.36,58.87,78.82,"Holt-Winters aditivo (régimen po
 Pachuca,2026-12,67.15,60.64,73.67,57.18,77.13,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-10
 Pachuca,2027-01,59.94,53.43,66.46,49.96,69.92,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-10
 Pachuca,2027-02,62.42,55.91,68.94,52.45,72.4,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-10
-Pachuca,2027-03,66.76,60.24,73.27,56.78,76.73,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-10
+Pachuca,2027-03,66.76,60.24,73.27,56.78,76.74,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-10
 Pachuca,2027-04,70.3,63.78,76.81,60.32,80.27,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-10
-Pachuca,2027-05,65.5,58.99,72.02,55.53,75.48,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-10
+Pachuca,2027-05,65.51,58.99,72.02,55.53,75.48,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-10
 Pachuca,2027-06,63.48,56.96,69.99,53.5,73.45,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-10
 Pachuca,2027-07,64.66,58.14,71.17,54.68,74.63,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-10
 Pachuca,2027-08,62.59,56.07,69.1,52.61,72.56,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-10
@@ -448,7 +448,7 @@ Piedras Negras,2026-12,40.09,35.33,44.85,32.8,47.38,"Holt-Winters aditivo (régi
 Piedras Negras,2027-01,38.2,33.44,42.96,30.91,45.49,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-10
 Piedras Negras,2027-02,46.37,41.61,51.13,39.08,53.66,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-10
 Piedras Negras,2027-03,48.25,43.49,53.01,40.96,55.54,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-10
-Piedras Negras,2027-04,45.44,40.67,50.2,38.14,52.73,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-10
+Piedras Negras,2027-04,45.44,40.67,50.2,38.15,52.73,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-10
 Piedras Negras,2027-05,46.31,41.55,51.08,39.02,53.61,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-10
 Piedras Negras,2027-06,43.81,39.04,48.57,36.51,51.1,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-10
 Piedras Negras,2027-07,40.55,35.79,45.31,33.26,47.84,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-10
@@ -575,7 +575,7 @@ San Juan de los Lagos,2027-07,39.9,34.7,45.09,31.94,47.85,Ensamble: promedio de 
 San Juan de los Lagos,2027-08,41.85,36.65,47.04,33.89,49.81,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-10
 San Juan de los Lagos,2027-09,38.91,33.71,44.1,30.95,46.87,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-10
 San Juan de los Lagos,2027-10,41.72,36.52,46.91,33.76,49.68,Ensamble: promedio de SARIMAX e ingenuo estacional,2026-10
-San Juan del Río,2026-11,37.82,27.36,48.28,21.81,53.83,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-10
+San Juan del Río,2026-11,37.82,27.36,48.28,21.8,53.83,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-10
 San Juan del Río,2026-12,27.87,17.41,38.33,11.86,43.88,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-10
 San Juan del Río,2027-01,21.53,11.07,31.98,5.51,37.54,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-10
 San Juan del Río,2027-02,22.94,12.48,33.4,6.93,38.95,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-10
@@ -648,7 +648,7 @@ Tequisquiapan,2027-08,29.45,19.95,38.95,14.92,43.98,"SARIMAX(1,0,1)(0,1,1)12 + i
 Tequisquiapan,2027-09,20.22,10.67,29.78,5.62,34.83,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-10
 Tequisquiapan,2027-10,20.97,11.38,30.56,6.3,35.64,"SARIMAX(1,0,1)(0,1,1)12 + intervención COVID",2026-10
 Tijuana,2026-11,66.21,62.5,69.92,60.52,71.89,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-10
-Tijuana,2026-12,59.11,55.4,62.83,53.43,64.8,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-10
+Tijuana,2026-12,59.12,55.4,62.83,53.43,64.8,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-10
 Tijuana,2027-01,57.76,54.05,61.47,52.08,63.45,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-10
 Tijuana,2027-02,66.69,62.98,70.4,61.0,72.37,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-10
 Tijuana,2027-03,70.69,66.98,74.4,65.01,76.37,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-10
@@ -687,7 +687,7 @@ Tonalá Puerto Arista,2026-11,34.59,28.95,40.23,25.95,43.23,"Holt-Winters aditiv
 Tonalá Puerto Arista,2026-12,43.72,38.07,49.36,35.07,52.36,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-10
 Tonalá Puerto Arista,2027-01,39.1,33.45,44.74,30.45,47.74,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-10
 Tonalá Puerto Arista,2027-02,34.63,28.99,40.28,25.99,43.28,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-10
-Tonalá Puerto Arista,2027-03,39.9,34.26,45.55,31.26,48.54,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-10
+Tonalá Puerto Arista,2027-03,39.9,34.26,45.55,31.26,48.55,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-10
 Tonalá Puerto Arista,2027-04,46.7,41.06,52.35,38.06,55.35,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-10
 Tonalá Puerto Arista,2027-05,35.4,29.76,41.05,26.76,44.05,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-10
 Tonalá Puerto Arista,2027-06,30.6,24.95,36.24,21.95,39.24,"Holt-Winters aditivo (régimen pospandemia, 2022 en adelante)",2026-10
